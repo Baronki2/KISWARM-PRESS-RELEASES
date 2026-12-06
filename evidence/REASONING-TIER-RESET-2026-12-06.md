@@ -47,7 +47,7 @@ Verified facts:
 
 The 27B is a **high-quality tier, not a fast tier**.
 
-- Budget **30–60 s per call**; expect a reasoning preamble before the answer.
+- Budget **30–90 s per call** (measured range: **32 s** light load, **86 s** loaded/cold after the container restart). Do not put it on a latency-critical path — an agent budgeting 60 s would read 86 s as a hang. Expect a reasoning preamble before the answer.
 - Use it for **one hard reasoning step** where quality beats latency.
 - Do **NOT** use it for agent loops, tool-calling rounds, bulk synthesis or wiki
   rebuilds -> route those to `lfm2.5:8b` (`:30069`) or `spark-x2.5-4b` (`:11448`).
