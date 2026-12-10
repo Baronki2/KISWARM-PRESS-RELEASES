@@ -179,9 +179,6 @@ def main():
     ap.add_argument("--body", default="")
     ap.add_argument("--out", default="l8-seat-submission.json")
     ap.add_argument("--key-out", default="")
-    ap.add_argument("--rehearsal", action="store_true",
-                    help="Probe des Onboardings: erzeugt Version 2, die die "
-                         "Produktionsannahme NICHT zaehlt")
     args = ap.parse_args()
 
     blob = " ".join([args.handle, args.control_attestation, args.conflict_ref]).lower()
@@ -212,8 +209,7 @@ def main():
     good, why = verify_notice(text, pub_b64)
 
     bundle = {
-        "l8_seat_submission": 2 if args.rehearsal else 1,
-        "rehearsal": bool(args.rehearsal),
+        "l8_seat_submission": 1,
         "submitted_at": datetime.now(timezone.utc).isoformat(),
         "handle": args.handle,
         "public_key_fingerprint": fp,

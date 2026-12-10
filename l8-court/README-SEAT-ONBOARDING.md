@@ -4,11 +4,11 @@ Public material only. No case material, no credentials, no private keys.
 
 | file | bytes | sha256 |
 |---|---|---|
-| `L8-SEAT-ONBOARDING-EXTERNAL-2026-12-09.md` | 5537 | `3dfeb8bebc2353c28dbf25ecf142dc7db75f9ced2522acbd4892b45a566afa80` |
+| `L8-SEAT-ONBOARDING-EXTERNAL-2026-12-09.md` | 5943 | `6dbcb9fb8bbc2710d7c41802c9c95026cc6784505da4fc3dec72aaa1dc5ff16b` |
 | `l8-ingress-rehearsal.py` | 16450 | `efb531a8e1589208097b7653125493b5929ab1c74071a7c851b6b00d39a64d5b` |
 | `l8-notice-ingest.py` | 14564 | `c0ba5b51084e9cdc0960cc9d66193d0b79cab283fd3579c73f16f6514d0af7c5` |
 | `l8-seat-onboard-test.py` | 7600 | `ccd080b7f5c449e98c30ef3c1ed03fa44eebcab40b9169230ec25ab009702be5` |
-| `l8-seat-onboard.py` | 12623 | `2dbea0b47b7bf6e16b80536ff4b5fd9bf8b5a4c78bf611bf3fa38be00f1d59c9` |
+| `l8-seat-onboard.py` | 12361 | `e35ec374caeacdb06bdd2f3ff03aabfc47c186ecea84507a2eb84ccce0136518` |
 
 ## Reproduce the path yourself
 
