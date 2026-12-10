@@ -1,0 +1,509 @@
+=== SEITE 01 ===
+Bewertung der T.C.S. Tactical Combat Systems SA Gruppe nach
+Swiss GAAP FER 10
+Gemäß Art. 959 II des Schweizer Obligationenrechts müssen Vermögenswerte
+bilanziert werden. Seit dem Inkrafttreten des neuen Rechnungslegungsrechts im
+Jahr 2015 ist die Aktivierung immaterieller Werte nicht mehr optional, sondern
+Pflicht.
+Ansatzkriterien nach OR
+Aufgrund vergangener Ereignisse durch die Einbringung der S.A.H. GmbH am
+31.08.2023 siehe Anhang Notarvertrag
+Urkundenverzeichnis UVZ 1538 / 2023 / CAB
+Notar Christian Bachmayer
+Kleinbrückentorplatz 14 + 75031 Eppingen
+
+Tel.: 07262 / 9137-0 + Fax: 07262 / 9137-19
+
+in die T.C.S. SA kann über den Vermögenswert verfügt werden.
+
+
+=== SEITE 02 ===
+A. Vorbemerkung
+Planannahmen
+Der nachfolgende Bewertungsansatz geht von folgenden Voraussetzungen aus.
+
+1. Die Planung der TCS für die Jahre 2024 - 2033 wurde als gegeben angesehen
+
+2. Die gesellschaftsrechtlichen Fragestellungen wie etwa die Aufteilung der
+Vermögensgegenstände und der Erträge auf die gesellschaftsrechtlichen Entitäten wurde
+nicht vorgenommen
+
+3. Gesellschaftsrechtliche und steuerrechtliche Cross Border Überlegungen wurden
+ausgeklammert
+
+4. Alle steuerlichen Fragen, insbes. solche die einen möglichen Firmenwert betreffen,
+wurden nicht in die Überlegungen einbezogen.
+
+5. Fragen im Zusammenhang mit Finanzierungserfordernissen der Gruppe wurden
+ebenfalls nicht in die Bewertung einbezogen. Vor dem Hintergrund der Bereitschaft der
+Kunden, den Bestellumfang über Anzahlungen zu finanzieren, erscheint eine solche
+Annahme gerechtfertigt.
+
+Damit richten sich die Bewertungsüberlegungen ausschließlich auf die Fragen der Bewertung
+eines Free Cash Flow aus der Unternehmensplanung.
+
+Die hierbei getroffenen Planannahmen sind äußerst konservativ. Dies gilt im Hinblick auf
+folgende Faktoren:
+
+1. Verwendete Free Cash Flow- Reihen
+
+2. Angewandte Diskontierungsfaktoren
+
+3. Unterstellte Wachstumsraten beim Terminal Value
+
+4. Angesetzte Zeiträume der Planung
+
+5. Marktchancen aufgrund von Störungen bei der Energieversorgung insbes. in
+Deutschland durch die Ziele der Energiewende wurden nicht berücksichtigt. Ebenso
+wenig wurde die Möglichkeit des Einsatzes des TCS Systems für gewerbliche Zwecke in
+der Planung berücksichtigt. Sie stellen damit Planreserven dar.
+
+N
+\
+
+
+=== SEITE 03 ===
+Historie des Geschäftsmodells
+Die Bewertung der Unternehmensgruppe TCS steht am Ende eines Prozesses, der sich über
+mittlerweile 7 Jahre hinwegzieht. Am Anfang stand die Idee von Herrn Heyd für sein Wohn- und
+Geschäftshaus in Heilbronn eine autonome Versorgung mit Strom und Wärme sicherzustellen.
+Autonom sollte dabei heißen, dass im Falle einer Störung des Stromnetzes zu jedem Zeitpunkt
+eine ausreichende Versorgung mit Energie gewährleistet sein sollte. Als erfahrener
+Unternehmer im Anlagenbau hatte er für zahlreiche renommierte Unternehmen (Deutsche
+Bahn, Coca Cola, Bertschi) komplexe Anlagen als Generalunternehmer installiert und dabei
+insbesondere die aufgetretenen technologischen Herausforderungen bewältigt.
+Angesichts fehlender Möglichkeiten solche Systeme auf den Markt zu kaufen, entwickelte Herr
+Heyd zunächst eine entsprechende Anlage, unter Einbeziehung des bestehenden (Haus-Elektro
+und Wärme)-Systems und ergänzte diese um wesentliche Komponenten, die eine Autarkie
+absichern. Diese Anlage kann als Proof of Concept verstanden werden, obwohl zunächst an eine
+Vermarktung zunächst nicht gedacht war.
+Das ca. 500 qm große Gebäude wird nunmehr seit drei Jahren autonom versorgt, ist aber
+gleichzeitig an das öffentliche Stromnetz angeschlossen. Für den autonomen Betrieb des Hauses
+mit Strom waren Genehmigungen seitens von Aufsichtsbehörden bzw. des örtlich zuständigen
+Energieversorgungsunternehmens (EVU) nicht notwendig, da Herr Heyd stets Wert darauf
+legte, die bestehende Anforderungen der EVUs in seinen Überlegungen zu berücksichtigen,
+Nach der Etablierung des eigenen Wohnhauses hat Herr Heyd, nicht zuletzt aufgrund des
+starken Interesses aus seinem persönlichen Umfeld an einer standardisierten Einzellösung zu
+arbeiten. In jahrelanger Arbeit wurde das System weiterentwickelt und ein System geschaffen,
+das sowohl für Ein- und Mehrfamilienhäuser als auch für gewerbliche Anwendungen einsetzbar
+ist. Er brachte dabei insbesondere seine Erfahrungen im Bereich des Großanlagenbaus ein. Für
+die Weiterentwicklung wurden insbes. die Kriterien
+
+e Wirtschaftlichkeit,
+
+e Effizienz und
+
+e Zuverlässigkeit
+zugrunde gelegt. Die Kriterien beziehen sich sowohl auf das Engineering, die eingesetzten
+Produktteile und den geplanten Einbau.
+Seit Anfang 2023 werden Aufträge für solche Systeme entgegengenommen, Derzeit befinden
+sich 5 Systeme in der Auslieferung, für 25 weitere Systeme wurden die entsprechenden
+Bestellvorgänge für die Einzelkomponenten in Auftrag gegeben. (Vgl. Anlage A.) Somit lässt sich
+zeigen, dass unmittelbar nach Einbau der Anlagen entsprechende Erträge und Gewinne
+entstehen werden.
+
+I
+
+
+=== SEITE 04 ===
+B. Anlass der Bewertung und benutztes Verfahren
+
+Anlass der Bewertung ist die Frage, welcher Wert die Unternehmen der TCS-Gruppe für den
+Eigner oder potentielle Eigner haben können.
+Dazu sind eine Vielzahl von Methoden grundsätzlich denkbar und anwendbar. Aufgrund der hier
+vorliegenden Bedingungen können wir jedoch bereits alle Verfahren, die die Vergangenheit als
+Maßgröße für die Zukunft nehmen ausschließen. Bei allen neuen Unternehmen, die Erträge erst
+in der Zukunft erwirtschaften, auch wenn die in unmittelbarer Zukunft der Fall ist, müssen bei
+der Bewertung auf Plangrößen bezogen werden.
+Eine Orientierung an Unternehmen, die gleiche oder ähnliche Produkte am Markt anbieten ist
+deshalb nicht möglich, weil weltweit kein zweites Unternehmen ein solches Produkt anbietet.
+Allenfalls findet man Anwendungen, die individuell erstellt sind, mit entsprechend wesentlich
+höheren Preisen, die somit zwar eine Produkteigenschaft besitzen, allerdings nicht
+massenmarkttauglich im Sinn der Absetzbarkeit zu marktgängigen Preisen sind. Damit fehlt es
+auch an der Möglichkeit eines Peer-Vergleiches im Bezug auf das Produkt oder auf vergleichbare
+Unternehmen. Bewertungsüberlegungen. Die an solcherlei Verfahren orientiert sind, lassen sich
+somit nicht anwenden. Die insbesondere im Zusammenhang mit Börsenbewertungen genutzten
+Multiplikator verfahren für Gewinne oder Umsatze können hier mangels entsprechender Peer
+Gruppen nicht angewandt werden.
+Discounted Cash Flow Verfahren als geeigneter Bewertungsansatz
+Deshalb soll hier das für solche Fälle geeignete Discounted Cash Flow Verfahren (DCF) zum
+Einsatz kommen. Das DCF Verfahren ermittelt im Rahmen einer Unternehmensplanung die
+zukünftigen Zahlungsüberschüsse (Cash-Flows) und diskontiert dies mittel eines oder mehrerer
+Kapitalkostensätze ab. Der Kapitalwert oder Barwert ist der diskontierte Cash Flow. Die
+Zahlungsströme werden dabei meist in eine erste Phase (im Kapitalmarkt meist 5 Jahre) und
+eine zweite Phase, deren Überschüsse als Restwert oder ewige Rente betrachtet werden.
+Neben den Zahlungsströmen ist die Bestimmung der Kapitalkosten, hiermit ist der
+Diskontierungsfaktor gemeint, von zentraler Bedeutung. Theoretisch können diese mit Hilfe des
+Kapitalmarktmodells (CAPM) ermittelt werden. Allerdings sind die dort zu treffenden
+Annahmen nur unter äußerst restriktiven Bedingungen anwendbar. Auch diese Bedingungen
+liegen nicht vor. Daher wird man hier einen Blick auf die in der Praxis für junge Unternehmen
+am Kapitalmarkt angewandten Risikozuschläge abstellen müssen. Die jüngste Studie der KPMG
+(2023)
+
+|
+
+\
+
+
+=== SEITE 05 ===
+C. Unternehmenswert der TCS-Gruppe
+
+1. Die Unternehmen der TCS Gruppe und deren gesamtheitliche Betrachtung
+Die beiliegende Planung (Vgl. Anlage B) wurde für die gesamte Unternehmensgruppe erstellt.
+Die Aktivitäten teilen sich auf in solche, die von der S.A.H., Heilbronn, übernommen werden und
+der TCS AG CH übernommen werden.
+Bei der Planung sind die Aktivitäten der beiden Gesellschaften zusammengefasst. Eine
+gesellschaftsrechtliche Trennung im Rahmen der Bewertung ist weder notwendig noch sinnvoll,
+da zwischen den beiden Gesellschaften keine Kompensationseffekte entstehen und keine
+steuerlichen Einflüsse eine Rolle spielen werden. Es können allenfalls Kapitalkonsolidierungen
+von äußerst untergeordneter Bedeutung eintreten. Im Rahmen der nachfolgenden
+Bewertungsüberlegungen spielen diese jedoch auch keinerlei Rolle.
+
+2. Ermittlung des Zukunftswertes des Unternehmens auf Basis von DCF Methoden
+
+2.1 Die 10 Jahresplanung
+
+Die Aktivitäten der Gruppe werden durch eine detaillierte Zehn-Jahresplanung erfasst. Dies
+bedeutet, dass der Planungshorizont bis zum Jahre 2034 reicht. Die ersten fünf Jahre gehen in
+den Discounted Cash Flow ein. Mit dem folgenden Terminal Value wird so verfahren, dass das
+Jahr 2029 als Basisjahr für den Terminal Value dient, der hier im Sinne einer ewigen Rente zu
+verstehen ist. Zu den Details der DCF Methode vgl. Drukarczyk, Jochen; Schüler, Andreas:
+Unternehmensbewertung, 8. überarbeitete Auflage, München 2021, hier die Kapitel 4 - 9, S. 89
+ff.
+Alle in der Planung getroffenen Annahmen sind äußerst konservativ. Dies gilt sowohl für die
+Umsatze als auch für die Kosten. Auch nach einer ersten Planung vor über einem Jahr haben sich
+die Kostenansätze als stabil erwiesen; eine grundsätzliche Revision war nicht notwendig.
+Allenfalls haben sich einzelne Kostenfaktoren verändert, so dass einzelne Kostensteigerungen
+durch erzielte Reduzierungen an anderer Stelle kompensiert werden konnten. Insgesamt ist die
+vorliegende Planung als äußerst stabil zu betrachten.
+2.2. Der operative Free Cash Flow als zentrale Komponente der Unternehmensbewertung
+Die Ermittlung des Cash Flow erfolgt auf Basis der Umsatzerlöse, davon werden die operativen
+Kosten abgezogen. Das keine Finanzierungsaktivitäten unterstellt werden sind die operativen
+Erträge mit dem Brutto Cash Flow gleichzusetzen. Die übliche Formel für den Free Cash Flow
+lautet:
+Brutto-Cashflow vor Steuern BCF
+- Auszahlungen für Investitionen*
+= freier Cashflow vor Steuern FCFBT
+- Steuern
+- Auszahlungen für Fremdkapital**
+= freier Cashflow (FCF) für die Unternehmenseigner |
+*und ** In der vorliegenden Planung sind keine Auszahlungen für Investitionen berücksichtigt, da die |
+benötigten Anlagengüter bereits beschafft wurden. Weitere Investitionen etwa in Fertigungsanlagen werden A
+
+
+=== SEITE 06 ===
+vom Auftragnehmer übernommen. Nach Lage der Dinge sind aber auch dort alle notwendigen Investitionen
+getroffen. Die Gesellschaft ist somit nicht verpflichtet weitere Investitionen in das Anlagevermögen
+vorzunehmen und sieht darin auch ökonomisch keine Notwendigkeit.
+Die steuerliche Situation der operativen TCS wurde wie folgt angenommen:
+Es sind auf den Jahresüberschuss 16% Steuern zu zahlen, die dem Brutto Cash Flow abgezogen
+werden.
+Bei der vorliegenden Betrachtung wird davon ausgegangen, dass keine Fremdfinanzierung
+erfolgt. Dies bedeutet, dass kein Fremdkapital aufgenommen werden soll und dass auch bei
+weiterem Kapitalbedarf eine Finanzierung über Eigenkapitalkomponenten erfolgen soll. Dies
+heißt dass auch künftig auf eine mögliche Kapitalisierung eines Tax Shields verzichtet wird.
+Üblicherweise wird die Ersparnis infolge eines Tax Shields dem Unternehmenswert
+zugerechnet.
+2.3. Der Diskontierungszinssatz
+Üblicherweise setzt sich der Diskontierungszinssatz aus zwei Komponenten zusammen. Zum
+einen aus dem risikofreien Zinssatz und zum anderen der Marktrisikoprämie. Unter Risk Free
+Zins versteht man einen Referenzzinssatz also ein Zinssatz, der keinem Ausfall- oder
+Zinsänderungsrisiken unterliegt. Der Einfachheit halber sollen hier die Renditen von
+zehnjährigen Staatsanleihen der Bundesrepublik Deutschland auch aufgrund des liquiden
+Marktes angesetzt werden. Die liegen derzeit bei ca. 2 bis 2,5 % (vgl. Anlage C, Deutsche
+Bundesbank) Hier wird der Zinssatz für Bundeswertpapiere mit einer Restlaufzeit von 10 Jahren
+angenommen. Für März 2024 liegt dieser Zinssatz bei 2,28%. Vgl. dazu auch die Angaben bei
+KPMG, Anlage A und entsprechende Website.
+Die Markt Risikoprämie wäre demnach genauer zu bestimmen. Theoretisch ist die über das
+Capital Asset Pricing Modell möglich. Aufgrund des Fehlens von vergleichbaren Anlagen, sollen
+hier die Risikoabschläge, wie sie in liquiden high Risk Märkten (etwa High Yield Bond Märkten)
+angesetzt werden. Dieser Faktor soll nicht deshalb eingesetzt werden, weil man in dem Modell
+ein entsprechendes Risiko findet, sondern es soll ausschließlich aus konservativer Risikosicht
+ein entsprechender Faktor angesetzt werden.
+Einen wichtigen Anhaltspunkt bietet dabei die Untersuchung von KPMG (Cost of Capital Study
+2023). An der Studie nahmen 322 Unternehmen teil. Neben anderen Aspekten wird dort die
+Frage angesprochen, wie hoch die Kosten des Eigenkapitals (Cost of Equity rate) ist. Die Studie
+stellt fest, dass die Eigenkapitalverzinsungsrate in Deutschland bei 9,4% liegt. Zieht man dabei
+die rd 2,5% der Risk Free rate ab, so liegt die durchschnittliche Risk rate bei rund 7%. Dieser
+Wert betrifft vielfach etablierte Gesellschaften, gerade, wenn sie am Kapitalmarkt gelistet sind.
+\
+
+
+=== SEITE 07 ===
+2.4. Der Terminal Value und seine Bestimmung
+Die exakte Berechnung des Terminal Value (Vgl. die Ausführungen der St. Galler Business
+School) ergibt sich wie folgt:
+TV = Cash Flow (TV)/(i-g) mit
+TV: Terminal Value, Endwert, Restwert
+Cash Flow normalisierte Höhe des bewertungsrelevanten Cash Flows im ersten Jahr nach der
+Detailprognoseplanung
+i: Diskontierungssatz
+g: erwartete Wachstumsrate des bewertungsrelevanten Cash Flow
+Der größte Wertreiber innerhalb des Fortführungswertes ist die angenommene Wachstumsrate.
+In der von der SGBS vorgelegten Studie geht man davon aus, dass ein langfristiges Wachstum
+von 3 % sehr wachstumsstark ist. Eine Rate von drei Prozent sollte nur sehr wachstumsstarken
+Unternehmen gewährt werden. Die geplanten Wachstumsraten von TCS in den Jahren 2029 bis
+2033 liegen bei 5% Umsatzwachstum (CAGR) und einem Gewinnwachstum von 12% (CAGR bis
+2033). Im Rahmen der Wertermittlung sehen wir vom Ansatz dieser zusätzlichen
+Bewertungspotentiale ab und es werden ausschließlich die Zahlen für das Jahr 2029 bei der
+Ermittlung des TV zugrunde legen.
+
+a |
+
+\
+
+
+=== SEITE 08 ===
+3. Die Bewertung der TCS Gruppe anhand der bisherigen Überlegungen
+Nachfolgend sind die Unternehmenswerte bei alternativen Diskontierungsfaktoren
+zusammengestellt.
+Alternative Bewertungen TCS
+Szenario
+EBIT-Reihe entnommen aus Planung TCS 2024 ff
+Steuersatz 16% Angaben Lt. TCS
+Ant.TV/
+‚ermittelt gemäß Annahmen Gesamtwert
+Diskont.faktor 15,00%
+Terminal
+Wert der Reihe Terminal Value/Dis- Unternehmens
+2024 2025 2026 2027 2028 t, -t5 2029ff Value kontsatz wert
+EBIT 6.640,0 16.050,0 22.220,0 30.460,0 40.260,0 115.630,0 55.580,0 15,00%
+Steuern 1.062,4 2.568,0 3.555,2 4.873,6 6.441,6” 18.500,8 8.892,8
+Ergebnis nach St. 5.577,6 13.482,0 18.664,8 25.586,4 33.818,47 97.129,2 46.687,2
+Diskontierte Werte 4.850,1 10.194,3 12.272,4 14.629,1 16.813,7 58.759,7 311.248,0
+58.759,7 134.561,1 69,6%
+Diskont.faktor 11%
+Terminal
+Summe Werte Terminal Value/Dis- Unternehmens
+2024 2025 2026 2027 2028 t, -t5 2029 Value kontsatz wert
+EBIT 6.640,0 16.050,0 22.220,0 30.460,0 40.260,0 115.630,0 55.580,0 11%
+Steuern 1.062,4 2.568,0 3.555,2 4.873,6 6.441,6” 18.500,8 8.892,8
+Ergebnis nach St. 5.577,6 13.482,0 18.664,8 25.586,4 33.818,47 97.129,2 46.687,2
+Diskontierte Werte 5.024,9 10.942,3 13.647,5 16.854,6 20.069,6 66.538,8 424.429,1
+66.538,8 183.492, 73,4%
+Diskont.faktor 13%
+Summe Ope- Terminal
+rative Cash Terminal Value/Dis- Unternehmens
+2024 2025 2026 2027 2028 Flows t,-t; 2029 Value kontsatz wert
+EBT 6.640,0 16.050,0 22.220,0 30.460,0 40.260,0 115.630,0 55.580,0 13%
+Steuem 1.062,4 2.568,0 3.555,2 4.873,6 6.441,6” 18.500,8 8.892,8
+Ergebnis nach St. 5.577,6 13.482,0 18.664,8 25.586,4 33.818,4” 97.129,2 46.687,2
+Diskontierte Werte 4.935,9 10.558,4 12.935,6 15.692,6 18.355,3 62.477,8 359.132,3
+62.477,8 155.262,8} 71,3%
+Diskont.faktor 6%
+Terminal
+Wert der Reihe Terminal Value/Dis- Unternehmens
+2024 2025 2026 2027 2028 t, -t5 2029ff Value kontsatz wert
+EBIT 6.640,0 16.050,0 22.220,0 30.460,0 40.260,0 115.630,0 55.580,0 6%
+Steuern 1.062,4 2.568,0 3.555,2 4.873,6 6.441,6” 18.500,8 8.892,8
+Ergebnis nach St. 5.577,6 13.482,0 18.664,8 25.586,4 33.818,4” 97.129,2 46.687,2
+Diskontierte Werte 5.261,9 11.998,9 15.671,3 20.266,8 0,1 53.199,1 778.120,0
+53.199,1 336.402, 86,3%
+Diskont.faktor 20%
+Terminal
+Wert der Reihe Terminal Value/Dis- Unternehmens
+2024 2025 2026 2027 2028 t,-t5 202917 Value kontsatz wert
+EBIT 6.640,0 16.050,0 22.220,0 30.460,0 40.260,0 115.630,0 55.580,0 20%
+Steuern 1.062,4 2.568,0 3.555,2 4.873,6 6.441,6” 18.500,8 8.892,8
+Ergebnis nach St. 5.577,6 13.482,0 18.664,8 25.586,4 33.818,47 97.129,2 46.687,2
+Diskontierte Werte 4.648,0 9.362,5 10.801,4 12.339,1 13.590,9 50.741,9 233.436,0
+50.741,9 100.920, 66,5%
+Unternehmenswert R
+Alternative U ehmen
+Diskont. Faktoren swert bei
+Operative altemativen
+Cash Flows Terminal Disk.
+Ety-ts Value* Faktoren 25% Anteil
+[Diskont.faktor |
+6,00% 53.199 336.403 389.602 97.400
+11,00% 66.539 183.492 250.031 62.508
+13,00% 62.478 155.263 217.741 54.4
+15,00% 58.760 134.561 193.321 48.330
+20,00% 50.742 100.921 151.663 37.916
+* bei den vorliegenden Diskontierungsfaktoren wurde - trotz zu erwartender weiterer Umsatzsteigerungen auf eine Berücksichtigung im Wachstumsfaktor (niedrigere Abzinsung) verzi
+‚Annahmen
+Umsatz wie geplant
+Ergebnis wie geplant
+N
+= a
+f
+
+
+=== SEITE 09 ===
+4. Bewertung der TCS Gruppe
+
+Somit lässt sich feststellen, dass die TCS Gruppe auf Basis der 10 Jahresplanung und dem
+verwendeten Discounted Cash Flow Verfahrens bei äußerst konservativer Bewertung mit
+vergleichsweise hohen Diskontierungsfaktoren, Verzicht auf die Berücksichtigung von fest
+eingeplantem Wachstum bei Umsatz und Gewinn einen Unternehmenswert von mindestens
+rund 150 Mio. EUR repräsentiert.
+
+, |
+
+ig / /
+MI: is BEN.
+Kaarst) Ye 15.03.2024
+Dr. Wilfried Geiss
+Am Hasenkamp 17
+71564 Kaarst
+
+
+=== SEITE 10 ===
+Anlagen:
+Anlage A: KPMG (2023), Cost of Capital Faktoren
+3.5 Cost of Equity
+The levered cost of equity is calculated using the
+mathematical equation of the CAPM, which takes Figure 38:
+into account the risk-free rate, the company's Average levered cost of equity
+specific levered beta factor, and the market risk Total (in percent)
+om: r wi 95 95 29 98 4. gy 94
+Compared to the previous year's study, the average 5S 87 34 52 99 83 82 69 84 82
+levered cost of equity applied by the participating 2 2
+companies increased from 8.2 percent
+to 9.4 percent, reaching the level of the years
+2005/2006 to 2013/2014.
+This increase is also reflected in a cross-country
+comparison between Germany, Austria and
+Switzerland. More precisely, the average levered 2005 2006 20071 2008/ 2008 2010 2011/ 20121 2013 2014 2015/ 2016 20177 2018/ 2018/ 20207 2021 20221 ;
+cost of equity in Germany and Austria increased 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2016 2019 2020 2021 2022 2023
+from 8.2 percent to 9.4 percent and
+from 8.6 percent to 10.2 percent, respectively, while RRS ONE NOCHE ER
+tons ae Ons pacuncerbecheenedin— FR:
+m “4 ea to 8.6 percent can in Area ee
+Germany versus Austria versus Switzerland (in percent)
+97 10.2
+04985, 998586 756284 gy | 80 | 5084 ,, || 8286, |
+20141 2015 2016 2017) 20187 2019/ 2020/ 20217 20221
+2015 2016 2017 2018 2019 2020 2021 2022 2023
+MM Germany I Austria MM Switzerland FE u
+Quelle KPMG Cost of Capital Study 2023
+1
+
+
+=== SEITE 11 ===
+Anlage B: Bain and Company, 2023 Global Private Equity Report
+Over time, private equity has consistently outperformed public markets
+us Western Europe Asia-Pacific
+End-to-end pooled net IRR End-to-end pooled net IRR End-to-end pooled net IRR
+(as of Q3 2022) (as of Q3 2022) (as of Q3 2022)
+30% sap 500 PME 30% „MSCI Europe PME 30% SCI AC PME
+Buyout funds Buyout funds @ Buyout and growth funds
+20 20 20
+10 10 10
+0 0 0
+-10 -10 -10
+20 5 10 20 on) 5 10 20 20 5 10 20
+Investment horizon (in years) Investment horizon (in years) Investment horizon (in years)
+
+Quelle: Bain and Company, 2023 Global Private Equity Report
+
+
+=== SEITE 12 ===
+Anlage C Deutsche Bundesbank Zinsstrukturen am Rentenmarkt, März 2004
+Deutsche Bundesbank
+. Te
+Capital Market Statistics
+11.03.2024
+Rentenmarkt - Schätzwerte
+Tägliche Zinsstruktur am ig
+Daily term structure of ir'terest rates in the debt securities market - estimated values *
+% pa NAN NSS ial
+bei ten von, Ave! interest cate wilh resiäual maturities of ... years
+a
+vand am
+„unatsende
+uw.
+sorsentag / 10
+id of month p |
+“trading day 2 ya
+Börsennotierte Bundesw
+a 2.92 278 2,69 2.65 2,63 2,63 2,54 2.65
+223 Febe. 3,17 3,11 254 244 2,39 2.36 2,34 2,34 2,34 235
+— 2a = 24 237 2,32 231 2,31 2.32 2.34 2.35
+Apel 2,90 2,69 253 241 2.33 2.28 2.26 2.25 2.26 2.28
+uni 3,43 3.14 2.86 2.66 2.55 2.48 2.45 2.43 2.43 2.43
+Juli 3,39 3.07 280 262 2.53 2.48 2.47 2.48 250 252
+Aug. 3,34 2.98 2.70 254 2.47 2.44 2.4 2.46 2.48 251
+Sept. 3,58 3,19 292 2.20 2,76 2.76 2,78 2,0 2.84 2.87
+Okt. 2,47 3,00 2.74 2,63 2,61 2.63 2,66 2,71 2.76 2,80
+Now. 3,26 2,77 2.48 222 2,26 2.26 2,29 2.34 2,40 2,45
+Dez. 297 2.35 2.04 191 1a7 128 1,92 1.96 201 2.06
+2024 Jan. 212 2,53 2.24 2.1 2.07 2.08 2,1 2.15 2.19 2.24
+Febr. 3,40 2,97 2.70 2,55 247 244 2,44 2.45 248 2,51
+2024 Jan. 29. 3,09 249 221 2.10 2,07 2.08 2,12 2.16 221 225
+30. 311 252 2.24 2.12 2.08 2.09 2,12 2.17 221 225
+a. 3,12 2,53 224 EXT] 2.07 2.08 zu 2.15 2.19 224
+Febr. 1. 3,09 2,50 221 2,09 2,05 2.06 2,09 214 2.18 2.23
+2. 3,1 2.52 223 2.10 2.05 2.05 2.08 2.11 2.15 219
+5. 3.19 2.62 233 2,20 2.15 215 2,18 2.22 2.26 230
+6 3,19 2.54 236 223 2.19 219 2.22 2.26 2.30 234
+7. 3,17 2.62 233 2.20 2.15 2.15 2.18 2.22 2.26 231
+a 3,18 2.64 236 2.23 218 2.18 2.20 2.24 2.28 232
+9. 3,21 2.70 243 230 2.25 2,24 2.26 2.30 2.33 237
+12. 3.22 2.70 2. 230 2.26 2.25 2,27 2,30 2,34 2.37
+13. 3.22 2.70 2.48 231 2.26 2.26 2.28 2.31 2.34 238
+14, 3.26 2.74 2a 2.34 2.28 227 229 2.32 2.35 2.39
+15. 3.26 2.73 2.45 231 2.25 223 2,24 2.27 2,30 233
+16. 3,28 2,78 251 27 2.31 230 231 234 237 20
+19. 3,30 21 253 2.39 2,32 231 2,32 2,35 2,38 241
+20. 3,31 2.81 253 238 2,32 20 231 234 237 2.0
+21. 3,30 2,20 252 238 2,32 231 2,32 2.34 2,38 241
+2. 3.35 2.28 2.51 246 2.40 2.37 2.28 2.40 2.43 2.46
+2. 3,40 2,95 2.67 251 2,43 2.00 2,00 2,42 2,44 2.8
+26. 3.36 287 2.58 242 2.34 2.31 2.30 2.12 2.35 238
+27. 337 2.90 2.62 2.46 2.38 2.35 2,35 2.7 2.40 2.43
+2. 3,37 291 2.51 248 241 238 2.38 2.40 2.3 2.46
+29. 3,40 2,97 2.70 255 2.47 244 2.44 245 2,48 251
+Marz 1. 3.36 2.09 2.51 246 2.38 2.35 2,35 2.36 2.39 2.02
+4 3,35 2,86 2.58 23 2.36 233 23 235 2.37 2.0
+5. 3,37 2.88 2.60 2,43 2,35 232 2,32 2.33 2.36 238
+6. 3,36 2.a7 2.58 241 2.33 20 22 231 2.38 237
+7. 3,34 2, 255 2.39 231 227 27 228 2,30 2,32
+a 3,29 a7 Zur 22 2.24 221 221 223 22s 228
+n. 3.28 2,75 2.05 230 2,22 219 2.20 2.22 2.25 228
+Nachrichtlich. Aus der Zinstruktur abgeteitete Renditen kür ho poe veges ar perpen ra apnea eaters ee
+(Memo item: yields, derived fram the Sewn stoctwe of intevest rates, an listed Federal securities with annual coupon payments
+2024 Marz 11. 3,28 | 2.76 | 2.06 | 231[ 2.23 | 221 | 2,214 223 225 | 228
+
+
+=== SEITE 13 ===
+St. Gallen
+Business School Weerüiliungs-Suche Tea
+9 er =
+MT 2 ” >
+U 27 > ~ WR,
+Über uns ER & Forschung ‚Alumni, Referenzen, News ae Responsibility Telefonische Beratung
+6.3.2. Berechnung des Terminal Value Zurück zu den
+Publikationen
+Der Terminal Value, der einen Dummy für alle zukünftigen Cashflows darstellen soll, wird wie folgt berechnet:°?
+Vorwort
+CF, ‚Abkürzungsverzeichnis
+- a 9
+2 (-s) N 1. Einleitung
+1.1, Ausgabenstellung und
+wobei: Zielsetzung
+3 @ 1.2. Bewertungsgrundlagen
+TV = Terminal Value, Endwert, Restwert, Fortführungswert E13. Vor (dhönskieiie
+Cry = normalisierte Höhe des bewertungsrelevanten Cashflows im ersten Jahr nach der Detailprognoseperiode Mn ne Baal
+6.3.2. Berechnung des Terminal Value
+Der Terminal Value, der einen Dummy für alle zukünftigen Cashflows darstellen soll, wird wie folgt berechnet:®2 , e
+CF,
+V-7— Q)
+(i-g) 7
+TV = Terminal Value, Endwert, Restwert, Fortführungswert : - .
+CFry = normalisierte Höhe des bewertungsrelevanten Cashflows im ersten Jahr nach der Detailprognoseperiode v
+i = Diskontierungszinssatz; bei dem hier angewendeten Entity-Ansatz ist es der WACC® - - = =
+g = erwartete Wachstumsrate des bewertungsrelevanten Cashflows % uSEe
+Der Terminal Value stellt ein zentrales Element in der Unternehmensbewertung nach der Discounted Cashflow-Methode dar. Weit
+über 50 % des Firmenwertes werden über diese Variable beschrieben.°* In den beidem Szenarien, die im Rahmen der vorliegenden
+Arbeit ermittelt werden, liegt
+der Terminal Value sogar bei über 70 %. (siehe Anhang Seite 59 und 61) es
+Die Wachstumsrate g m
+Der größte Werttreiber innerhalb des Fortführungswertes ist die angenommene Wachstumsrate g, so Damodaran.® In der
+vorliegenden Arbeit wird angenommen, dass das langfristige Unternehmenswachstum 1 % beträgt. Die Literatur geht von Raten
+zwischen 0 % und 3 % aus, wobei eine Rate von 3 % als sehr wachstumsstark zu bewerten ist und nur für Unternehmen in „sehr
+dynamischen” Branchen herangezogen werden sollte.5° Die Sondermaschinenbauindustrie ist langfristig als konstant zu bezeichnen,
+sie unterliegt keinen großen Schwankungen oder Entwicklungsschüben, ni e
+vero s 8 ee . . . wo ote Cen ee es . .. <A . © .+.6
+Quelle St. Galler Business School
+we

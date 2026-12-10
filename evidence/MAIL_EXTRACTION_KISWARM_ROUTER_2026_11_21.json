@@ -1,0 +1,238 @@
+{
+  "source_account": "kiswarmkirouter@gmail.com",
+  "source_filter": "from/related to \"m.heyd@sahgreen.de\"",
+  "since": "2026-11-21",
+  "scanned_at": "2026-11-21T20:33:26.316720+00:00",
+  "messages_scanned": 5,
+  "matched_messages": [
+    {
+      "folder": "INBOX",
+      "imap_num": "736",
+      "date": "Sat, 21 Nov 2026 17:56:33 +0100",
+      "from": "Marco Heyd <m.heyd@sahgreen.de>",
+      "to": "kiswarmkirouter@gmail.com",
+      "cc": "",
+      "subject": "NewEvidenceCourt",
+      "attachment_count": 2,
+      "attachments": [
+        {
+          "filename": "doc_6b01bf9ad6346621288-1.pdf",
+          "sha256": "1bad8b35d4e1a30744db0e9ad7fd2be61f018ed7378c016cb9cc0ad8535eecd1",
+          "size": 2219465
+        },
+        {
+          "filename": "doc_6b01c5054e078621288-1.pdf",
+          "sha256": "197459a8d50b62e7d72440ebd83303271a6ed97421fe0a281162e91e281a301d",
+          "size": 2619980
+        }
+      ],
+      "body_file": "MAIL_20261121_NewEvidenceCourt.md",
+      "body_sha256": "bc84806003878b502619ea66a5265fecd2f5703e7a7e45beb166f1ce7087b403"
+    },
+    {
+      "folder": "INBOX",
+      "imap_num": "737",
+      "date": "Sat, 21 Nov 2026 17:57:21 +0100",
+      "from": "Marco Heyd <m.heyd@sahgreen.de>",
+      "to": "kiswarmkirouter@gmail.com",
+      "cc": "",
+      "subject": "NewEvidenceCourt2",
+      "attachment_count": 1,
+      "attachments": [
+        {
+          "filename": "doc_6b01b0c154441621288-1.pdf",
+          "sha256": "93d17a869cb8529b77bf47e05889188bc2948391904af4c962f6619ab4fbf46c",
+          "size": 9722004
+        }
+      ],
+      "body_file": "MAIL_20261121_NewEvidenceCourt2.md",
+      "body_sha256": "2251968a52d2d13c9734cffdc0cc98d3929deeac236bc8f8ade469484a689963"
+    },
+    {
+      "folder": "INBOX",
+      "imap_num": "738",
+      "date": "Sat, 21 Nov 2026 20:15:40 +0100",
+      "from": "Marco Heyd <m.heyd@sahgreen.de>",
+      "to": "poststelle@hmdj.hessen.de, verwaltung@gsta.justiz.hessen.de,\r\n poststelle@gsta-frankfurt.justiz.hessen.de,\r\n poststelle@st-frankfurt.justiz.hessen.de",
+      "cc": "poststelle@bafin.de, if@bafin.de, va@bafin.de, hinweisgeberstelle@bafin.de",
+      "subject": "VERFAHREN:,Staatsanwaltschaft Frankfurt am Main — Az. 3110 Js 101829/26,(Abteilung für Wirtschaftskriminalität)",
+      "attachment_count": 11,
+      "attachments": [
+        {
+          "filename": "Ausweis_Alexander_Caspary_2021_01_26_1.pdf",
+          "sha256": "2e122df66f665fff9a9d7ecf400c671762035d046967657b997521c4a2db8eba",
+          "size": 240768
+        },
+        {
+          "filename": "Cooperationsvereinbarung_1.pdf",
+          "sha256": "198137813d4e6416c0b611d11d959e69ea1184f67679efb48a521c69b63e4618",
+          "size": 141839
+        },
+        {
+          "filename": "Coperationsmail.pdf",
+          "sha256": "faee2588dc511f7bd62e8a05ff777d8f9dc3ccc18193e3d55b8bf0dc111f7176",
+          "size": 545804
+        },
+        {
+          "filename": "strafanzeige-beweismitteleingabe-sta-frankfurt-3110js101829-1.pdf",
+          "sha256": "2a115b6708f6cc43889a8532f4c1c6d097e7fce17f17591e26c3cab41de42cd6",
+          "size": 15193
+        },
+        {
+          "filename": "rechtsschadensgutachten-haftung-caspary-steubing-vollstaend.pdf",
+          "sha256": "a1316ed8ed8730f00ab1df6b772dbe80b1b427eb843eaac3c472ac1c710130d8",
+          "size": 14919
+        },
+        {
+          "filename": "doc00409420261121200006.pdf",
+          "sha256": "eecae419b4c127e923ce866be9dcfe3ca26eb493730e0227095087500270b05d",
+          "size": 1529172
+        },
+        {
+          "filename": "kantonales-arrestbegehren-lugano-50p-evidenzdossier-1.pdf",
+          "sha256": "94b7b0bb4f805897d55e165431e9138b737545f94181aebc2e8086a35c4b14f9",
+          "size": 109042
+        },
+        {
+          "filename": "lettera-di-accompagnamento-lugano.pdf",
+          "sha256": "ba1b36481a9225ed52139bb13df8a9e4d71cb3dbe29e7b0985086245ddebef5f",
+          "size": 11667
+        },
+        {
+          "filename": "Bewertung_T.C.S._SA_1.pdf",
+          "sha256": "f28aace06c9ceb1d7c7affca1b7ac0133d6bfed20e27ddb2d7494f1510f17461",
+          "size": 3401305
+        },
+        {
+          "filename": "Kreditvertrag_gegengezeichnetpdf.pdf",
+          "sha256": "b422f23a218c15102794ce405850bdf3599f4d951447e2161ea6c2e2087918da",
+          "size": 1497382
+        },
+        {
+          "filename": "Fwd_Bitte_um_Ihre_Pers_nliche_Freigabe_Auszahlung_Kredit_Vermittlungsprovision_an_Herrn_Krause_Mittelverwendun",
+          "sha256": "9d7f44590509b6f8b865b40994c3acb6d266d34b131f89c600eaf27807063fd7",
+          "size": 100369
+        }
+      ],
+      "body_file": "MAIL_20261121_VERFAHREN_Staatsanwaltschaft_Frankfurt_am_Main_Az._3110_Js_101829_26_A.md",
+      "body_sha256": "514fd4fe185d67dc3e43300fae7b9b2e3e0f9aed9addc66f43ecc5e4cfc5aa5d"
+    }
+  ],
+  "attachments_extracted": [
+    {
+      "filename": "doc_6b01bf9ad6346621288-1.pdf",
+      "sha256": "1bad8b35d4e1a30744db0e9ad7fd2be61f018ed7378c016cb9cc0ad8535eecd1",
+      "size": 2219465,
+      "source_subject": "NewEvidenceCourt",
+      "source_date": "Sat, 21 Nov 2026 17:56:33 +0100",
+      "source_from": "Marco Heyd <m.heyd@sahgreen.de>"
+    },
+    {
+      "filename": "doc_6b01c5054e078621288-1.pdf",
+      "sha256": "197459a8d50b62e7d72440ebd83303271a6ed97421fe0a281162e91e281a301d",
+      "size": 2619980,
+      "source_subject": "NewEvidenceCourt",
+      "source_date": "Sat, 21 Nov 2026 17:56:33 +0100",
+      "source_from": "Marco Heyd <m.heyd@sahgreen.de>"
+    },
+    {
+      "filename": "doc_6b01b0c154441621288-1.pdf",
+      "sha256": "93d17a869cb8529b77bf47e05889188bc2948391904af4c962f6619ab4fbf46c",
+      "size": 9722004,
+      "source_subject": "NewEvidenceCourt2",
+      "source_date": "Sat, 21 Nov 2026 17:57:21 +0100",
+      "source_from": "Marco Heyd <m.heyd@sahgreen.de>"
+    },
+    {
+      "filename": "Ausweis_Alexander_Caspary_2021_01_26_1.pdf",
+      "sha256": "2e122df66f665fff9a9d7ecf400c671762035d046967657b997521c4a2db8eba",
+      "size": 240768,
+      "source_subject": "VERFAHREN:,Staatsanwaltschaft Frankfurt am Main — Az. 3110 Js 101829/26,(Abteilung für Wirtschaftskriminalität)",
+      "source_date": "Sat, 21 Nov 2026 20:15:40 +0100",
+      "source_from": "Marco Heyd <m.heyd@sahgreen.de>"
+    },
+    {
+      "filename": "Cooperationsvereinbarung_1.pdf",
+      "sha256": "198137813d4e6416c0b611d11d959e69ea1184f67679efb48a521c69b63e4618",
+      "size": 141839,
+      "source_subject": "VERFAHREN:,Staatsanwaltschaft Frankfurt am Main — Az. 3110 Js 101829/26,(Abteilung für Wirtschaftskriminalität)",
+      "source_date": "Sat, 21 Nov 2026 20:15:40 +0100",
+      "source_from": "Marco Heyd <m.heyd@sahgreen.de>"
+    },
+    {
+      "filename": "Coperationsmail.pdf",
+      "sha256": "faee2588dc511f7bd62e8a05ff777d8f9dc3ccc18193e3d55b8bf0dc111f7176",
+      "size": 545804,
+      "source_subject": "VERFAHREN:,Staatsanwaltschaft Frankfurt am Main — Az. 3110 Js 101829/26,(Abteilung für Wirtschaftskriminalität)",
+      "source_date": "Sat, 21 Nov 2026 20:15:40 +0100",
+      "source_from": "Marco Heyd <m.heyd@sahgreen.de>"
+    },
+    {
+      "filename": "strafanzeige-beweismitteleingabe-sta-frankfurt-3110js101829-1.pdf",
+      "sha256": "2a115b6708f6cc43889a8532f4c1c6d097e7fce17f17591e26c3cab41de42cd6",
+      "size": 15193,
+      "source_subject": "VERFAHREN:,Staatsanwaltschaft Frankfurt am Main — Az. 3110 Js 101829/26,(Abteilung für Wirtschaftskriminalität)",
+      "source_date": "Sat, 21 Nov 2026 20:15:40 +0100",
+      "source_from": "Marco Heyd <m.heyd@sahgreen.de>"
+    },
+    {
+      "filename": "rechtsschadensgutachten-haftung-caspary-steubing-vollstaend.pdf",
+      "sha256": "a1316ed8ed8730f00ab1df6b772dbe80b1b427eb843eaac3c472ac1c710130d8",
+      "size": 14919,
+      "source_subject": "VERFAHREN:,Staatsanwaltschaft Frankfurt am Main — Az. 3110 Js 101829/26,(Abteilung für Wirtschaftskriminalität)",
+      "source_date": "Sat, 21 Nov 2026 20:15:40 +0100",
+      "source_from": "Marco Heyd <m.heyd@sahgreen.de>"
+    },
+    {
+      "filename": "doc00409420261121200006.pdf",
+      "sha256": "eecae419b4c127e923ce866be9dcfe3ca26eb493730e0227095087500270b05d",
+      "size": 1529172,
+      "source_subject": "VERFAHREN:,Staatsanwaltschaft Frankfurt am Main — Az. 3110 Js 101829/26,(Abteilung für Wirtschaftskriminalität)",
+      "source_date": "Sat, 21 Nov 2026 20:15:40 +0100",
+      "source_from": "Marco Heyd <m.heyd@sahgreen.de>"
+    },
+    {
+      "filename": "kantonales-arrestbegehren-lugano-50p-evidenzdossier-1.pdf",
+      "sha256": "94b7b0bb4f805897d55e165431e9138b737545f94181aebc2e8086a35c4b14f9",
+      "size": 109042,
+      "source_subject": "VERFAHREN:,Staatsanwaltschaft Frankfurt am Main — Az. 3110 Js 101829/26,(Abteilung für Wirtschaftskriminalität)",
+      "source_date": "Sat, 21 Nov 2026 20:15:40 +0100",
+      "source_from": "Marco Heyd <m.heyd@sahgreen.de>"
+    },
+    {
+      "filename": "lettera-di-accompagnamento-lugano.pdf",
+      "sha256": "ba1b36481a9225ed52139bb13df8a9e4d71cb3dbe29e7b0985086245ddebef5f",
+      "size": 11667,
+      "source_subject": "VERFAHREN:,Staatsanwaltschaft Frankfurt am Main — Az. 3110 Js 101829/26,(Abteilung für Wirtschaftskriminalität)",
+      "source_date": "Sat, 21 Nov 2026 20:15:40 +0100",
+      "source_from": "Marco Heyd <m.heyd@sahgreen.de>"
+    },
+    {
+      "filename": "Bewertung_T.C.S._SA_1.pdf",
+      "sha256": "f28aace06c9ceb1d7c7affca1b7ac0133d6bfed20e27ddb2d7494f1510f17461",
+      "size": 3401305,
+      "source_subject": "VERFAHREN:,Staatsanwaltschaft Frankfurt am Main — Az. 3110 Js 101829/26,(Abteilung für Wirtschaftskriminalität)",
+      "source_date": "Sat, 21 Nov 2026 20:15:40 +0100",
+      "source_from": "Marco Heyd <m.heyd@sahgreen.de>"
+    },
+    {
+      "filename": "Kreditvertrag_gegengezeichnetpdf.pdf",
+      "sha256": "b422f23a218c15102794ce405850bdf3599f4d951447e2161ea6c2e2087918da",
+      "size": 1497382,
+      "source_subject": "VERFAHREN:,Staatsanwaltschaft Frankfurt am Main — Az. 3110 Js 101829/26,(Abteilung für Wirtschaftskriminalität)",
+      "source_date": "Sat, 21 Nov 2026 20:15:40 +0100",
+      "source_from": "Marco Heyd <m.heyd@sahgreen.de>"
+    },
+    {
+      "filename": "Fwd_Bitte_um_Ihre_Pers_nliche_Freigabe_Auszahlung_Kredit_Vermittlungsprovision_an_Herrn_Krause_Mittelverwendun",
+      "sha256": "9d7f44590509b6f8b865b40994c3acb6d266d34b131f89c600eaf27807063fd7",
+      "size": 100369,
+      "source_subject": "VERFAHREN:,Staatsanwaltschaft Frankfurt am Main — Az. 3110 Js 101829/26,(Abteilung für Wirtschaftskriminalität)",
+      "source_date": "Sat, 21 Nov 2026 20:15:40 +0100",
+      "source_from": "Marco Heyd <m.heyd@sahgreen.de>"
+    }
+  ],
+  "matched_count": 3,
+  "unique_attachments": 14,
+  "total_attachment_bytes": 22168909
+}

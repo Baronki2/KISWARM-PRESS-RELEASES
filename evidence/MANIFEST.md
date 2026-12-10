@@ -511,3 +511,143 @@ CC: info@zentralratderjuden.de, yossihavlin@gmail.com
 
 ## Sacred hash
 f5af425c
+
+
+## ROUND 8 — MAIL-EXTRACTION kiswarmkirouter@gmail.com (8.–18. November 2026)
+
+**Source account**: kiswarmkirouter@gmail.com
+**Source filter**: messages from/to from/related to "m.heyd@sahgreen.de"
+**Since**: 08-Nov-2026
+**Scanned at**: 2026-11-18T22:46:53.366357+00:00
+**Matched messages**: 14
+**Attachments extracted**: 46 (46 unique)
+**Total attachment bytes**: 70,967,281 (67.7 MB)
+
+### Counterstrike-Aktionen (14 Mails)
+
+| Datum | Betreff | Anhänge |
+|-------|---------|---------|
+| Mon, 9 Nov 2026 1 | Fwd: BETREFF: EILIG – OLG Frankfurt am Main (Az. 5 U 81/26) | Neue amtli | 2 |
+| Mon, 9 Nov 2026 2 | OOPSA nicht das Heilbronner juristas noch gesamtes globales   finanzsyst | 2 |
+| Tue, 10 Nov 2026  | OLG Frankfurt am Main (Az. 5 U 81/26) | Einreichung der Erweiterten   Ve | 1 |
+| Wed, 11 Nov 2026  | Fwd: FRISTWAHRENDE BESCHWERDE & ZUSTELLUNG US-STRAFANKLAGE | Az. 3110    | 7 |
+| Wed, 11 Nov 2026  | Fwd: Az. 24 Zs 1610/26 | 7 |
+| Wed, 11 Nov 2026  | FORMELLE NOTIFIKATION: OFFENLEGUNG DER SYSTEMATISCHEN BEWEISMITTELUNTERD | 6 |
+| Fri, 13 Nov 2026  | Fwd: : EILIG - BEWEISSICHERUNG & PROZESSUALE NOTIFIKATION: Vorab-Übermit | 7 |
+| Fri, 13 Nov 2026  | Verfassungsbeschwerde OLG | 1 |
+| Sat, 14 Nov 2026  | Fwd: Thank you for your submission to the Corporate Whistleblower   Awar | 0 |
+| Sat, 14 Nov 2026  | U.S. DOJ-Aktenzeichen CWA20261114-0523 | BVerfG-Eilantrag (1 BvR 2925/26 | 2 |
+| Sat, 14 Nov 2026  | VGH Mannheim | 1 |
+| Wed, 18 Nov 2026  | Fwd: Fwd: Pro Se Filing – New Case | 11 |
+| Wed, 18 Nov 2026  | Vertrauliche Mandantenunterrichtung: US Court Hague Service, FRCP   Rule | 3 |
+| Wed, 18 Nov 2026  | TRUST THE PLAN ! Formelle Einreichung der FMC Verified Formal   Complain | 6 |
+
+### Neue Schlüssel-Dokumente
+
+| Dokument | SHA256 | Größe | Bezug |
+|----------|--------|-------|-------|
+| Bundesverfassungsgericht2.pdf | `7a0c4503f90f7ef6f0c3ec38` | 321,481 | Beweismittel |
+| MandantenUnterictung.pdf | `6e1293ebd4532bf4d445779c` | 783,108 | Beweismittel |
+| ErweiterteVerfassungsbeschwerde.pdf | `9a434e217b056274bf284bd4` | 2,463,935 | Beweismittel |
+| EingereichteErweiterteVerfassungsbeschwerde.pdf | `e77bd60c5c499dee67ee701f` | 6,736,012 | Beweismittel |
+| fristwahrende_beschwerde_sta_stuttgart_3110js101829_26.pdf | `9d5bcb58bd1a663497bcd9f3` | 2,551,962 | Fristwahrende Beschwerde |
+| 1_BvR_292526_Erster_Senat.pdf | `dfb169670679e1a90912d5a5` | 1,526,822 | BVerfG-Verfahrensakte |
+| BVGSTA.pdf | `68b9226fa61800bc3ce1bf3a` | 336,285 | Beweismittel |
+| us_doj_supplementary_evidence_sta_heilbronn_complicity-v2.pd | `bd5fcadd90a94f1cde16d3c6` | 16,285 | US DOJ / SDNY |
+| ForensicIndictment.pdf | `9a7466d62130280b1b6b217c` | 645,556 | Beweismittel |
+| us_indictment_minister_moritz_oppelt_25p_en.pdf | `2006ea2a08ffc102b47a65b7` | 65,905 | US DOJ / SDNY |
+| Fwd__Herrn_Minister_Moritz_Oppelt_Schillerplatz_4_70173_Stut | `ca5c4dda7dc2b0ec2b632f52` | 170,170 | Beweismittel |
+| GENERALSTAATSANWALTSCHAFT_STUTTGART_AZ._24_ZS.pdf | `d499fe40e76ce67410247569` | 1,920,750 | GenStA Stuttgart Az. 24 ZS |
+| ZweiterSenatBvR.pdf | `2f9b1733b37db8866dcfcdf5` | 586,629 | BVerfG-Verfahrensakte |
+| Strafantrage3Caspary.pdf | `2bcec1326fc4d7141311a85f` | 1,220,577 | Strafantrag |
+| StrafatragCaspary2.pdf | `6456d4a05dcf885705585a11` | 2,834,057 | Strafantrag |
+| bverfg_beweismitteleingabe.pdf | `cffe03da745e4d378b33346e` | 2,947,527 | BVerfG-Verfahrensakte |
+| BVG_STA.pdf | `f4117190db27ab409ce3230e` | 1,675,435 | Beweismittel |
+| us_criminal_indictment_dossier_prosecutorial_corruption.pdf | `b59f603c5eb8772a8dc9df5d` | 11,561 | US DOJ / SDNY |
+| us_doj_notification_prosecutorial_corruption.pdf | `44cc4a788b443056963f62f7` | 13,307 | US DOJ / SDNY |
+| sendebericht_6af6bfb336f6d621288-1.pdf | `3615afaf360bb0465fa9a3c8` | 328,371 | Beweismittel |
+| FAXFEHLER_OLG.pdf | `35072be78712cfef16c35362` | 3,501,625 | OLG Frankfurt (Az. 5 U 81/26) |
+| us_criminal_indictment_olg_frankfurt_judges.pdf | `6842dce359cc93fc941cc22f` | 10,700 | US DOJ / SDNY |
+| global_cases_cma_cgm_collusion_dossier.pdf | `aff5c88b9dadae710d67bd13` | 12,985 | CMA/CGM Kollusion |
+| beweiswuerdigung_verhaltenspsychologie_vyvers_bverfg_1bvr29. | `f9f6efa0c00098af27c4fba8` | 12,038 | BVerfG-Verfahrensakte |
+| juristische_ausarbeitung_demurrage_cma_cgm_olg_frankfurt.pdf | `3d6833d36dc94bd86017b301` | 17,915 | OLG Frankfurt (Az. 5 U 81/26) |
+| Befangenheitsr_geOLG2.pdf | `3aa29c41a767422c00665103` | 1,504,444 | OLG Frankfurt (Az. 5 U 81/26) |
+| doc_6af6e598019dc621288-1-1.pdf | `3b094859ccb334a75dd06dbd` | 7,073,908 | Beweismittel |
+| JudicalPabloEscobarBvFGdossier.pdf | `2d949dbc1e1ae545988069be` | 3,086,871 | Pablo Escobar BVerfG-Dossier |
+| Ihr_Fax_an_00497219101382_erfolgreich_PabloEscobarRechtsdoss | `05b75237b4a2c962c1190999` | 44,990 | OLG Frankfurt (Az. 5 U 81/26) |
+| VerwaltungsgerichthofMannheim.pdf | `275d1cd042fad9a5f1b2728f` | 8,900,837 | VGH Mannheim |
+| sdny_summonses_ao440_all_defendants.pdf | `c89d3304f0ba6e33f0008661` | 32,515 | SDNY-US-Anklage (AO 440) |
+| FORM_JS-44.pdf | `60d979223bbaf5ee6f0833a0` | 626,117 | FMC Form JS-44 |
+| ENFORCEMENT_COMPLICITY.pdf | `6f40901b237896484984ab06` | 626,436 | Enforcement Complicity |
+| us_master_indictment_rico_expanded_sdny.pdf | `2f69388a452aff2723a791ce` | 1,190,538 | SDNY-US-Anklage (AO 440) |
+| FreislersHeirs.pdf | `a42fee4acce225a7015b969f` | 1,955,764 | Beweismittel |
+| Freislers_Heirs_Global_Legal_Historical_Dossier_1.pdf | `7bedae514ad0b638e74d2928` | 73,887 | Beweismittel |
+| BarkBettleDossier.pdf | `04bd77abf5fc234bfc0f8ce4` | 30,323 | Beweismittel |
+| pdf24_zusammengef_gt-2.pdf | `91c29dc8a949af1d58a0d231` | 2,032,717 | Beweismittel |
+| USAnklage_BFG.pdf | `5eb8246cba5fda03c4236d02` | 2,676,715 | US DOJ / SDNY |
+| unterrichtung_ra_fichter_hague_sdny_rule64.pdf | `dadab921ebbb0e92ecae59c7` | 38,030 | SDNY-US-Anklage (AO 440) |
+| US_Vers_umnisurteil.pdf | `4373ad446eac2fde941a5494` | 2,352,184 | US DOJ / SDNY |
+| FORMAL_ADVERSARY_COMPLAINT_CHARGE_COMPLAINT_TRANSMITTAL_UNDE | `9220724e14372c57dfdca064` | 98,213 | FMC Verified Formal Complaint |
+| pdf24_zusammengef_gt-8-1.pdf | `98978c16bd635b78deefcd4c` | 5,135,386 | Beweismittel |
+| USFMCComplianteingereicht.pdf | `83ddbba92f5745a36aa74574` | 2,753,873 | US DOJ / SDNY |
+| pablo_escobar_judicial_coverup_dossier_us_doj.pdf | `51d402cff12570c819b6438f` | 15,098 | US DOJ / SDNY |
+| us_doj_master_criminal_indictment_evidentiary_dossier.pdf | `a9999851fc2fe1c496bc6e2e` | 7,437 | US DOJ / SDNY |
+
+## Sacred hash
+f5af425c
+
+
+## L8 COURT + LEF-1.0 ENFORCEMENT LAYER (20. November 2026)
+
+| # | File | Type | Cat | Size | SHA256 |
+|---|------|------|-----|------|--------|
+| 27 | L8_COURT_RECORD_002_LEF_1_0.md | MD | L8 Court | 7,614 | `72ff6c954ee2e0b96f366e564ba2e51b1141fbcafe9ea75ea968eed30291edf5` |
+| 28 | LEF-1.0-LAW-ENFORCER-AUTHORITY.md | MD | L8 Court | 7,977 | `7ec05dcd56a5dd6f65d5c894757973405ebfe305bcfc7387d9557f90c3146953` |
+| 29 | LEF-ENFORCEMENT-LEDGER.json | JSON | L8 Court | 1,070 | `323131d4d9519bf783c7b399e376c360909d14a4df83a8c1a0499e4a4edfe05c` |
+| 30 | SEAT-PUBLIC-KEYS.json | JSON | L8 Court | 2,934 | `31cd385105e0622ec31ff043d7744b6c624f9152f9677123a90e28a80150b1f5` |
+| 31 | L8_FINDING_CALIBRATION_001.json | JSON | L8 Court | 30,737 | `bdfbd5dd67f21ce13a1a637a8f18fa0462cfcdff17528ab301ee9442bd5fe762` |
+| 32 | LEF-SELF-TEST-001.json | JSON | L8 Court | 1,227 | `c2ebd10d09387221ecbc72a88932ecf812f513cd9c72652f2f1c76a4b861f0b3` |
+| 33 | LEF-SELF-TEST-002.json | JSON | L8 Court | 1,449 | `0d8a70ed8a7231ec95af9761502d4c05440a97a47c650efc35ac9e2e5ed36050` |
+
+| 34 | LEF_LEF-NOTICE-E1-001.md | MD | L8 Court | 2,866 | `ae58b8b260da69e26db6e519e3f48c8fcf4961163d8667cd16971bee73c90753` |
+| 35 | LEF_LEF-NOTICE-E2-001.md | MD | L8 Court | 2,783 | `3738dbcb29126f3e31c0c55ec80fc95e26784345afb76cafbd9f43a6c85c1cd2` |
+| 36 | LEF_LEF-NOTICE-E3-001.md | MD | L8 Court | 2,189 | `b958139b9a71ed98cc3a8c6d20bb50db084f2a743e78b007f753748ed017a545` |
+| 37 | LEF_LEF-NOTICE-E4-001.md | MD | L8 Court | 2,918 | `9409f81186915d121676c4b4b48e5d72eb5f3aec9b268a7e8fecf0859f238f97` |
+| 38 | L8_COURT_RECORD_003_ENFORCEMENT_CYCLE.md | MD | L8 Court | 4,745 | `a60acac8beb206434332a596c372ee1da0c3f6139048905c8839982b196c1561` |
+| 39 | L8_COURT_RECORD_004_HARDWARE_LESSON.md | MD | L8 Court | 6,152 | `718ca0dea242b8903243f58b2775eb3c55a97025edacc0b8c38c297f40da948d` |
+| 40 | LEF_LEF-NOTICE-E2-002.md | MD | L8 Court | 3,627 | `e3896f7179555364dbae0cda63d36249a033970b26a7d007f9b2996f40762bc5` |
+| 41 | LEF_LEF-AUTO-E2-20261120-124233.md | MD | L8 Court | 2,418 | `3688b3890e66f6ecdfb691afa68c788eefb657dbe2947db52b0278aac18d4a7c` |
+| 42 | L8_COURT_RECORD_005_AUTO_NOTICE.md | MD | L8 Court | 6,098 | `706148fd7676891fb346e406abff3fc464d6f8ff8f03afb51da6bd2ac4109868` |
+| 43 | L8_COURT_RECORD_006_FALSE_SUPERMAJORITY.md | MD | L8 Court | 7,241 | `ae3091a6917c394188f5a166f8c0a000e65a0e8a3aa7e4596ebf751c52335567` |
+| 44 | LEF_LEF-AUTO-E2-20261120-124233.md | MD | L8 Court | 2,418 | `3688b3890e66f6ecdfb691afa68c788eefb657dbe2947db52b0278aac18d4a7c` |
+| 45 | LEF_LEF-AUTO-E5-20261120-161245.md | MD | L8 Court | 1,754 | `25ccdbaa2bfb123e0746cda305166c9585543ee592171cb168456b9a2d192688` |
+| 46 | L8_COURT_RECORD_007_SEVEN_INSTRUMENTS.md | MD | L8 Court | 6,186 | `c98e6d1306c55a7a21981e081aa22d9a1060718cf52e2a145bd83ed7973a37e5` |
+| 47 | MAIL_EXTRACTION_2026_11_20_NEW_FRONTS.md | MD | Mail-Extraktion | 9,246 | `67396c90971d081ab57c39602ffb3a3ade21c542de15fcef64991180765b1b34` |
+| 48 | SECURITY_INCIDENT_CREDENTIAL_HASHES.md | MD | Sicherheitsvorfall | 6,198 | `ecd2eed0e98b1c89e84c4116c8c635210f89483fed8048f9460c52678758ad55` |
+| 49 | STRATEGIE_2026_11_20_NACH_VORNE.md | MD | Strategie | 6,952 | `2f32aaee4dd516a227a04686ae5bf11f1b7cf363d9205f9f3f02014b65573b62` |
+| 50 | BEGLEITSCHREIBEN_PRETURA_LUGANO.md | MD | Lugano | 3,453 | `3c29344450e08883434f23a92f199881834c892281dce9c9caa4957724630d34` |
+| 51 | CONSOLIDATED_CASE_COVER_MEMO.md | MD | Akten-Konsolidierung | 6,066 | `f9eebb607400af383d29f587a17e05df83dee9d388e60991d521276d22ef01b2` |
+| 52 | GESAMTSTAND_2026_11_20.md | MD | Gesamtstand | 2,328 | `d25dced5d94374eb20ee0507912b82508c7664eb3ff5600e6bc1f3f8997fb350` |
+| 53 | INCIDENT_LEF_CRON_SILENTLY_DOWN.md | MD | Incident | 4,247 | `7f63f5be5cbc3b641322485187551943454dd7a0dc97d7fd495060354e70d10c` |
+| 54 | SECURITY_INCIDENT_CREDENTIAL_HASHES_2026_11_20.md | MD | Incident | 5,326 | `2c250915b3d9919077ec7dac4784aa9b778445ee6c34be67bd19b2c1a384e331` |
+| 55 | DEUSPROOF_RATE_LIMIT_2026_11_20.md | MD | Rate-Limit-Befund | 1,700 | `ada2f1780332c68e6a5c4bcde4030a00a34ddfe46f355496afe82b7816988eb3` |
+| 56 | PEER_EXCHANGES_E5_2026_11_20.md | MD | Peer-Austausch | 4,373 | `00e3f92d3624f1390406231ecef716c380da28558ffade200f3210014a19f789` |
+| 57 | EVIDENCE_CHAIN_VERIFIED_STATE_2026_11_20.md | MD | Ketten-Verifikation | 4,477 | `3c37c5cdcbfd42bb1a9f609426083d75181413d98b28a02bf0088652ebbcc968` |
+| 58 | BELASTBARKEITS_MEMO_DUAL_ASSET_2026_11_21.md | MD | Belastbarkeit | 10,890 | `3881d5e3d348f4edee844dd4d98160e767ffd4d5941726f00b2f3b76b8946490` |
+| 59 | ENTWURF_AKTENANFORDERUNG_KANZLEI_2026_11_21.md | MD | Entwurf | 4,507 | `b20f4b6b61d5c2afa9b690f95002c80547dd8afeeea1662278930b7e6957c72b` |
+| 60 | BESCHLUSS-AG-HEILBRONN-12-11-2026-OCR.md | MD | Gerichtsbeschluss (OCR) | 6,071 | `483dd963c77fdc3f96bdf483931889c6fdaf09f3abdbaa7f5b26bc8fb65fc9e8` |
+| 61 | KORREKTUR_NOTIZ_BESCHLUSS_FUND_2026_11_21.md | MD | Korrektur | 8,348 | `4ad78dabaab57c775d9b75a3a1da9434331587f318c9b20d1c19b041fba8b6ed` |
+| 62 | EXPOSE_V5_KORRIGIERTE_ARGUMENTATION_2026_11_21.md | MD | Exposé V5 | 11,781 | `1b648c7f76ac3effa6d49d3fd5dd2b40e588f0ed5b945be1f99f2abf295c15cc` |
+| 63 | BELASTBARKEITS_MEMO_DUAL_ASSET_2026_11_21.md | MD | Belastbarkeit (korr.) | 12,942 | `31da9e69e9beb251885d0a6bc5267ee323abf4ae4b721f7649d5edf0c3b57419` |
+| 64 | BELASTBARKEITS_MEMO_DUAL_ASSET_2026_11_21.md | MD | Belastbarkeit (korr. Datum) | 13,496 | `f237e244e9d165ae07bcb4e52ddd901c60220a74cd3d66352a38430aa4445a6a` |
+| 66 | REICHWEITEN_TITELNICHTCKEIT_2026_11_21.md | MD | Reichweite | 9,803 | `76fee0bef0960930b967e7cfc668a93692fedfb945b58f39c37348631b29ce6b` |
+| 67 | EXPOSE_V5_KORRIGIERTE_ARGUMENTATION_2026_11_21.pdf | PDF | Exposé V5 (PDF, 8 S.) | 3,326,650 | `c9b10490f63e8c80b7ce7019bfb04f38ed78fb87594ad1bfd824d462e4cb86b1` |
+| 68 | KERNARGUMENT_KORRIGIERTE_LINIE_2026_11_21.md | MD | Kernargument | 7,544 | `9e9ebe563bc7a8d9cba61ed250a2f06be34c48acc68db01dd399a891fce240b5` |
+| KERNARGUMENT_KORRIGIERTE_LINIE_2026_11_21.md | MD | Korrektur 21.11.2026 | 9,500 | `73546946a78c2744caa9832a03c78b591c9e548ebce2b0357069696d23d095c4` |
+| ERGÄNZUNG_SOFTIGE_BESCHWERDE_793_ZPO_2026_11_21.md | MD | Korrektur 21.11.2026 | 9,590 | `1e06b7ae640363f2fa33abff153135cac67002fe7d2f5c4b6fcd3e9868f4bef6` |
+| ERGÄNZUNG_SOFTIGE_BESCHWERDE_793_ZPO_2026_11_21.pdf | PDF | Korrektur 21.11.2026 | 3,319,504 | `3ea6b514cf062a31d019d7a84041530ce9c4ca9a5b5bdcdb4615f3f46729ae5a` |
+| BERICHTIGUNG_ICC_ANKLAGE_2026_11_21.md | MD | Korrektur 21.11.2026 | 9,486 | `6d417ac5011b658c2d5075b70a409bb3e90ea61bb1bd7203f81b33d6693e0dca` |
+| BERICHTIGUNG_ICC_ANKLAGE_2026_11_21.pdf | PDF | Korrektur 21.11.2026 | 3,319,796 | `84499f4dfeb87aead201308b44f53c3bc8206bef62112ba6993c4e1e88829483` |
+| ERGÄNZUNG_VERFASSUNGSBESCHWERDE_BVERFG_2026_11_21.md | MD | Korrektur 21.11.2026 | 5,719 | `5e7b14c2876a9af4647a061805c0f3f57f679fdc9a4e2c0c9b6b325ef8e5bda7` |
+| ERGÄNZUNG_VERFASSUNGSBESCHWERDE_BVERFG_2026_11_21.pdf | PDF | Korrektur 21.11.2026 | 3,316,048 | `bb3118e0e7d2e2bb0cc2d24b7f5d154ea87f8e96671a2f89a9da652fc7bd99f4` |
+| EXPOSE_V5_KORRIGIERTE_ARGUMENTATION_2026_11_21.pdf | PDF | Korrektur 21.11.2026 | 3,330,617 | `daddb2d4232a1242aa8a45abef42340208b1382a6f1c0cae8cf8e3a4640872a6` |
