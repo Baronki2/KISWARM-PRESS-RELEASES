@@ -1,0 +1,147 @@
+=== SEITE 1 ===
+PETITIONSFUHRER / EINREICHER: ADRESSAT:
+S.A.H. GmbH i.L. (GF Marco Paolo Heyd) Petitionsausschuss des Hessischen Landtages
+Staatlich registrierter Whistleblower (BfJ-ID: Schlossplatz 1-3
+44f05e3b-4ed5-487f-8fe3-91e8ce858679) 65183 Wiesbaden
+Petitionsführer Deutscher Bundestag (Pet.-Reg. 210581) Email: petitionsausschuss@ltg.hessen.de
+Römerstraße 70, D-74078 Heilbronn | Email: m.heyd@sahgreen.de Datum: 19. November 2026
+PARLAMENTARISCHE UBERMITTLUNGSERLAUTERUNG
+ZUM RECHTSGUTACHTEN
+Systemische Justizverweigerung, verfassungswidrige Verfahrensführung (Judicial Capture) und
+Dienstaufsichtsrelevanz am Oberlandesgericht Frankfurt am Main (5. Zivilsenat — Az. 5 U 81/26)
+nn,
+EILIGE PARLAMENTARISCHE RECHTSAUFSICHTS- UND DIENSTAUFSICHTSEINGABE:
+Mit diesem Schriftsatz wird dem Petitionsausschuss des Hessischen Landtages das wissenschaftlich-forensische
+Rechtsgutachten zur Aufdeckung struktureller Missstände, schwerwiegender Verfassungs- und Gesetzverstöße sowie
+prozessualer Abdeckung transnationaler Wirtschaftskriminalitat am Oberlandesgericht Frankfurt am Main (5.
+Zivilsenat, Az. 5 U 81/26) vorgelegt. Die Eingabe dient der parlamentarischen Transparenzmachung, der Erflehung
+landtagsbezogener Kontrollmaßnahmen bezüglich der Hessischen Justizverwaltung (Art. 47, 50 Hessische
+Verfassung) sowie der förmlichen Anzeige dienstrechtlich relevanter Amtspflichtverletzungen.
+1. Auslöser und Ausgangssachverhalt: Transatlantischer Logistikbetrug
+Gegenstand des Ausgangsverfahrens vor dem Landgericht Frankfurt am Main (Az. 3-02 O 79/24) und dem
+Oberlandesgericht Frankfurt am Main (Az. 5 U 81/26) ist eine schwerwiegende Logistik-Erpressung und
+Demurrage-Extortion im Hamburger Hafen. Der globale Seefrachtführer CMA CGM S.A. (Marseille) sowie deren
+deutscher Abrechnungsagent QCS Quick Cargo Service GmbH blockierten im Juli/August 2024 zwei
+40-Fuß-Flat-Rack-Container (TCLU6069846 und TCLU6070370; Booking Ref. GGZ2158028) mit zwei neuwertigen Isuzu
+EM7 Spezial-Lkw-Fahrgestellen (VINs: LETYEDG2XPH044357 und LETYEDG27PH045109) über 45 Tage hinweg
+völkerrechtswidrig unter dem Vorwand angeblicher 'Batteriedefekte'.
+Diese Behauptung war vorsätzlich wahrheitswidrig: Schriftliche E-Mail-Auftragsbestätigungen vom 19. und 22. Juli
+2024 belegen unwiderlegbar, dass die Fahrzeuge batterielose, reine Rollchassis waren. Die künstlich erzeugte
+45-Tage-Verzögerung (eine 1.400%ige Abweichung vom üblichen 3-Tage-Hafenabwicklungsstandard) wurde
+systematisch genutzt, um unberechtigte Demurrage-, Detention- und Storage-Gebühren in Höhe von 27.890,00 EUR
+netto / 29.890,00 EUR netto (35.569,10 EUR brutto) zu erzeugen und das Frachtgut als Druckmittel zur Erzwingung
+unberechtigter Zahlungen zu kapern.
+2. Systematische Umsatzsteuerhinterziehung (8 370 AO / § 10 UStG) &
+Offshore-Diversion
+Das vorgelegte Rechtsgutachten legt offen, dass die Praxis der CMA CGM und QCS eine systematische,
+grenzüberschreitende Umsatzsteuerhinterziehung darstellt. Mit dem gesetzlichen Auslaufen des Freihafens Hamburg
+zum 01.01.2013 (Gesetz vom 24.01.2011) wurde das gesamte Hafengebiet zum umsatzsteuerlichen Inland (8 10 Abs.
+1 UStG). Inland-Demurrage-Leistungen unterliegen seither zwingend der deutschen 19%igen Umsatzsteuer.
+QCS und CMA CGM deklarieren diese Gebühren jedoch bis heute rechtswidrig als steuerfreie 'durchlaufende Posten’ (8
+10 Abs. 1 S. 5 UStG). QCS zog 19% Vorsteuer aus den CMA-CGM-Rechnungen ab, stellte der S.A.H. GmbH i.L. jedoch
+Beträge ohne ausgewiesene Umsatzsteuer in Rechnung und vereinnahmte die Differenz (5.299,10 EUR pro Charge) als
+illegalen Gewinn. Banküberweisungsbelege offenbaren zudem, dass die Gelder nicht an die Konzernzentrale in
+Marseille, sondern über die belgisch/niederlandische Intermediär-Gesellschaft CMA CGM Securities B.V. umgeleitet
+wurden.
+BG
+(le
+4
+
+
+=== SEITE 2 ===
+3. Der Justizskandal am OLG Frankfurt am Main (5. Zivilsenat): Kaperung und
+
+Abdeckung
+
+Anstatt diesen kriminellen Machenschaften im Berufungsverfahren Az. 5 U 81/26 Einhalt zu gebieten, wandelte sich der
+
+5. Zivilsenat des OLG Frankfurt am Main (VorsRi'inOLG Willoughby, RiOLG Dr. Nordmeier, RiOLG Dr. Otto) zum
+
+prozessualen Schutzschild der Schiffsfracht-Syndikate (Judicial Capture). Folgende eklatante Rechts- und
+
+Verfassungsbrüche wurden forensisch nachgewiesen:
+
+Tatbestand / Rechtsverletzung Prozessuale Auswirkung & Normenverstoß
+
+Zustellungsvereitelung (8 172 ZPO) Der PKH-Ablehnungsbeschluss vom 15.09.2026 wurde der legitimierten Kanzlei
+Fichter & Kollegen (Bestellung v. 25.09.2026) bis heute NIEMALS zugestellt,
+Stattdessen erfolgte am 24.10.2026 eine formunwirksame Parteizustellung.
+
+Konstruktion einer Schein-Säumnis (8 522 Am 29.10.2026 erließ der Senat einen Hinweisbeschluss nach § 522 ZPO unter
+
+ZPO) Vorgaukelung einer Fristversäumung. Dies bricht bindende BGH-Rechtsprechung
+(BGH VI ZB 23/20, IX ZB 9/22), wonach Fristen bis zur Anwaltszustellung nicht laufen.
+
+Bruch der eigenen Selbstbindung Mit Schreiben vom 06.07.2026 sicherte VorsRi'inOLG Willoughby schriftlich zu, dass
+bis zur PKH-Bescheidung unverschuldetes Fehlen der Postulationsfähigkeit vorliegt.
+Der spätere Verwerfungsversuch verstößt treuwidrig gegen Art. 20 Abs. 3 GG.
+
+Kollusion & Gehörsverletzung (Art. 103 GG) Der Beklagtenvertreter (RA Vyvers / Arnecke Sibeth Dabelstein) fungierte in
+Ex-Parte-Schriftsätzen (05./09.11.2026) als Schutzschild für die abgelehnten Richter.
+Der Senat verweigert jegliche Befangenheits- und Beweisprüfung (8 42 ZPO).
+
+4. Internationales Ausmaß & Amtliche Notifizierungen
+
+Der Justizskandal am OLG Frankfurt am Main beschränkt sich nicht auf das Land Hessen, sondern hat massive
+
+internationale Konsequenzen. Die Vorfälle wurden behördlich und gerichtlich auf höchster Ebene notifiziert:
+
+* U.S. Federal Maritime Commission (FMC Ref.-Nr. 20260440): Offiziell rechtshängige Charge Complaint unter 46
+
+U.S.C. 8 41310 & OSRA 2022 wegen völkerrechtswidriger D&D-Erpressung und Ladungsentziehung.
+
+- U.S. Department of Justice (DOJ Intake Tracking CWA20261114-0523): Bestätigte Registrierung im Corporate
+
+Whistleblower Awards Program bezüglich Civil RICO (18 U.S.C. 8 1964(c)) und FCPA-Justizkorruption.
+
+« Bundesverfassungsgericht (BVerfG Az. 1 BvR 2925/26 & 2 BvR 2144/26): Anhängige Verfassungsbeschwerden
+
+wegen Entzugs des gesetzlichen Richters (Art. 101 12 GG) und Gehörsverletzung.
+
+* Europäische Staatsanwaltschaft (EPPO PP.00997_2026_DE): Ermittlungen wegen grenzüberschreitenden
+
+EU-Mehrwertsteuerbetrugs.
+
+* Zertifizierte Schadens-Baseline: 156.849.028,59 EUR nach Swiss GAAP FER 10 / DCF-Gutachten Dr. Geiss (Notar
+
+Bachmayer UVZ 1538/2023) bzw. $470.547.085,77 USD Treble Damages Demand.
+
+5. Konkretes Petitionsbegehren an den Hessischen Landtag
+
+Der Petitionsausschuss des Hessischen Landtages wird im Rahmen seiner verfassungsrechtlichen Kontrollfunktion
+
+über die hessische Justizverwaltung um folgende parlamentarische Maßnahmen gebeten:
+
+1. Einleitung einer parlamentarischen Untersuchung: Überprüfung der Gerichts- und Zustellabläufe am OLG Frankfurt
+
+am Main (5. Zivilsenat) zur Aufklärung der strukturellen Zustellungsvereitelung (8 172 ZPO).
+
+1. Dienstaufsichtliche Maßnahmen: Aufforderung an das Hessische Ministerium der Justiz und für Rechtsstellung zur
+
+Prüfung dienstaufsichtsrechtlicher und disziplinarischer Schritte gegen die beteiligten Berufsrichter (VorsRi'inOLG
+
+Willoughby, RiOLG Dr. Nordmeier, RiOLG Dr. Otto).
+
+1. Gewährung des Whistleblowerschutzes: Durchsetzung des gesetzlichen Repressalienverbots nach § 36 HinSchG
+
+zugunsten des eingetragenen Whistleblowers (BfJ-ID: 44f05e3b-4ed5-487f-8fe3-91e8ce858679).
+
+1. Aussetzung des Verwerfungsverfahrens: Anregung an die Justizverwaltung zur Sicherung der verfassungsmäßigen
+
+Ordnung bis zur Beendigung der Prüfungen des BVerfG und der U.S. FMC.
+
+we .
+wo Cee
+
+
+=== SEITE 3 ===
+FÜR DIE PETITIONSFÜHREBIN / WHISTLEBLOWER:
+
+MARCO PAOLO HEYD
+
+Liquidator, S.A.H. GmbH i.L.
+
+Staatlich registrierter Whistleblower (BfJ-ID: 44f05e3b-4ed5-487f-8fe3-91e8ce858679)
+Petitionsfiihrer Deutscher Bundestag (Pet.-Reg. 210581)
+
+Vertreter der T.C.S. Tactical Combat Systems SA (Lugano)

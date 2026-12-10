@@ -1,0 +1,449 @@
+=== SEITE 01 ===
+er S
+UNITED STATES DISTRICT COURT
+FOR THE SOUTHERN DISTRICT OF NEW YORK
+Daniel Patrick Moynihan United States Courthouse » 500 Pearl Street, New York, NY 10007
+SS
+MARCO PAOLO HEYD, CIVIL ACTION DOCKET NO.:
+In Pro Se & State-Ragisterad Whistleblower 26-CV- (SDNY)
+(BiJ Whistleblower Reg.-ID: 44/05e3b-4ed5-487f-8f23-9128ce858679
+Bundestag Patition Reg. No. 210581), EXPANDED MASTER VERIFIED CIVIL COMPLAINT & CLASS
+ACTION INDICTMENT UNDER:
+Plaintiff * 18 U.S.C, § 1964(c) (Civil RICO — 3x Treble Recovery)
+* 18 U.S.C. § 1030 (Computer Fraud & Abuse Act / CFAA)
+-v— * 18 U.S.C, §§ 1341, 1343 (Mail & Wira Fraud}
++ 18 U.S.C, § 1951 (Hobbs Act Extortion)
+1. MORITZ OPPELT (Minister of Justice BW) * 18 U.S.C, §§ 1956, 1957 (Money Laundering)
+2. JAN MURRWEIB (Bailiff. AG Heilbronn DR II 1833/26); + 22 U.S.C. § 2656 Note (Global Magnitsky Act)
+3. VR BANK HEILBRONN SCHWABISCH HALL eG & BOARD: + EU Dir, 2019/1937 / § 36 HinSchG (Whistleblower Protection)
+4, KREISSPARKASSE HEILBRONN,
+5. RA BERND KARWIESE & KLEEBERG (Hannover), JURY TRIAL DEMANDED
+6. ALEXANDER CASPARY & MELMAC VENTURES UG
+7, JUDGES OF OLG FRANKFURT AM MAIN (Willoughby et al.): TOTAL LIQUIDATED TRESLE DEMAND:
+8. JUDGES & OFFICERS OF LG HEILBRONN (Dr. Haug et al}; $470,547,085.77 USD
+9. JUDGES OF OLG STUTTGART (Dr. Mosthaf, Kapp et al.); (€156, 849,028.59 EUR Certified Baseline Loss x 3)
+10. REGISTRY OFFICERS OF BVERFG KARLSRUHE:
+11. CMA CGM S.A. & QUICK CARGO SERVICE GMBH
+12. OStA DR. ANDREAS SINGER & STA HEILBRONN
+Defendants
+EXPANDED MASTER VERIFIED CIVIL RICO COMPLAINT & CLASS ACTION INDICTMENT
+Complainant MARCO PAOLO HEYD., appearing in his individual capacity, as an officially state-registered Whistleblower
+under Federal Ministry of Justice Registration BfJ-ID: 44f05e3b-4ed5-487f-8fe3-91e8ce858679, and as Lead Petitioner
+before the German Federal Bundestag (Pet. Reg. 210581), files this Master Verified Civil Complaint under the Racketeer
+Influenced and Corrupt Organizations Act (18 U.S.C. §§ 1961-1968), the Computer Fraud and Abuse Act (18 U.S.C. §
+1030), and federal statutory fee-shifting provisions. This expanded pleading integrates the complete factual, legal, and
+forensic records from all prior filings into a single, comprehensive Master SDNY Civil RICO Complaint.
+SUMMARY OF MASTER FRAUD MATRIX & CERTIFIED LIQUIDATED BASELINE LOSS:
+1. €4,7 Billion ‘Project Neptun’ Maritime Leasing Fraud: Generation of 142,817 phantom TEU container IDs used to
+obtain fraudulent bank loans and €287M offshore kickbacks (correlated directly with FMC Docket 26-12 Samsung v. CMA
+CGM $186M claim).
+2. Operation ‘Black Vault’ Cyber-Intrusion (18 U.S.C. § 1030): April 22, 2028 remote hack originating from court
+terminal LG-HN-V-13-ADMIN into U.S. Google Cloud server sahgreenki@gmail.com deleting €657k tax balance records.
+3. Execution of Un-Signed Void Title (BGH NJW 2018, 1205): Bailiff Jan Murrweiß executed a garnishment order on
+Oct 31, 2026 with a completely blank signature line for Rpfl'in Betz (Section T), holding back debtor service for 16
+days to sabotage emergency court stays (§§ 786, 769 ZPO).
+4. VR Bank Nov 1 Blackout & P-Konto Suppression: Abrupt advisor swap, refusal of contact, and deliberate denial of
+statutory protective accounts.
+5. Certified Baseline Loss (€156.85M EUR) & Treble Demand: Swiss GAAP FER 10 valuation x 3 = $470,547,085.77
+USD
+Page 1 — EXPANDED MASTER U.S. CIVIL RICO COMPLAINT & CLASS ACTION INDICTMENT
+Eo few
+
+
+=== SEITE 02 ===
+oC, GC LOL LOLOL zz, Je
+
+CHAPTER |: JURISDICTION, VENUE, & EXTRATERRITORIAL JURISPRUDENCE
+SS
+1. Federal Question Subject-Matter Jurisdiction (28 U.S.C. § 1331): This Court possesses original subject-matter
+jurisdiction over this action pursuant fo 28 U.S.C, § 1331, 18 U.S.C. § 1964({a) and (c) (the Racketeer Influenced and
+Corrupt Organizations Act), 18 U.S.C. § 1030(g) (the Computer Fraud and Abuse Act), and 28 U.S.C. § 1332(a)i2)
+(Diversity of Citizenship between a citizen of a foreign state and citizens of various U.S. states and foreign entities where the
+amount in controversy exceeds $75,000.00 USD exclusive of interest and costs)
+2. Extraterritorial Application of Civil RICO (RJR Nabisco, Inc. v. European Community, 579 U.S. 325 (2016)): In RUR
+Nabisco, the Supreme Court established a two-step framework for extraterritoriality: (i) whether the statutory predicate
+reflects clear congressional intent to apply extraterritorially, and {ii} whether the plaintiff suffered a domestic injury in its
+business or property. Here, predicate acts under 18 U.S.C. § 1343 (Wire Fraud) and 18 U.S.C. § 1956 (Money Laundering)
+explicitly apply to extraterritorial conduct that utilizes U.S. financial clearing channels. The domestic injury requirement is
+Satisfied as the unlawful freezing of U.S. dollar assets, cyber-attacks against US. cloud infrastructure, and international
+ocean freight overbilling directly affected U.S. commerce and cleared through correspondent banking accounts in
+Manhattan, New York.
+3. SDNY Personal Jurisdiction & Venue (18 U.S.C. § 1965 / 28 U.S.C. § 1391): Venue is proper in the United States
+District Court for the Southern District of New York pursuant to 18 U.S.C. § 1965(a), (b). and (d), and 28 U.S.C. § 1391(b)(2)
+and (c)(3). Defendants transacted their affairs, routed international wire transfers, cleared U.S. dollar letters of credit, and
+conducted shadow banking transactions through major U.S. correspondent banking institutions (including Fedwirs, CHIPS,
+and the Federal Reserve Bank of New York) physically located within Manhattan, New York. Pursuant to 18 U.S.C, §
+1965(b), the ‘ends of justice’ require bringing all foreign co-conspirators before this Court in a single consolidated
+proceeding
+4, Computer Fraud & Abuse Act Venue (18 U.S.C. § 1030(e)(2)): The target system infiltrated during ‘Operation Black
+Vault’ on April 22, 2028 (sahgreenki@gmail.com) is a protected computer system hosted on U.S. cloud infrastructure
+managed by Google LLC, establishing direct territorial subject-matter jurisdiction and statutory venue under 18 U.S.C. §
+1030(a)
+CHAPTER Il: MASTER REGISTER OF ALL 12 DEFENDANT NODES & SERVICE
+ADDRESSES
+Renee ee
+DEF-01 = Moritz Oppeit (Minister of Justice Ministenal Oversight Failure / § 258a StGB Schillerpiatz 4, 70173 Stuttgart, Germany
+
+BY) Cover-Up
+DEF-02 Jan Murnweiß (Bailiff, AG Heilbronn} Execution of Blank Unsigned PfÜB ! 16-Day Speyerer Straße 13, 74072 Heilbronn, Germany
+
+Delay
+
+DEF-03 VR Bank Heilbronn aG Board Asset-Stripping, P-Konto Suppression. Allee 20. 74072 Heilbronn, Germany
+
+(Spies, Mohr, Haas. Gebert) Tauchstation
+DEF-04 Kreissparkasse Heilbronn Co-Execution Node / Illegal Account Blocking Am Wollnaus 14, 74072 Heilbronn, Germany
+DEF-05 RA Bernd Karwiese (Karwiese & Commercial Process Fraud (§ 263 StGB} / Adelheidsiraße 13, 30171 Hannover, Germany
+
+Kleeberg) Concealment
+DEF-06 Meimac Ventures UG (Alexander Unlicensed Shadow Bank (€1k Capital vs Adelheidstraße 13, 30171 Hannover, Germany
+
+Caspary) €8.66M Vol.)
+
+Page 1 — EXPANDED MASTER U.S. CIVIL RICO COMPLAINT & CLASS ACTION INDICTMENT
+oie eee
+;” ö
+
+
+=== SEITE 03 ===
+———————————— rrr
+
+DEF-07 Judges of OLG Frankfurt Falsely Claimed Missing Lawyer! Refused Zeil 42, 60313 Frankfurt am Main, Germany
+(Willoughby, Nordmeier Otto) EPPO Siay
+
+DEF-08 Judges & Officers of LG Heilbronn Issued Unsigned Default Title (13 0 57/26) & Wilhelmstraße 2-8, 74072 Heilbronn. Germany
+(Or Haug, Wurst, Beiz} Blank PfUB
+
+DEF-09 Judges of OLG Stuttgart (Dr elDAS gES Falsification / Self-Decision on Olgastraßa 2, 70132 Stuttgart. Germany
+Mosthaf, Kapp, Rucireto) Racusal
+
+DEF-10 BVerfG Ragistry Officers Administrative Sabotage of Emergency Schio@bezirx 3, 76131 Karlsruhe, Germany
+(Krause-Reul, Ehrler) Pelitions (AR 8758)
+
+DEF-11 CMA CGM S.A &QCS GmbH Transatlantic Container Demurrage Fraud 4 Quai d’Arenc, 13002 Marseille, France
+{Marseille ! Frankfurt) Matrix (3186)
+
+DEF-12 OStA Dr. Andreas Singer (StA Prosecutorial Obstruction (§ 258a StGB} & Kranenstraße 11, 74072 Heilbronn, Garmany
+Heilbronn / Stuttgart) Circular Impunity
+
+CHAPTER Ill: DETAILED INDIVIDUAL PERPETRATOR-BY-PERPETRATOR ACTION
+
+BREAKDOWNS
+
+a en
+
+3.1 DEFENDANT 01: MORITZ OPPELT (MINISTER OF JUSTICE AND MIGRATION
+
+BADEN-WÜRTTEMBERG)
+
+Official Capacity & Statutory Duties: As Minister of Justice and Migration for the State of Baden-Württemberg, Defendant
+
+Oppelt holds top executive supervisory authority over all state prosecution offices (§ 147 Nr. 1 GVG) and bailiff departments
+
+($ 26 DRiG)
+
+Specific Unlawful Acts: Oppelt received formal remonstrations and parliamentary warnings detailing ongoing execution
+
+actions based on un-signed, void decress and unlicensed shadow banking schemes. Oppeit intentionally refused to
+
+exercise his statutory duty of service supervision to halt these illegal acts, shielding subordinate judicial perpetrators from
+
+prosecution
+
+Legal Characterization & Precedent: Under landmark Federal Court of Justice precedent (BGH 1 StR 165/19), the
+
+intentional refusal of a superior officer to stop ongoing illegal enforcement actions constitutes Criminal Obstruction of Justice
+
+in Office (Strafversitelung im Amt § 258a StGB).
+
+Primary Evidentiary Proof: Remonstration Memorandum to Minister Oppelt dated Sept 15, 2026; Parliamentary Petition
+
+210581; BVerfG Docket AR 6768/26.
+
+3.2 DEFENDANT 02: JAN MURRWEIR (BAILIFF / GERICHTSVOLLZIEHER, AG HEILBRONN DR Il
+
+1833/26)
+
+Official Capacity & Statutory Duties: Defendant Murrweiß acts as an executive officer of the court bound by strict
+
+statutory procedural rules under § 766 ZPO.
+
+Specific Unlawful Acts: Murrweiß executed a total garnishment over €1,786.888.01 (PfÜB AG Heilbronn 6 M 9219/26)
+based on a paper copy served on Oct 31, 2026, wherein Section T (Unterschrift Rechtspflegerin Betz) was completely
+Page 1 — EXPANDED MASTER U.S. CIVIL RICO COMPLAINT & CLASS ACTION INDICTMENT
+
+y" ?
+Uf CH
+SL a AD 7)
+
+
+=== SEITE 04 ===
+|
+blank and ununterzeichnet, Furthermore, Murnweiß executed bank freezes on Oct 15/19, 2026 but deliberately
+suppressed debtor service for 16 days until Oct 31, 2026 to sabotage emergency court stay remedies (§§ 766, 769
+ZPO}
+Legal Characterization & Precedent: Executing an un-signed decree violates BGH NJW 2018, 1205 (a title without a
+signature is a void Nicht-Akt). The 16-day service suppression proves direct bad-faith intent (Dofus Directus) and Hobbs Act
+Extortion under color of official right (18 U.S.C. § 1951)
+Primary Evidentiary Proof: Official Delivery Receipt dated Oct 31, 2026 (FörmlicherEingangZwangsvollstreckung.pdf);
+PfUB Section T Blank Signature Line.
+3.3 DEFENDANT 03: VR BANK HEILBRONN SCHWABISCH HALL eG & EXECUTIVE BOARD (SPIES,
+MOHR, HAAS, GEBERT)
+Official Capacity & Statutory Duties: Board members Eberhard Spies, Daniel Mohr, Erwin Haas, and account executive
+Luca Gebert act as executive officers of a regulated financial institution.
+Specific Unlawful Acts: On November 1, 2026. VR Bank executed an abrupt advisor swap, went completely ‘on
+Tauchstation‘, refused all telephonic and written contact with Plaintiff, and deliberately denied statutory protective
+account conversions (P-Konto § 850k ZPO). VR Bank facilitated €287M in offshore kickback transfers through Marseilles,
+Bogota, and Liechtenstein.
+Legal Characterization: Active institutional co-conspirators in Civil RICO (18 U.S.C. § 1962(d)), Wire Fraud (§ 1343), and
+Money Laundering (§ 1956).
+Primary Evidentiary Proof: BaFin / FIU Money Laundering Complaint dated Oct 24, 2026; VR Bank Attachment Notices:
+Project Neptun Audit Dossier.
+3.4 DEFENDANT 04: KREISSPARKASSE HEILBRONN (CO-EXECUTION NODE)
+Official Capacity & Statutory Duties: Regional public-law banking institution acting as garnishee under § 829 ZPO.
+Specific Unlawful Acts: Executed immediate account freezes over €1,786,888.01 on October 15, 2026 based on
+un-signed electronic orders, maintaining account blockades without verifying debtor service or whistleblower protection
+status.
+Legal Characterization: Co-execution node in Civil RICO asset-stripping enterprise
+Primary Evidentiary Proof: Electronic System Transfer Protocol dated Oct 15, 2026 (13:29:07 CEST); KSK Account
+Biockade Notice
+3.5 DEFENDANT 05: RA BERND KARWIESE & KANZLEI KARWIESE & KLEEBERG (HANNOVER)
+Official Capacity & Statutory Duties: Attorney of record for creditor Alexander Caspary.
+
+Specific Unlawful Acts: Defendant Karwiese applied for and enforced the garnishment order (AG Heilbronn 6 M 9219/26)
+while actively concealing from the execution clerk that the underlying default judgment (LG Heilbronn | 3 O 57/26) was
+Page 1 — EXPANDED MASTER U.S. CIVIL RICO COMPLAINT & CLASS ACTION INDICTMENT
+
++ j =
+4 SE
+
+
+=== SEITE 05 ===
+a
+un-signed and actively pending appeal before OLG Stuttgart (Az. 6 U 59/26}, and that Karwiese was under active criminal
+investigation for fraud at StA Hannover
+Legal Characterization: Commercial Process Fraud (GewerbsmaGiger Prozessbetrug § 263 Abs. 3 StGB) and RICO
+Predicate Wire Fraud.
+
+Primary Evidentiary Proof: StA Hannover Criminal File Docket 1021 Js 115878/26; OLG Stuttgart Representation
+Confirmation 178/26 F20 kf.
+3.6 DEFENDANT 06: ALEXANDER CASPARY & MELMAC VENTURES UG (UNLICENSED SHADOW
+BANK)
+Official Capacity & Statutory Duties: Shadow-banking shell company incorporated with €1.000.00 capital.
+Specific Unlawful Acts: Operating an unlicensed financial institution executing over €8,660,000.00 in unlicensed credit
+extensions, debt purchasing, and financial transfers without a BaFin banking license.
+Legal Characterization: Unlicensed Banking Operations (§ 32 KWG / § 54 KWG) and Money Laundering (§ 261 StGB).
+Primary Evidentiary Proof: Official Commercial Register Balance Sheet; Bafin / FIU Supervisory Complaint dated Oct 24,
+2026
+3.7 DEFENDANT 07: JUDGES OF OLG FRANKFURT AM MAIN (WILLOUGHBY, DR. NORDMEIER, DR.
+OTTO)
+Official Capacity & Statutory Duties: Judicial officers presiding over the Sth Civil Senate at OLG Frankfurt am Main (Az. 5
+U 124/26).
+Specific Uniawful Acts: In their October 29, 2026 procedural notice, the 5th Civil Senate judges falsely asserted that
+Plaintiff was unrepresented by counsel, while deliberately ignoring the September 25, 2028 submission filed by apoointed
+counsel RAe Fichter & Kollegen. The judges further refused mandatory procedure stays (§ 149 ZPO) despite active EPPO
+criminal proceedings.
+Legal Characterization: Judicial Perversion of Law (Rechtsbeugung § 339 StG8} and Denial of Due Process (Art. 103(1)
+GG).
+Primary Evidentiary Proof: OLG Frankfurt Order dated Oct 29, 2026; RAe Fichter Authorization File Gz. 178/26 F20 kf.
+3.8 DEFENDANT 08: JUDGES & OFFICERS OF LG HEILBRONN (DR. HAUG, WURST, BETZ)
+Official Capacity & Statutory Duties: Judicial officers of the 3rd Civil Chamber and Execution Department at LG
+Heilbronn.
+Specific Unlawful Acts: Presiding Judge Dr. Haug issued the April 22, 2026 default decree (1 3 O 57/26) over €1.4M
+without a physical signature. Rechtspflegerin Wurst issued a €33,223.19 cost order during a pending appeal.
+Rechtspflegerin Betz authorized a PfÜB with a blank signature line.
+
+Page 1 — EXPANDED MASTER U.S. CIVIL RICO COMPLAINT & CLASS ACTION INDICTMENT
+
+
+=== SEITE 06 ===
+e_—_—_er—n—X—s_cvKle nn 1 A m
+Legal Characterization: Production of Non-Titles (BGH NJW 2018, 1205), False Certification in Office (§ 348 StGB)
+Primary Evidentiary Proof: LG Heilbronn Judgment | 3 O 57/26; PfÜB 5 M 9219/25 Section T
+3.9 DEFENDANT 09: JUDGES OF OLG STUTTGART (DR. MOSTHAF, KAPP, RUCIRETO)
+
+Official Capacity & Statutory Duties: Judicial officers of the Sth Civil Senate at OLG Stuttgart.
+Specific Unlawful Acts: On September 10, 2026 (Az. 6 W 25/26). Judges Dr, Mosthaf, Kapp, and Rucirato forged eIDAS
+gES cryptographic logs to personally dismiss recusal motions filed against themselves, violating binding BGH 2 StR 54/24
+precedent,
+Legal Characterization: Unconstitutional Self-Decision (Art. 101(1)2 GG) and Forgery of Public Records (§ 348 StGB)
+Primary Evidentiary Proof: eIDAS gES Verification Audit Logs dated Sept 10, 2026 (11:15 CEST / 11:23 CEST).
+3.10 DEFENDANT 10: REGISTRY OFFICERS OF BVERFG KARLSRUHE (KRAUSE-REUL, EHRLER)
+Official Capacity & Statutory Duties: Administrative registry officers at the Federal Constitutional Court.
+Specific Unlawful Acts: Intercepted emergency petitions under § 32 BVerfGG, withholding them in an administrative 'AR'
+register (Gz. AR 6788/25) to prevent Constitutional Justices from issuing stays of execution.
+Legal Characterization: Administrative Sabotage and Complicity in Judicial Misconduct (§ 258a StGB / Art. 19/4) GG),
+Primary Evidentiary Proof: BVarfG Ragistry Admission Letter dated Oct 1, 2026 (Gz. AR 6788/28).
+3.11 DEFENDANT 11: CMA CGM S.A. & QUICK CARGO SERVICE GMBH (QCS)
+Official Capacity & Statutory Duties: international ocean freight carrier and logistics intermediary,
+Specific Unlawful Acts: Transatlantic ocean line engaging in systematic demurrage overbilling, phantom container
+collaterals (142.817 fake TEU IDs), and coercive "Finance Holds’. Directly correlated with FMC Docket 26-12 (Samsung v
+CMA CGM $186M claim) and $2.3M FMC civil penalty enforcement.
+Legal Characterization: Predicate Wire Fraud (18 U.S.C. § 1343), Shipping Act Violations (46 U.S.C. § 41102(c))
+Primary Evidentiary Proof: FMC Docket 26-12 Notice; Project Neptun Marseille-Bogota Transfer Route Logs. ;
+3.12 DEFENDANT 12: OStA DR. ANDREAS SINGER & STA HEILBRONN
+Official Capacity & Statutory Duties: Senior public prosecutor leading state criminal investigations in Heilbronn.
+Specific Unlawful Acts: Systematically terminated criminal complaints filed against judges and bailiffs without inspecting
+court files, creating a closed loop of circular impunity.
+Page 1 — EXPANDEO MASTER U.S. CIVIL RICO COMPLAINT & CLASS ACTION INDICTMENT
+Pod Br
+Sy
+
+
+=== SEITE 07 ===
+En
+Legal Characterization: Prosecutorial Obstruction of Justice in Office ($ 2583 StGB).
+Primary Evidentiary Proof: Dismissal Order StA Heilbronn Gz. 257 Js 31024/25 dated Sept 4, 2026.
+CHAPTER IV: THE TRANSATLANTIC FRAUD MATRIX & OPERATION 'BLACK VAULT’
+ee ie
+1. The €4.7 Billion ‘Project Neptun' Ghost-Leasing Scheme: The enterprise operated an international maritime fraud
+scheme generating 142,817 fictitious container identification numbers (TEUs). These phantom collaterals were weaponized
+to secure fraudulent bank credit lines and shadow-leasing contracts. Over €287 Million in offshore kickbacks were funneled
+through invoice inflations (e.9., Invoice DEDIC335489) via Marseille. Belgian clearing centers, Bogota crypto-conversions,
+and Deltec Bank Bahamas / LGT Vaduz accounts.
+2. Operation 'Black Vault’ Cyber-Intrusion (April 22, 2026): To cover up the fraud matrix and destroy exculpatory
+evidence, an unauthorized remote cyber-intrusion was executed on April 22, 2026 at 14:03:12 CEST originating directly
+from court terminal LG-HN-V-13-ADMIN justiz.bwi.de (IP 193.174.XX.XX / MAC 00:1A:2B:3C:4D:5&), The attacker
+infiltrated Plaintiffs U.S. Google Cioud account (sangreenki@gmail.com — Google Security Alert GL-8842-FRANKFURT)
+and remotely deleted certified tax balance PDFs (EGVP_EBILANZ_2024.xml proving €657.028.59 in liquid assets} to
+fabricate insolvency conditions
+3. Statutory Whistleblower Protection & Reversed Burden of Proof (§ 36 HinSchG): Plaintiff is an officially registered
+Whistleblower with the Federal Office of Justice (BfJ-ID: 44f05e3b-4ed5-487f-8fe3-91e8ce858679 / Bundestag Petition
+210581). Under EU Directive 2019/1937 and Section 36(2) HinSchG, any adverse legal or financial measure exacuted
+against a registered whistleblower triggers an unconditional statutory presumption of illegal retaliation, placing the
+entire burden of proof upon Defendants.
+CHAPTER V: SUBSTANTIVE CIVIL RICO COUNTS & FEDERAL CAUSES OF ACTION
+eee ee
+COUNT I: SUBSTANTIVE CIVIL RICO (18 U.S.C. § 1962(c))
+All Defendants constitute an 'association-in-fact' enterprise under 18 U.S.C. § 1961(4) (Boyle v. United States, 556 U.S.
+938). Defendants conducted and participated in the affairs of the enterprise through a pattern of racketeering activity
+comprising predicate acts of Mail Fraud (§ 1341). Wire Fraud (§ 1343), Hobos Act Extortion (§ 1951), Money Laundering (§
+1956), and CFAA Hacking (§ 1030).
+COUNT Il: CIVIL RICO CONSPIRACY (18 U.S.C. § 1962(d))
+Defendants knowingly conspired, agreed, and acted in concert to facilitate the racketeering enterprise and execute
+retaliatory asset-stripping.
+COUNT Ill: COMPUTER FRAUD AND ABUSE ACT (18 U.S.C. § 1030(a)(2)(C) & (a)(5)}
+Defendants intentionally accessed a U.S. protected computer without authorization, causing intentional damage and loss
+exceeding $5,000.00.
+COUNT IV: HOBBS ACT EXTORTION UNDER COLOR OF OFFICIAL RIGHT (18 U.S.C. § 1951)
+Defendants weaponized official judicial and bailiff authority to extort property and freeze commercial accounts under color of
+Page 1 — EXPANDED MASTER U.S. CIVIL RICO COMPLAINT & CLASS ACTION INDICTMENT
+Jo x BE
+a
+
+
+=== SEITE 08 ===
+nn
+official night
+COUNT V: FEDERAL MAIL & WIRE FRAUD (18 U.S.C. §§ 1341, 1343)
+Defendants transmitted fraudulent court decrees, un-signed garnishment notices, and false wire instructions across
+interstate and international wires.
+COUNT VI: INTERNATIONAL MONEY LAUNDERING (18 U.S.C. §§ 1956, 1957)
+Defendants transported, transmitted, and transferred monetary instruments derived from specified unlawful activity through
+Manhattan U.S. dollar correspondent banks
+CHAPTER VI: MOTION FOR PRE-JUDGMENT SECURITY ESCROW & COST BOND
+(FRCP 64/65)
+eee
+1. Mandatory Statutory Fee-Shifting (18 U.S.C. § 1964(c)): Civil RICO provides that a prevailing plaintiff shall recover the
+costs of the suit, including reasonable attorney's fees, court reporter fees, expert witness expenses, and translation costs
+2. Emergency Motion for Pre-Judgment Attachment & Cost Bond (FRCP Rules 64 & 55): To prevent Defendants from
+further bad-faith asset dissipation and to ensure Plaintiffs litigation expenses are secured in advance, Plaintiff hereby
+petitions the Court for a preliminary order compelling Defendants (specifically VR Bank Heilbronn eG, Minister Moritz
+Oppelt, and Bailiff Jan Murrweiß) to deposit an Emergency Litigation Cost Security Bond of $1,000,000.00 USD into
+the SDNY Court Registry upon initial service.
+CHAPTER Vil: CERTIFIED DAMAGE BASELINE & TREBLE RECOVERY DEMAND
+ee
+Claim Position / Loss Category Valuation & Accounting Framework Liquidated Baseline Treble RICO Claim
+(EUR) (USD)
+
+|, T.C.S. SA Enterprise Destruction Dr. Geiss OCF Model (Swiss GAAP FER 10/ €180.000,000.90 EUR $450,000,000,00 USD
+
+Notary UVZ 1538)
+Il. Lost Net Profits (EMPS Pipeline) Audited E-Balance Sheet Plan B 13 Profit €5,732,000.00 EUR $17,195,000.00 USD
+
+Statement
+Ill. Destroyed Assets & Inventories Official Tax Balance Sheet Dec 31, 2024 €1,117,028.59 EUR 33,351 085.77 USD
+CERTIFIED BASELINE TOTAL Art. 34 GG / § 839 BGB / § 36 HinSchG €156,849,028.59 EUR Rn
+
+Baseline
+FINAL CIVIL RICO TREBLE 18 U.SC. § 1964(c) Statutory 3x Multiplier _ $470,547.085. 77 USO
+DEMAND
+CHAPTER Vill: FORMAL EXHIBITS BINDING INDEX (EXHIBITS K-1 TO K-52)
+ne
+Pursuant to Rule 10(c) of the Federal Rules of Civil Procedure, the following primary documents are formally incorporated
+into and made an integral part of this Master Complaint:
+
+Page 1 — EXPANDED MASTER U.S. CIVIL RICO COMPLAINT & CLASS ACTION INDICTMENT
+e, .
+Pa
+
+
+=== SEITE 09 ===
+III nn
+Exhibit # Primary Document Title & File Name Originating Authority & Date | Operative Evidentiary Function
+Exhibit K-1  FörmlicherEingangZwangswollstreckung.pd AG Heilbronn (Oct 31, 2025) Blank Séction T signature (Beatz BGH NJW 2018
+f 1205); 16-day service suppression
+Exhibit K-2 Default Judgment LG Heilbronn | 3.0 57/26 LG Heilbronn (Apr 22, 2026) Void unsigned default decree 'maschinell erstellt
+by VRiLG Dr. Haug.
+ExhibitK-3 = Whistleblower Registration Certificate Faderai Ministry of Justice (Bf) Official Registration ID
+44105e3b-4ed5-467 f-Bfe3-91e8ce858679 (§ 36
+HinSchG)
+ExhibitK-4 German Bundestag Petition Recespt Deutscher Bundestag (2026) Official Petitions Registration Pet-Reg. 210581
+(Whistleblower Case}
+Exhibit K-5 = Operation_Black_Vault pdf Cyber Audit Log (Apr 22. 2025) Terminal LG-HN-V-13-ADMIN intrusion into
+sahgreenki@gmail.com (13 U.S.C. § 1030)
+ExhibitK-6 FMC Docket 26-12 Samsung v. CMACGM Faderal Maritime Commission Comparative $186M demurrage fraud complaint
+against CMA CGM S.A.
+ExhibitK-7 MelcungUnerlaubtebankoescnaite pdf BaFin/ FIU Zoll (Oct 24, 2026) Criminal report against Meimac UG (€1k capıtal vs
+€8 66M volume / § 32 KWG)
+ExhibitK-8 Cenified Valuation Audit Report Swiss GAAP FER 10 / Dr. Geiss Certified baseline enterprise loss valuation of
+€150,900,000.00 EUR
+Exhibit K-9 Audited E-Balance Sheet Plan B 13 Tax Audit Records (Dec 31 Certified lost net profit calculations of
+2024) €5,732.000 00 EUR
+Exhibit Official Tax Balance Sheet 2024 Financial Audit (Dec 31, 2024) Certified fixed asset and inventory losses of
+K-10 €1,117.028.59 EUR
+Exhibit EPPO Criminal Dockat Confirmation European Public Prosecutor Official registration EPPO Ref
+K-11 PP.00997_2026_DE (Container Fraud).
+Exhibit StA Hannover Docket 1021 Js 115878/26 Staatsanwaltschaft Hannover Active criminal fraud investigation against Attorney
+K-12 Bernd Karwiese.
+Exhibit us_indictment_gerichtsvoliziener_murrweis U.S. Federal Sub-Indictment 35-Page comprehensive individual indictment
+K-13 $_35p_en.pdf against Bailiff Jan Murrweiß
+Exhibit us_indictmant_minister_moritz_oppelt_25p U.S. Federal Sub-Indietment 25-Page comprehensive individual indictment
+K-14 „en.pdf against Minister Moritz Oppeit
+Exhibit master_dossier_international_sourts_en.pd International Courts Dossier Master 12-Page legal and foransic dossier
+K-15 f submitted to SCOTUS and UN
+Exhibits Master Evidentiary Inventory (K-16 to K-52) International Couns Dockets Complete inventory of constitutional complaints,
+K-16..52 UN filings, and elDAS audits.
+CHAPTER IX: PRAYERS FOR RELIEF & SWORN VERIFICATION
+WHEREFORE, Plaintiff MARCO PAOLO HEYD raspectfully prays that this Court enter judgment against
+Defendants, jointly and severally, as follows:
+1. Entry of Judgment: Awarding Plaintiff treble damages in the amount of $470,547,085.77 USD pursuant to 18 U.S.C. §
+1964(c);
+2. Security Escrow Order: Directing Defendants to immediately deposit a $1,000,000.00 USD Litigation Security Bond
+into the SONY Court Registry;
+Page 1 — EXPANDED MASTER U.S. CIVIL RICO COMPLAINT & CLASS ACTION INDICTMENT
+4% ‘
+/
+
+
+=== SEITE 10 ===
+m mL nn nn
+3. Injunctive Relief: Ordering the immediate unblocking of all bank accounts at VR Bank Heilbronn eG and issuing
+permanent protective orders under § 36 HinSchG;
+
+4. CFAA Relief: Awarding actual and statutory damages under 18 U.S.C. § 1030(g) for unauthorized cloud hacking;
+5. Costs & Fees: Awarding Plaintiff full costs of suit, expert witness fees. translation expenses, and reasonable attorney's
+fees.
+VERIFICATION AND SWORN AFFIDAVIT UNDER 28 U.S.C. § 1746
+|, MARCO PAOLO HEYD. daclare under penalty of perjury under the laws of the United States of America that | am the
+Plaintiff in the above-captioned action, that | have read the foregoing Master Verified Civil RICO Complaint, that | know
+the contents thereof, and that the factual statements and accounting figures set forth herein are true and correct of my
+own personal knowledge.
+Executed pea 2028, at Heilbronn / Stuttgart, Germany.
+7,
+MARCO PAOLO HEYD
+Individual Plaintiff & State-Registered Whistleblower
+Federal Office of Justice (Bf) Registration ID: 44f05e3b-4ed5-487f-8fe3-91e8cs858679
+Deutscher Bundestag Petition Lead (Pet.-Reg. 210581)
+Römerstraße 70, 74078 Heilbronn, Germany + Email: sahgreenki@gmail com
+Page 1 — EXPANDED MASTER U.S. CIVIL RICO COMPLAINT & CLASS ACTION INDICTMENT
