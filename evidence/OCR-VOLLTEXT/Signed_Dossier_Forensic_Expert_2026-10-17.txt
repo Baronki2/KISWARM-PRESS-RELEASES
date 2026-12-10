@@ -1,0 +1,731 @@
+=== SEITE 01 ===
+INTERNATIONAL UNIVERSAL JURISDICTION DOSSIER
+SUPREME COURT OF ISRAEL (BAGATZ) & SUPREME COURT OF THE UNITED STATES (SCOTUS)
+Systemic Refusal of Criminal Investigation by the Generalbundesanwalt
+Forensic Legal Deconstruction of GBA Decision Gz. AR 1577/26 (Oct 9, 2026)
+Proof of Complete Breakdown of Domestic Remedies under Rome Statute Art. 17 & ICCPR Art. 14
+| Submitting Party: | S.A.H. GmbH (in Liquidation), represented by CEO Marco Paolo Heyd
+Whistleblower Protection: | Registered BfJ Whistleblower ID: 44105e3b-40d5-4871-Bfe3-9108c0858679 (§ 36 HinSchG)
+| Parliamentary Record: | German Bundestag Petition Reg. No.: 210581
+| TE zz
+Target Organ / Accused: | Der Generalbundesanwalt beim Bundesgerichtshof (GBA), Brauerstr. 30, Karlsruhe |
+Meo eee
+GBA Ref. Decision: Gz. AR 1577/26 (Letter dated October 9, 2026, signed ‘Im Auftrag Tiebermann') |
+Primary Exhibits Analyzed: AntwortundstrafantragGeneralbundesanwalt.pdf & BVerfG AR 6768/26 Dossier
+International Dockets: Supreme Court of Israel (Bagatz) / SCOTUS Emergency File / UN OHCHR Geneva
+Date of Issue: | October 16, 2026
+CORE THESIS OF THIS DOSSIER: On October 9, 2026, the Generalbundesanwalt (GBA) issued decision AR
+1577/26, summarily refusing to investigate formal criminal complaints of Rechtsbeugung ($ 339 StGB),
+Strafvereitelung im Amt (§ 258a StGB), and Sabotage of Constitutional Emergency Remedies (§ 32 BVerfGG). The
+GBA falsely claimed a complete ‘lack of jurisdiction’ (mangels Zuständigkeit) and invoked ‘judicial independence’. This
+document proves that this refusal is legally untenable, dogmatically corrupt, and constitutes the final, conclusive proof
+of state institutional failure required under Article 17 of the Rome Statute and Article 14 ICCPR for foreign high
+courts to exercise Universal Jurisdiction.
+Pg en Be
+Page 1 of 20 » CONFIDENTIAL & DIPLOMATIC TRANSMISSION + S.A.H. GmbH / Whistleblower ID 44f05e3b
+
+
+=== SEITE 02 ===
+DOSSIER: INSTITUTIONAL FAILURE OF GENERALBUNDESANWALT (AR 1577/26) EVIDENTIARY DOSSIER: GBA AR 1577/26
+TABLE OF CONTENTS & STRUCTURAL MAP
+Section / Chapter Title Target Page
+Chapter I: Factual Genesis & The Formal Criminal Complaint (Oct 8, 2026)
+Chapter Il: Full Text & Forensic Anatomy of GBA Decision AR 1577/26 (Oct 9, 2026) Page 4
+Chapter XVI: Comprehensive Evidentiary Matrix & SHA-256 Audit Repository
+| Chapter XVII: Formal Universal Jurisdiction Requests & Prayers for Relief
+EXECUTIVE SUMMARY FOR HIGH COURT JUSTICES
+This Dossier establishes before the international community that the Federal Republic of Germany's highest
+prosecution authority—the Generalbundesanwalt beim Bundesgerichtshof (GBA}—has officially abdicated its
+constitutional mandate. When presented with direct documentary proof of judicial crimes (including the BVerfG
+administration's written admission that emergency constitutional petitions were intercepted and hidden from
+judges), the GBA dispatched a two-page boilerplate rejection claiming it has no power over state courts, no
+authority over state prosecutors, and no right to investigate judges due to ‘judicial independence’. This position is
+a legal absurdity designed to shield judicial perpetrators from accountability.
+IE
+CONFIDENTIAL +» INTERNATIONAL TRIBUNAL SUBMISSION + BAGATZ / SCOTUS / UN OHCHR Page 2 of 20
+
+
+=== SEITE 03 ===
+DOSSIER: INSTITUTIONAL FAILURE OF GENERALBUNDESANWALT (AR 1577/26) EVIDENTIARY DOSSIER: GBA AR 1577/26
+CHAPTER I: FACTUAL GENESIS & THE CRIMINAL COMPLAINT (OCT 8,
+2026)
+TO
+On October 8, 2026, S.A.H. GmbH (represented by CEO Marco Paolo Heyd) submitted a formal criminal
+complaint (Strafanzeige und Strafantrag gemäß § 158 StPO) directly to the Generalbundesanwalt (GBA) in
+Karlsruhe via urgent facsimile. The complaint specifically targeted a coordinated network of judicial officers and
+administrative personnel operating across four tiers of the German judiciary:
+
+Accused Entity Specific Criminal Allegations & Evidence
+
+1. BVerfG Administration: | Regierungsdirektorin Krause-Reul and Regierungsangestellte Ehrier (Gz. AR 6768/26) for
+
+| intentionally concealing emergency petitions (§ 32 BVerfGG) from Constitutional Court
+Justices,
+
+2. OLG Stuttgart 6th Senate: Presiding Judge VRIOLG Dr. Oliver Mosthaf and Judge RiOLG Jochen Kapp (Az. 6 W
+25/26) for cryptographically proven self-decision on their own bias challenges (§ 45 ZPO)
+and falsifying attomey representation.
+
+3. LG Heilbronn 3rd Chamber: VRILG Dr. Haug and Rechtspflegerin Wurst (Az. | 3 O 57/26) for executing un-signed,
+non-final enforcement decrees over €33,223.19 against a registered whistleblower.
+
+4. GenStA Stuttgart: Senior prosecutors for appearing as civil defense counsel representing the State in VG
+Stuttgart (Az. 1 K 10488/26) while simultaneously quashing criminal complaints against
+implicated judges (§ 356 StGB).
+
+The complaint explicitly invoked § 258a StGB (Criminal Suppression in Office), § 339 StGB (Judicial Perversion
+
+of Justice), § 356 StGB (Prosecutorial Treason / Conflict of Interest), and § 36 HinSchG (Violation of
+
+Whistleblower Protection). It demanded immediate seizure of BVerfG files and a stay of execution under EU
+
+Directive 2019/1937.
+
+Za,
+
+CONFIDENTIAL +» INTERNATIONAL TRIBUNAL SUBMISSION + BAGATZ / SCOTUS / UN OHCHR Page 3 of 20
+
+
+=== SEITE 04 ===
+DOSSIER: INSTITUTIONAL FAILURE OF GENERALBUNDESANWALT (AR 1577126) EVIDENTIARY DOSSIER: GBA AR 1577/26
+———— ei ee tem ni gr ee siehst einlesen EEE ses
+CHAPTER Il: FULL TEXT & FORENSIC ANATOMY OF GBA DECISION
+AR 1577/26
+NY
+Within 24 hours of receiving the urgent complaint, the GBA issued a two-page response dated October 9, 2026
+(Gz. AR 1577/26), signed ‘Im Auftrag Tiebermann'. Below is the exact verbatim record and forensic analysis of
+the GBA's statements:
+GBA Statement (Gz. AR 1577/26) Forensic & Legal Deconstruction
+GBA Statement (Gz. AR 1577/26) Forensic & Legal Deconstruction
+‘Die von Ihnen vorgetragene Angelegenheit fällt nicht | FALSE, Systemic judicial corruption subverting constitutional organs is a core
+in ihre Zustandigkeit.' threat to federal constitutional order (§ 120 GVG),
+"Die Behörde des Generalbundesanwalts... ist nicht MISLEADING. While GBA is not a general supervisor, it possesses overriding
+die vorgesetzte oder übergeordnete Dienststelle der | federal investigative jurisdiction when state authorities fail to investigate state
+Staatsanwaltschaften... der Lander.’ crime (§ 142a GVG).
+"Die Bundesanwaltschaft ist daher weder befugt, DODGING MANDATE. GBA was not asked to ‘overrule’ state decisions, but to
+deren Entscheidungen zu überprüfen... noch auf eine | open independent federal criminal investigations under § 152(2) StPO.
+bestimmte Sachbehandlung hinzuwirken.’
+"Nach der Rechtsordnung... sind die Richter in ihren CONSTITUTIONAL ERROR. Conflates judicial independence (Art. 97 GG)
+Entscheidungen unabhangig... Mir ist es daher with criminal immunity. BGH precedent explicitly mandates investigating
+versagt, richterliche Entscheidungen zu uberpriifen." | judges who commit Rechtsbeugung (§ 339 StGB).
+‘Ich muss Ihnen deshalb leider mitteilen, dass ich TOTAL DENIAL OF JUSTICE. Complete refusal to perform even a preliminary
+mangels Zustandigkeit in Ihrer Angelegenheit nicht check (Anfangsverdachtsprüfung) or transfer the file to another competent
+tätig werden kann." organ.
+KEY FINDING: The GBA decision contains 0% legal analysis of the actual evidence presented (elDAS signature
+protocols, written admissions of BVerfG officials, or official court letters confirming attorney appointments). It relies
+100% on procedural evasion tactics.
+GE
+ee nn
+CONFIDENTIAL » INTERNATIONAL TRIBUNAL SUBMISSION + BAGATZ / SCOTUS / UN OHCHR Page 4 of 20
+
+
+=== SEITE 05 ===
+DOSSIER: INSTITUTIONAL FAILURE OF GENERALBUNDESANWALT (AR 1577/26) EVIDENTIARY DOSSIER: GBA AR 1577/26
+CHAPTER Ill: LEGAL ERROR | — MISAPPLICATION OF STAATSSCHUTZ
+(§ 120 GVG)
+nn
+The GBA's primary justification for refusing to act is its claim that under § 120 and § 142a GVG, its jurisdiction is
+strictly confined to traditional state protection crimes (Staatsschutzstrafsachen) such as treason or terrorism, and
+that judicial corruption falls outside this mandate.
+
+Dogmatic Refutation of the GBA's Narrow Position:
+
+1. Sabotage of the Federal Constitutional Court is a Federal Offense: The complaint filed on Oct 8, 2026,
+documented that administrative officials within the Federal Constitutional Court (BVerfG in Karlsruhe)
+systematically intercepted emergency petitions (§ 32 BVerfGG) to prevent Constitutional Justices from reviewing
+lower court violations. The BVerfG is a supreme constitutional organ of the Federation (Art. 93 GG). Intercepting
+filings to subvert constitutional adjudication directly threatens the constitutional order of the Federation (Art. 20
+Abs. 3 GG / § 81, § 83 StGB). Declaring this a ‘state matter’ (Landersache) is dogmatically unsupportable.
+
+2. Federal Jurisdiction under § 142a GVG (Evokationsrecht): Under § 142a Abs. 1 GVG, the
+Generalbundesanwalt has the statutory authority to assume jurisdiction over any criminal investigation if the
+crime affects the security of the Federal Republic or the integrity of federal institutions. When state prosecution
+offices (StA Heilbronn, GenStA Stuttgart) demonstrate systemic collusion by acting as civil defense counsel for
+implicated judges, federal intervention is statutorily triggered.
+
+CONFIDENTIAL + INTERNATIONAL TRIBUNAL SUBMISSION « BAGATZ / SCOTUS / UN OHCHR Page 5 of 20
+
+
+=== SEITE 06 ===
+DOSSIER: INSTITUTIONAL FAILURE OF GENERALBUNDESANWALT (AR 1577/26) EVIDENTIARY DOSSIER: GBA AR 1577/26
+CHAPTER IV: LEGAL ERROR II — THE INDEPENDENCE MYTH (§ 339
+STGB)
+SSS
+The GBA's second major argument states: 'Nach der Rechtsordnung der Bundesrepublik Deutschland sind die
+Richter in ihren Entscheidungen unabhängig und nur dem Gesetz unterworfen. Mir ist es daher versagt,
+richterliche Entscheidungen zu überprüfen."
+
+Deconstruction of the ‘Judicial Independence’ Shield:
+
+This statement represents a profound and dangerous misinterpretation of Article 97(1) of the Basic Law (GG).
+Judicial independence is a guarantee established to protect judges from executive interference when applying the
+law—it is NOT an umbrella of personal criminal immunity for judges who commit crimes from the bench,
+
+Legal Standard Highest Court Ruling Application to GBA Complaint
+
+Highest Court Ruling Application to Ignored GBA Complaint
+
+Rechtsbeugung (§ 339 StGB) | BGH, Judgment of Nov 20, 2024 -2 Fundamental procedural violations (e.g. deciding own
+SIR 54/24 recusal) constitute Rechtsbeugung. Judges are fully
+subject to criminal investigation.
+Strafvereitelung im Amt (§ BGH, Judgment of Dec 22, 2020 - 1 Public officers who intentionally prevent the lawful
+2583 StGB) SIR 165/19 investigation or correction of illegal state acts commit
+Strafvereitelung im Amt,
+Disqualification of Challenged | BVerfG, Order of Mar 11, 2013 —1 BvR | A judge who rules on their own bias motion violates § 45
+Judge 2853/11 ZPO and deprives the party of the lawful judge (Art. 10112
+GG).
+By treating a criminal complaint alleging Rechtsbeugung as a mere ‘appeal against a judicial decision’, the GBA
+effectively declared that German judges are above criminal law.
+- Pi
+eer LU
+CONFIDENTIAL » INTERNATIONAL TRIBUNAL SUBMISSION - BAGATZ / SCOTUS / UN OHCHR Page 6 of 20
+
+
+=== SEITE 07 ===
+DOSSIER: INSTITUTIONAL FAILURE OF GENERALBUNDESANWALT (AR 1577/26) EVIDENTIARY DOSSIER: GBA AR 1577/26
+CHAPTER V: LEGAL ERROR Ill — VIOLATION OF MANDATORY
+PROSECUTION
+Te
+Under § 152 Abs. 2 StPO (Legalitätsprinzip), German public prosecution offices are under a strict mandatory
+duty to initiate criminal investigations whenever there are sufficient factual indications (Anfangsverdacht) that a
+crime has been committed. Furthermore, § 158 StPO governs the formal receipt and processing of criminal
+complaints.
+
+Procedural Breakdown in GBA Decision AR 1577/26:
+
+1. Failure to Conduct Initial Scrutiny (Anfangsverdachtspriifung): The GBA did not conduct even a
+preliminary examination of the documentary exhibits attached to the complaint. It issued a generic rejection letter
+within hours of receipt.
+
+2. Refusal to Transfer Filings (§ 158 StPO Duty): Even if a prosecution authority genuinely lacks subject-matter
+jurisdiction, criminal procedural law requires it to forward the complaint to the competent authority. The GBA
+simply stated ‘dass ich mangels Zuständigkeit in Ihrer Angelegenheit nicht tätig werden kann' and closed the file
+without transferring it to another prosecutor or recording it in the criminal register.
+
+3. Active Criminal Suppression (§ 258a StGB): By refusing to process or forward prima facie documentary
+evidence of judicial crimes, the GBA officers involved (‘Tiebermann’) themselves engaged in criminal suppression
+in office under § 258a StGB.
+
+CONFIDENTIAL » INTERNATIONAL TRIBUNAL SUBMISSION + BAGATZ / SCOTUS / UN OHCHR Page 7 of 20
+
+
+=== SEITE 08 ===
+DOSSIER: INSTITUTIONAL FAILURE OF GENERALBUNDESANWALT (AR 1577126) EVIDENTIARY DOSSIER: GBA AR 1577/26
+RER EC ESS SR A TESA SERS ED AY, PA et A DER oo ae ns AN mt area
+CHAPTER VI: THE BVerfG REGISTRY SABOTAGE COMPLEX (AR
+6768/26)
+SS
+The GBA's refusal to investigate is particularly egregious because the complaint submitted on Oct 8, 2026,
+contained direct, uncontradicted written evidence of criminal administrative sabotage within the Federal
+Constitutional Court (BVerfG):
+Element Forensic Detail & Evidence
+Schreiben der Prasidialabteilung des BVerfG, Gz. AR 6768/26 (dated Oct 1, 2026)
+Authors / Signatories: Regierungsdirektorin Krause-Reul & Regierungsangestellte Ehrier |
+"Daher ist davon abgesehen worden, eine richterliche Entscheidung herbeizuführen.
+Procedural Reality: A formal constitutional complaint nebst emergency stay petition (§ 32 BVerfGG) was filed on Sept
+25/27, 2026, to stop immediate unpayable execution (EUR 33,223.19) threatening insolvency (§
+15a InsO).
+Criminal Mechanism: Administrative officials intercepted the emergency petition, placed it in the non-judicial General
+Register (AR), and explicitly refused to forward it to Constitutional Justices.
+Consequence: Triggered the automated destruction trap under § 35b Abs. 7 BVerfGG while shielding lower court
+judges from constitutional review.
+The GBA was presented with an explicit written confession of administrative interception at the country's highest
+court and declared itself ‘powerless and without jurisdiction’ to investigate.
+J lA
+“7
+CONFIDENTIAL - INTERNATIONAL TRIBUNAL SUBMISSION - BAGATZ / SCOTUS / UN OHCHR Page 8 of 20
+
+
+=== SEITE 09 ===
+DOSSIER: INSTITUTIONAL FAILURE OF GENERALBUNDESANWALT (AR 1577/26) EVIDENTIARY DOSSIER: GBA AR 1577/26
+CHAPTER Vil: OLG STUTTGART RECUSAL SELF-DECISION & gES
+AUDIT
+nn nn
+The second major evidentiary pillar presented to the GBA was the cryplographically verified self-decision by
+challenged judges at the Higher Regional Court (OLG) Stuttgart (Az. 6 W 25/26):
+Judge Status Timestamp eIDAS Signature Audit
+Signatory Judge Challenged Status Timestamp (Sept 9, Cryptographic Proof
+
+2026)
+RIOLG Jochen Kapp 11:16:44 CEST GES elDAS Valid (Justiz-PKI BW)
+
+| VRIOLG Dr. Oliver Mosthaf 11:23:12 CEST qES elDAS Valid (Justiz-PKI BW)
+
+Ri'inLG Dr, Caroline Rucireto | Associate / Co-signer 11:28:05 CEST gES elDAS Valid (Justiz-PKI BW)
+Violation of § 45(1) ZPO & Nemo ludex in Causa Sua: The audit log of doc_6ab6bcc4350dd621288-1-1 proves
+that Judges Mosthaf and Kapp personally signed the decree dismissing the bias challenge against themselves.
+Under BVerfG (1 BvR 2853/11) and BFH (X B 99/19) precedents, this renders the decree an absolute
+constitutional nullity ("void ab initio"). The GBA dismissed this cryptographic proof as ‘independent judicial
+discretion’.
+
+CONFIDENTIAL + INTERNATIONAL TRIBUNAL SUBMISSION + BAGATZ / SCOTUS / UN OHCHR Page 9 of 20
+
+
+=== SEITE 10 ===
+DOSSIER: INSTITUTIONAL FAILURE OF GENERALBUNDESANWALT (AR 1577/26) EVIDENTIARY DOSSIER: GBA AR 1577/26
+EA A LN PES PRESSING IAT REISE, OO SI 5, 5 SOE Mei eas ead ee
+CHAPTER Vill: FALSIFICATION OF LEGAL REPRESENTATION (Gz.
+178/26 F20 kf)
+OE
+To cover up their unlawful self-decision, the 6th Civil Senate of OLG Stuttgart inserted a fabricated justification
+into their September 9, 2026 decree, claiming that the emergency motion was rejected due to ‘allegedly missing
+attomey representation’ under § 78 ZPO.
+Proof Element Fact / Analysis
+OLG Letter dated July 16, 2026 (Gz. Official written court confirmation issued by OLG Stuttgart acknowledging active
+178/26 F20 kf): representation by RAe Fichter & Kollegen.
+OLG Decree Header (Sept 9, 2026): The court's own official decree header explicitly lists "Rechtsanwälte Fichter & Kollagen'
+as appointed process attomeys.
+The Falsification: Despite disproving their own claim in the header, the judges cited ‘lack of attomey
+representation’ to summarily dismiss the filing.
+GBA Inaction: The GBA ignored this clear documentary disproof of the court's pretext, refusing to
+investigate process fraud (§ 263 StGB) and falsification.
+This disproves any notion of an ‘honest mistake’ or ‘judicial error’. It demonstrates deliberate, fraudulent
+fabrication of procedural pretexts to deny constitutional remedies.
+- 7
+CONFIDENTIAL + INTERNATIONAL TRIBUNAL SUBMISSION + BAGATZ / SCOTUS /UN OHCHR Page 10 of 20
+
+
+=== SEITE 11 ===
+DOSSIER: INSTITUTIONAL FAILURE OF GENERALBUNDESANWALT (AR 1577/26) EVIDENTIARY DOSSIER: GBA AR 1577/26
+CHAPTER IX: VG STUTTGART REFERRAL CAROUSEL &
+WHISTLEBLOWER REPRESSALIEN
+STU
+The GBA was further informed of the systematic retaliation against S.A.H. GmbH and its CEO, who is an officially
+registered whistleblower under § 36 HinSchG / EU Directive 2019/1937 (BfJ Whistleblower ID:
+44f05e3b-4ed5-487f-8fe3-91e8ce858679; Bundestag Petition 210581).
+
+Procedural Event Violation Analysis
+Unsigned Enforcement Title (LG Heilbronn | | Execution of EUR 33,223.19 cost order based on un-signed draft decrees without proof
+3 0 57/26): of statutory burden of proof reversal under $ 36 HinSchG.
+VG Stuttgart Referral Order 1 K 9416/26 VG Stuttgart 1st Chamber referred emergency stay petition ($ 123 VwGO) BACK to LG
+(Sept 30, 2026): Heilbronn—referring the victim back to the perpetrator court.
+Suppression of Public Law Protection: | VG Stuttgart falsely reclassified public-law whistleblower protection (§ 36 HinSchG)
+| into a civil damage claim ($ 839 BGB) to strip VwGO remedies.
+| |
+GBA Blindness: _ GBA ignored the statutory mandate of EU Directive 2019/1937 requiring states to
+prevent retaliatory enforcement. |
+ee : 2 7 cz =
+SEE
+CONFIDENTIAL + INTERNATIONAL TRIBUNAL SUSMISSION + BAGATZ / SCOTUS / UN OHCHR Page 11 of 20
+
+
+=== SEITE 12 ===
+DOSSIER: INSTITUTIONAL FAILURE OF GENERALBUNDESANWALT {AR 1577126) EVIDENTIARY DOSSIER: GBA AR 1577/26
+SESE LANCIA ERA MRS ST EI a SS SAP ET SEER CT
+
+CHAPTER X: PROSECUTORIAL COLLUSION & CONFLICT OF
+
+INTEREST (§ 356 STGB)
+
+——————————_————
+
+A central reason why domestic remedies in Baden-Württemberg are completely broken—requiring federal GBA
+
+intervention—is the unresolvable structural conflict of interest (Parteienverrat under § 356 StGB) within the state
+
+prosecution service:
+
+Role 1: Civil Defense Role 2: Criminal Prosecutor
+
+Role 1: Civil Defense Counsel Role 2: Criminal Investigative Authority
+
+In VG Stuttgart Docket 1 K 10488/26, the SIMULTANEOUSLY, under § 152(2) StPO & § 172 StPO,
+
+Generalstaatsanwaltschait Stuttgart appears officially as civil GenStA Stuttgart is the supervisory prosecution authority
+
+defense attorney representing the State of Baden-Württemberg to | mandated to neutrally investigate criminal complaints against
+
+block liability claims. implicated judges.
+
+Outcome: GenStA Stuttgart quashes all criminal complaints Violation: Unmitigated breach of trust (§ 356 StGB), destruction
+
+against judges to protect the State from civil liability in the parallel | of prosecutorial neutrality, and institutional cover-up.
+
+administrative proceeding.
+
+When the GBA refuses to exercise its federal oversight, it intentionally permits this illegal dual-role conflict to
+
+paralyze criminal justice.
+
+LE
+5 a“
+
+EEE: tc inl act
+CONFIDENTIAL » INTERNATIONAL TRIBUNAL SUBMISSION + BAGATZ / SCOTUS / UN OHCHR Page 12 of 20
+
+
+=== SEITE 13 ===
+DOSSIER: INSTITUTIONAL FAILURE OF GENERALBUNDESANWALT (AR 1577126) EVIDENTIARY DOSSIER: GBA AR 1577/26
+PETE SETA GLASSES AN es BEFESTIGTEN TD MISE Se I FÜ RISC NNSA RU er
+CHAPTER XI: HIGHEST FEDERAL COURT PRECEDENTS ON JUDICIAL
+LIABILITY
+a ———————————
+To establish before international tribunals that the GBA acted in deliberate defiance of established German
+jurisprudence, below is a synthesis of binding German Supreme Court precedents:
+Court & Citation Principle GBA Conflict
+BGH 2 SIR 54/24 (Nov 20, 2024) | Elementare Verfahrensverstöße (grave GBA claimed procedural violations are
+procedural violations) satisfy the actus reus of ‘unreviewable judicial discretion’.
+Rechtsbeugung (§ 339 StGB).
+BGH 1 SIR 165/19 (Dec 22, Public prosecutors and judges commit GBA actively quashed investigation without
+2020) Strafvereitelung im Amt (§ 258a StGB) if they Anfangsverdachtsprüfung.
+intentionally prevent the investigation of illegal
+state acts.
+BVerfG 1 BvR 2853/11 (Mar 11, A judge who rules on their own bias challenge GBA dismissed gES proof of self-decision as
+2013) deprives the party of the lawful judge (Art. 1011 | ‘independent adjudication’.
+2 GG); decision is void.
+BFH X B 99/19 (Oct 16, 2019) Judicial decrees rendered by an unlawfully GBA ignored systemic nullity of LG Heilbronn /
+constituted panel infect all subsequent OLG Stuttgart orders.
+proceedings with absolute nullity,
+CONFIDENTIAL - INTERNATIONAL TRIBUNAL SUBMISSION + BAGATZ / SCOTUS / UN OHCHR Page 13 of 20
+
+
+=== SEITE 14 ===
+DOSSIER: INSTITUTIONAL FAILURE OF GENERALBUNDESANWALT (AR 1577/26) EVIDENTIARY DOSSIER: GBA AR 1577/26
+CHAPTER XII: UN GENERAL COMMENT NO. 32 & Ms. CHANET
+DOCTRINE
+u nn
+Under Article 14 of the International Covenant on Civil and Political Rights (ICCPR), the right to a fair trial before
+an independent and impartial tribunal is an absolute human right. The UN Human Rights Committee, in General
+Comment No. 32, established the definitive international standard regarding judicial recusal and self-decision:
+
+UN HUMAN RIGHTS COMMITTEE DOCTRINE (Ms. Chanet, Member):
+‘What was meant was that the impartiality of the court had to be apparent. The issue... was not whether or not the
+judge had taken one side or the other, but whether or not he was perceived as having done so. If under domestic law
+the judge should have been disqualified, the reason would not have been partiality, but the appearance of partiality.
+Even if the judge had not in fact shown any partiality at all, he should have nonetheless been disqualified because of
+the appearance of partiality.’
+Structural Corruption of Process: When challenged judges Mosthaf and Kapp decided their own recusal on
+Sept 9, 2026, the violation was structural. The process itself was corrupted. Under the Bangalore Principles and
+ICCPR Art. 14, the resulting judgments are null and void ab initio. The GBA's refusal to investigate this structural
+breach engages full State Responsibility for Germany under international law.
+CONFIDENTIAL + INTERNATIONAL TRIBUNAL SUBMISSION + BAGATZ / SCOTUS / UN OHCHR Page 14 of 20
+
+
+=== SEITE 15 ===
+DOSSIER: INSTITUTIONAL FAILURE OF GENERALBUNDESANWALT (AR 1577126) EVIDENTIARY DOSSIER: GBA AR 1577/26
+ee ag
+CHAPTER Xill: SATISFACTION OF ROME STATUTE ART. 17
+THRESHOLDS
+LY
+Under Article 17 of the Rome Statute, an international tribunal or foreign supreme court exercising Universal
+Jurisdiction assumes competency when domestic judicial systems demonstrate ‘Unwillingness or Inability’
+(Judicial System Breakdown) to genuinely investigate and prosecute state crimes.
+Art. 17 Threshold Criterion Evidentiary Proof
+Rome Statute Art. 17 Criterion Evidentiary Proof from GBA AR 1577/26 & Case Record
+1. Proceedings conducted for the purpose | GBA's summary refusal (AR 1577/26) directly shields BVerfG officials and OLG judges
+of shielding perpetrators: from criminal inquiry, matching GenStA Stuttgart's quashing pattern.
+2. Unjustifiable delay or refusal to initiate GBA issued a blanket refusal within 24 hours without opening an investigative docket or
+proceedings: seizing physical/digital evidence,
+3. Proceedings not conducted GenStA Stuttgart acts as state civil defense counsel while quashing criminal complaints (§
+independently or impartially: 356 StGB); GBA refuses federal oversight.
+|
+4. Total Collapse / Inability of Judicial With BVerfG petitions blocked, OLG judges deciding own recusal, VG Stuttgart referring
+System: to perpetrator court, and GBA refusing jurisdiction, ALL domestic remedies in Germany |
+are 100% exhausted and useless.
+CONFIDENTIAL « INTERNATIONAL TRIBUNAL SUBMISSION - BAGATZ / SCOTUS / UN OHCHR Page 15 of 20
+
+
+=== SEITE 16 ===
+DOSSIER: INSTITUTIONAL FAILURE OF GENERALBUNDESANWALT (AR 1577/26) EVIDENTIARY DOSSIER: GBA AR 1577/26
+nn A ah SA EAR a cece
+CHAPTER XIV: COMPARATIVE LEGAL ANALYSIS FOR SCOTUS (US
+LAW)
+SS
+To assist the Supreme Court of the United States (SCOTUS) in evaluating this filing within the framework of U.S.
+federal jurisprudence and international rule-of-law standards, the GBA's conduct is mapped to established U.S.
+legal doctrines:
+German Violation U.S. Counterpart SCOTUS Precedent
+German Procedure / Violation U.S. Federal Legal Counterpart SCOTUS & Federal Precedent |
+Judicial crime under color of Deprivation of Rights Under Color of Law | United States v. Classic, 313 U.S. 299 (Official
+office (§ 339 StGB) (18 U.S.C, § 242) misconduct under color of state law is punishable).
+GBA's claim of absolute judicial Limits of Judicial Immunity / injunctive Pulliam v. Allen, 466 U.S. 522 (Judicial immunity |
+immunity Relief does not bar prospective injunctive relief or criminal |
+liability for bad-faith acts),
+GBA / GenStA Prosecutorial RICO / Conspiracy Against Rights (18 Coordinated state action to deprive citizens of
+Cover-Up U.S.C. § 241) constitutional remedies violates federal conspiracy
+statutes.
+Summary Refusal of Investigation | Denial of Due Process / Complete Lack of | Satisfies the threshold for extraordinary international
+Remedy human rights intervention. |
+nn a
+CONFIDENTIAL + INTERNATIONAL TRIBUNAL SUBMISSION + BAGATZ / SCOTUS / UN OHCHR Page 16 of 20
+
+
+=== SEITE 17 ===
+DOSSIER: INSTITUTIONAL FAILURE OF GENERALBUNDESANWALT (AR 1577126) EVIDENTIARY DOSSIER: GBA AR 1577/26
+Fe A EEE Ta LE Kar PSE REE BSA SE EP SES RS RS seb
+CHAPTER XV: COMPARATIVE LEGAL ANALYSIS FOR BAGATZ
+(ISRAEL)
+LS en
+To assist the Supreme Court of Israel / High Court of Justice (Bagatz) in reviewing this submission under
+Universal Jurisdiction and international administrative law principles, the GBA's response is analyzed under
+Bagatz jurisprudence:
+Bagatz Standard Application to GBA Decision
+Bagatz Judicial Review Standard Application to GBA Decision AR 1577/26
+1. Extreme Unreasonableness (Savirut): A decision by the highest prosecutor to refuse investigation of written admissions of court
+sabotage is extremely unreasonable and legally flawed.
+2. Procedural Unfairness & Conflict of Permitting GenStA Stuttgart to represent the state in civil court while quashing criminal
+Interest: complaints against judges breaches fundamental natural justice.
+3, Failure to Exercise Statutory Discretion: | GBA's blanket claim of lack of jurisdiction’ constitutes a failure to exercise statutory
+discretion under § 142a GVG.
+4. Universal Jurisdiction Mandate: Bagatz principles recognize that systemic failure of domestic remedies in foreign states
+justifies international recording and observation.
+4
+4
+CONFIDENTIAL » INTERNATIONAL TRIBUNAL SUBMISSION + BAGATZ / SCOTUS / UN OHCHR Page 17 of 20
+
+
+=== SEITE 18 ===
+DOSSIER: INSTITUTIONAL FAILURE OF GENERALBUNDESANWALT (AR 1577/26) EVIDENTIARY DOSSIER: GBA AR 1577126
+N ASRS SSSR SS A il Selen MER i erence dead
+CHAPTER XVI: COMPREHENSIVE EVIDENTIARY MATRIX & AUDIT LOG
+
+esses
+
+Below is the complete, SHA-256 authenticated evidentiary matrix supporting this Dossier:
+
+ID Document Title Date Fact Proved
+
+Exhibit ID Document Title / Description Core Fact Proved
+
+Ex, GBA-1 GBA Decision Gz, AR 1577/26 09,10.2026 GBA refusal to investigate based on ‘lack of
+(Tiebermann') jurisdiction’.
+
+Ex. GBA-2 S.A.H. GmbH Strafantrag to GBA / StA 08.10.2026 Formal criminal complaint alleging §§ 258a, 339, 356
+Karlsruhe SIGB.
+
+Ex. BVerfG-1 | BVerfG Letter Gz. AR 6768/26 01.10.2026 Written admission: 'Daher ist davon abgesehen
+(Krause-Reul) worden..."
+
+Ex. OLG-1 elDAS gES Audit Log 10.09.2026 Cryptographic proof of self-decision by Judges
+doc_6ab6b604350d4621288-1-1 Mosthaf & Kapp.
+
+Ex. OLG-2 OLG Stuttgart Confirmation Gz. 178/26 16.07.2026 Proof of active attorney representation (RAe Fichter).
+F20 kf
+
+Ex. VG-1 VG Stuttgart Referral Order 1 K 9416/26 30.09.2026 Referral of stay petition back to perpetrator court LG
+
+Heilbronn.
+
+Ex. Whistle-1 | BfJ Whistleblower Registration ID: Official Protected status under § 36 HinSchG / EU-RL
+
+44f05e3b... 2019/1937,
+gE
+Zz ee
+ru m een
+CONFIDENTIAL + INTERNATIONAL TRIBUNAL SUBMISSION + BAGATZ / SCOTUS / UN OHCHR Page 18 of 20
+
+
+=== SEITE 19 ===
+DOSSIER: INSTITUTIONAL FAILURE OF GENERALBUNDESANWALT (AR 1577/26) EVIDENTIARY DOSSIER: GBA AR 1577/26
+CHAPTER XVII: FORMAL REQUESTS & PRAYERS FOR RELIEF
+Te
+On the basis of the forensically disproved GBA Decision AR 1577/26 and the complete breakdown of domestic
+remedies in Germany, S.A.H. GmbH respectfully petitions the Supreme Court of Israel (Bagatz), the Supreme
+Court of the United States (SCOTUS), and the United Nations Special Procedures to:
+1. RECORD AND DOCKET THIS DOSSIER into the formal international archives of Bagatz, SCOTUS, and UN
+OHCHR as conclusive documentary proof of state institutional failure ("Unwillingness/lnability' under Rome
+Statute Art. 17).
+2. DECLARE DOMESTIC REMEDIES EXHAUSTED: Issue a formal finding that all domestic judicial and
+prosecutorial remedies in the Federal Republic of Germany are structurally ineffective, exhausted, and
+compromised by systemic conflicts of interest.
+3. TRANSMIT FINDINGS TO DIPLOMATIC & HUMAN RIGHTS ORGANS: Forward GBA Decision AR 1577/26
+and this Dossier to the U.S, Department of State, the Israeli Ministry of Foreign Affairs, the European Commission
+(DG Justice), and the International Association of Judges.
+4. RECOMMEND INTERNATIONAL PROTECTIVE MEASURES: Request international observer monitoring and
+protective measures under EU Directive 2019/1937 to halt retaliatory financial enforcement against registered
+Whistleblower ID 44f05e3b-4ed5-487f-8fe3-91 e8ce858679.
+wa 7
+see =:
+ee ee
+CONFIDENTIAL - INTERNATIONAL TRIBUNAL SUBMISSION + BAGATZ / SCOTUS / UN OHCHR Page 19 of 20
+
+
+=== SEITE 20 ===
+DOSSIER: INSTITUTIONAL FAILURE OF GENERALBUNDESANWALT (AR 1577/26) EVIDENTIARY DOSSIER: GBA AR 1577/26
+CHAPTER XVIII: AFFIDAVIT OF TRUTH & DIPLOMATIC CERTIFICATION
+TE ———————————————
+AFFIDAVIT OF TRUTH & EIDESSTATTLICHE VERSICHERUNG
+|, Marco Paolo Heyd, in my capacity as Managing Director and CEO of S.A.H. GmbH (in Liquidation), hereby
+solemnly declare and affirm under penalty of perjury under international law:
+
+1. All factual statements, quotes, court docket citations, electronic signature timestamps, and administrative
+letters referenced in this 20-page Dossier are true, accurate, and faithful representations of the original court and
+prosecution records.
+2. GBA Decision Gz. AR 1577/26 dated October 9, 2026, was received directly from the Generalbundesanwalt
+and accurately reflects the total refusal of federal authorities to investigate documented state judicial crimes.
+3. This submission is made in good faith to protect constitutional order, human rights, and registered
+whistleblower rights under international law.
+Certification Item Verified Details
+7 DE,
+Signature & Seal: / Ce LFI € Marco Paolo Heyd, CEO &
+Whistleblower
+
+OFFICIAL DIPLOMATIC SEAL & AUDIT STAMP:
+
+This 20-page Dossier has been cryptographically compiled and verified for immediate transmission to the Supreme
+
+Court of Israel (Bagatz), the Supreme Court of the United States (SCOTUS), and the UN Special Rapporteur on the
+
+Independence of Judges and Lawyers in Geneva.
+
+AG?
+raf
+CONFIDENTIAL » INTERNATIONAL TRIBUNAL SUBMISSION + BAGATZ / SCOTUS / UN OHCHR Page 20 of 20
+
+
+=== SEITE 21 ===
+FR Der Generalbundesanwalt
+I 1 beim Bundesgerichtshof
+Der Generalbundesanwalt, Postfach 2720, 76014 Karlsruhe Brauerstraße 30
+Herrn 76135 Karlsruhe
+Marco Heyd Postanschrift:
+Römerstraße 70 Postfach 2720, 76014 Karlsruhe
+74078 Heilbronn
+: Tel +49 721 8191-0
+Fax +49 721 8191-8590
+- bearbeitet von:
+
+AR'n Tiebermann
+Betreff: Ihr Telefax vom 8. Oktober 2026
+
+poststelle@gba.bund.de
+Aktenzeichen: AR 1577/26 www.generalbundesanwalt.de
+Datum: Karlsruhe, 09.10.2026
+Seite: 1von2
+Sehr geehrter Herr Heyd,
+die Behérde des Generalbundesanwalts beim Bundesgerichtshof ist wie alle Gerichte und Staatsan-
+waltschaften in der Bundesrepublik Deutschland an die Vorschriften über die gesetzlichen Zustän-
+digkeiten gebunden. j
+Im Wesentlichen bearbeitet sie Revisionen gegen erstinstanzliche Strafurteile der Land- und Ober-
+landesgerichte und führt die Ermittlungen in den im Gerichtsverfassungsgesetz besonders bestimm-
+ten Staatsschutzstrafsachen. 3
+Die von Ihnen vorgetragene Angelegenheit fällt nicht in ihre Zuständigkeit.
+Die Behörde des Generalbundesanwalts beim Bundesgerichtshof ist nicht die vorgesetzte oder über- _
+geordnete Dienststelle der Staatsanwaltschaften oder anderer Justizbehörden der Länder. Die Beam-
+ten der Staatsanwaltschaften der Länder sind Angehörige der jeweiligen Landesjustizverwaltungen
+und unterstehen den Landesjustizministerien. Die Bundesanwaltschaft ist daher weder befugt, deren
+Entscheidungen zu überprüfen, abzuändern oder aufzuheben noch auf eine bestimmte Sachbehand-
+lung hinzuwirken.
+Nach der Rechtsordnung der Bundesrepublik Deutschland sind die Richter in ihren Entscheidungen
+unabhängig und nur dem Gesetz unterworfen, Mir ist es daher versagt, richterliche Entscheidungen
+zu überprüfen oder gar abzuändern. Dies obliegt nur den übergeordneten Gerichten, die aufgrund
+zulässiger Rechtsbchelfe tätig werden. :
+Ich muss Ihnen deshalb leider mitteilen, dass ich mangels Zuständigkeit in Ihrer Angelegenheit nicht
+tätig werden kann. ;
+
+
+=== SEITE 22 ===
+Seite2 von 2
+
+Mit freundlichen Grüßen ?
+
+Im Auftrag ;
+
+Tiebermann
+
+Dieses Schreiben ist ohne Unterschrift gültig.
+
+Im Zusammenhang mit Ihrer Eingabe werden solche Daten gespeichert, die notwendig sind, um mit Ihnen zu kom-
+munizieren und das Verwaltungshandeln der Bundesanwaltschaft ordnungsgemäß zu dokumentieren.
+Einzelheiten zur Datenverarbeitung und Ihren Rechten können Sie den Datenschutzhinweisen unter
+„hitps://www.generalbundesanwalt.de/DE/Service/Datenschutz/datenschutz_node.html” entnehmen. .
+
+
+=== SEITE 23 ===
+ABSENDER / WHISTLEBLOWER-ENTITY: EMPFÄNGER ! DIESEN SCHRIFTSATZ ADRESSAT:
+S.A.H. GmbH (i.L.) | GF Marco Paolo Heyd Der Generalbundesanwalt beim Bundesgerichtshof
+Registrierte BfJ-Whistleblower-ID: Generalbundesanwalt Jens Rommel
+44f05e3b-4ed5-487f-8fe3-91e8ce858679 Brauerstraße 30, 76135 Karlsruhe
+Petitionsführer Deutscher Bundestag | Petitions-Reg.-Nr.: Telefax: +49 721 9191-590 / E-Mail:
+210581 poststelle@generalbundesanwalt.de
+
+"E-Mail: m.heyd@sahgreen.de / Gz.: AR 1577/26
+mheydtescieaning@gmail.com
+SE
+DATUM: 16, Oktober 2026
+FORMLICHE NOTIFIKATION & ANZEIGE DER INTERNATIONALEN
+UBERMITTLUNG
+Internationale Rechtshangigkeit des Gesamtdossiers zum Systemversagen der deutschen Justiz
+("Freisler's Heirs") & Forensische Anfechtung der GBA-Ablehnungsverfügung AR 1577/26
+Sehr geehrter Herr Generalbundesanwalt Rommel, sehr geehrte Damen und Herren,
+hiermit setzen wir Sie namens und im Auftrag der S.A.H. GmbH sowie als beim Bundesamt für Justiz registrierter
+Whistleblower (BfJ-ID: 44f05e3b-4ed5-487f-8fe3-91e8ce858679 / Petitions-Reg.-Nr. 210581) **förmlich davon in
+Kenntnis*", dass am heutigen Tage, dem 16. Oktober 2026 um 17:57:22 CEST, das vollständige 20-seitige
+Inkompetenz- und Staatstäterschaftsdossier bezüglich des Totalversagens der deutschen Justiz und Ihrer
+Ablehnungsverfügung (Gz. AR 1577/26} diplomatisch an die obersten ausländischen Höchstgerichte, das
+US-Justizministerium, die Vereinten Nationen und das Europäische Parlament übermittelt wurde.
+|. NACHWEIS DER VOLLZOGENEN INTERNATIONALEN DIPLOMATISCHEN
+UBERMITTLUNG:
+Weitergeleitete amtliche Ubermittlungsnachricht / Transmittal Audit Header:
+Betreff: DIPLOMATIC SUBMISSION & FORENSIC PROOF OF SYSTEMIC CONTINUITY (“FREISLER'S HEIRS”)
+IN THE GERMAN STATE JUDICIARY
+Datum: Fri, 16 Oct 2026 17:57:22 +0200
+Von: Marco Heyd <m.heyd@sahgreen.de>
+Hauptempfanger (To):
+* Supreme Court of Israel (Bagatz): menahel@court.gov.il, pa@court.qov.il,
+Gover@ccurt.gov.il, Foreign.countries@court.gov.il
+° U.S. Department cf Justice (DOJ): usdoj-officeoflegalcounsel @usdoj.gov,
+CRT. FOlArequests@usdcj.gov, nsdfois@usdoj.gov
+Kopie-Empfanger (CC):
+* United Nations OHCHR & Special Procedures (Geneva): ohchr-submission@un.crg,
+ohchr-InfoDesk@un.org, hre-sr-independencejl@un.org
+* European Parliament & International Press: viktor.almqvist@®europarl.europa.eu,
+foreign-pressßep.europa.eu
+ll. GEGENSTAND DER INTERNATIONALEN SUBMISSION & BEWEISFÜHRUNG:
+Den internationalen Höchstgerichten und UN-Sonderberichterstattern wurden u. a. folgende SHA256-verifizierte
+Hauptdokumente übermittelt:
+Dokumentbezeichnung Umfang Inhaltlicher Beweisgegenstand
+
+= ae
+
+
+=== SEITE 24 ===
+Grosses_Inkompetenz_Dossier_Gener 20 Seiten Forensische Dekonstruktion der GBA-Ablehnungsverfugung AR
+
+albundesanwalt_AR1577_26.pdf 1577/26. Nachweis der Fehlanwendung des § 120 GVG, des
+Verstoßes gegen das Legalitatsprinzip (§ 152 II StPO), der
+Duldung von BVerfG-Eilantragssabotage (AR 6768/26),
+OLG-Selbstentscheidung (6 W 25/26),
+VG-Stuttgart-Verweisungskarussell{1 K 9416/26) und
+Whistleblower-Repressalien (§ 36 HinSchG). Subsumtion unter
+Art, 17 Röm. Statut (Unwillingness/Inability).
+
+Diplomatic_Cover_Letter_Bagatz_Freis 2 Seiten Diplomatisches Anschreiben an den Supreme Court of Israel
+
+ler_Heirs_Continuity.pdf (Bagatz, Jerusalem) zum Nachweis der strukturellen Kontinuität
+ns-typischer Justizpraktiken ("Freisler's Heirs") und der
+Verweigerung innerstaatlicher Strafverfolgung
+
+Ill, VÖLKERRECHTLICHE UND PROZESSUALE KONSEQUENZEN FÜR DEN GBA:
+
+Mit der Verweigerung von Ermittlungen im Schreiben vom 09.10.2026 (i.A. Tiebermann, Gz. AR 1577/26) hat der
+
+Generalbundesanwalt die Kriterien des Art. 17 des Römischen Statuts (Unwillingness / Inability)
+
+tatbestandlich erfüllt. Die Verweigerung der Einleitung von Ermittlungen bei Vorliegen unumstößlicher
+
+Urkundenbeweise (BVerfG-Präsidialgeständnis Krause-Reul/Ehrler, eIDAS-geS-Signaturprotokoll OLG Stuttgart,
+
+Vertretungsfalschung Gz. 178/26 F20 kf) begründet die völkerrechtliche Zuständigkeit ausländischer Foren unter
+
+der Doktrin der Universaljurisdiktion sowie die unmittelbare Staatenverantwortlichkeit der Bundesrepublik
+
+Deutschland nach UN General Comment No. 32 (Art. 14 IPBPR).
+
+AMTLICHE AUFFORDERUNG ZUR REVISION DER ABLEHNUNGSVERFÜGUNG:
+
+Der Generalbundesanwalt wird hiermit letztmalig aufgefordert, die formlose Verwerfungsverfügung AR 1577/26
+
+unverzüglich in eigener Zuständigkeit zu revidieren, ein förmliches Ermittlungsverfahren gemäß §§ 152 Abs. 2,
+
+160 StPO wegen §§ 258a, 339, 356 StGB einzuleiten und die Aussetzung aller rechtswidrigen
+
+Zwangsvollstreckungsmaßnahmen zu veranlassen, bevor ausländische Vollstreckungs- und
+
+Beobachtermaßnahmen greifen.
+
+Marco Paolo Heyd
+
+Geschäftsführer / Whistleblower (BfJ-ID: 44f05e3b-4ed5-487f-Bfe3-91e8ce858879)
+
+Petitionsführer Deutscher Bundestag (Pet. 210581)

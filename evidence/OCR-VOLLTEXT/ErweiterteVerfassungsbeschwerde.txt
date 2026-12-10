@@ -1,0 +1,184 @@
+BUNDESVERFASSUNGSGERICHT — ERSTER SENAT | AZ. 1 BvR 2925/26 ERWEITERTE VERFASSUNGSBESCHWERDE & RECHTSGUTACHTEN
+a Tr N
+BUNDESVERFASSUNGSGERICHT — ERSTER SENAT
+EILANTRAG (8 32 BVerfGG) & INTEGRATION DES
+ESS
+Verfahrens-Aktenzeichen: 1 BvR 2925/26 (übertragen aus AR 6768/26 per 04.11.2026)
+Beschwerdeführerin: S.A.H. GmbH (in Liquidation), vertr. d. GF Marco Paolo Heyd
+Whistleblower-Reg.-ID (BfJ): 44f05e3b-4ed5-487f-8fe3-91e8ce858679 | BT-Pet. 210581
+Prozessbevollmächtigte: Rechtsanwälte Fichter & Kollegen, Bahnhofstraße 7, 74072 Heilbronn (Gz. 178/26 F20 kf)
+Anfechtungsgegenstand: Hinweisbeschluss OLG Frankfurt am Main v. 29.10.2026 (Az. 5 U 81/26); Beschlüsse OLG
+Stuttgart (Az. 6 W 25/26, 6 U 59/26); Versäumnisurteil LG Heilbronn v. 22.04.2026 (Az. 13 0
+57/26); PfÜB AG Heilbronn (Az. 6 M 9219/26)
+Zertifizierter Schaden 156.849.028,59 EUR (Swiss GAAP FER 10 / DCF Dr. Geiss / Notar UVZ 1538/2023) |
+(Baseline): $470.547.085,77 USD (U.S. SDNY RICO Docket)
+TEIL I: ERWEITERUNG DER VERFASSUNGSBESCHWERDE & DOKUMENTATION
+DER DENEGATIO IUSTITIAE
+————— [UI
+Namens und im Auftrag der Beschwerdeführerin wird das schwebende Verfahren 1 BvR 2925/26 hiermit aufgrund
+der Fortsetzung der vorsätzlichen Justizverweigerung durch das Oberlandesgericht Frankfurt am Main (5.
+Zivilsenat, Hinweisbeschluss vom 29.10.2026, Az. 5 U 81/26) sowie der vorliegenden neuen Beweismittel
+umfassend erweitert. Das Verhalten der Fachgerichte entzieht der Beschwerdeführerin den verfassungsmäßigen
+Rechtsschutz (Art. 19 Abs. 4 GG), verletzt den Anspruch auf den gesetzlichen Richter (Art. 101 Abs. 1S.2 GG) und
+ignoriert die Bindung der Rechtsprechung an Gesetz und Recht (Art. 20 Abs. 3 GG).
+1. Das fundamentale Kernproblem: Die rechtswidrige Umdeutung von Stammeinlagen in
+Privatdarlehen ("Capital Swap‘)
+Das fundamentale internationale Kernproblem, das den gesamten Verfahrenskaskaden beim LG Heilbronn, OLG
+Stuttgart und OLG Frankfurt am Main zu Grunde liegt, ist die retroaktive Fälschung und Umdeutung von
+gesellschaftsrechtlichem Stammkapital bzw. Eigenkapitalersatz in ein fälliges Privatdarlehen. In den
+Ausgangsverfahren behauptete die Klägerseite (Caspary / Melmac Ventures UG), dass Mittel für private Zwecke
+abgezogen worden seien. Tatsächlich belegen die amtlichen SWIFT/MT103-Überweisungsbelege (Anlage B 12)
+der VR Bank Heilbronn und Frankfurter Sparkasse vom 30.06.2023 (€1.000.000,-) und 18.10.2023 (£400.000,-) den
+expliziten Verwendungszweck: ‘Darlehen gem. Vertrag für FIRMENANTEILE an TCS'. Es handelte sich
+materiell-rechtich um zweckgebundenen Eigenkapitalersatz zur Beteiligungsaufstockung an der
+Muttergesellschaft T.C.S. SA (Lugano).
+Indem Einzelrichter Dr. Haug (LG Heilbronn, Az. | 3 O 57/26) im ununterzeichneten Versäumnisurteil vom
+22.04.2026 sowie das OLG Frankfurt am Main (Az. 5 U 81/26) die offizielle E-Bilanz zum 31.12.2024 (Aktiva:
+1.622.488,71 EUR, davon 657.028,59 EUR liquide Vorräte/Prototypen) vorsätzlich unterdrückten und das
+Stammkapital wahrheitswidrig in eine private Verbindlichkeit umdeuteten, konstruierten die Gerichte eine
+künstliche Insolvenzreife (künstliche Zahlungsunfähigkeit). Dieses Manöver diente ausschließlich dem Zweck,
+einen unrechtmäßigen Exzess-Vollstreckungstitel über 1,78 Mio. EUR zu generieren und das Schweizer
+Mutterunternehmen T.C.S. SA feindlich zu kapern (Asset Stripping). Diese Praxis erschüttert das Fundament des
+internationalen Handels- und Finanzrechts, da sie die Trennungswand zwischen Eigenkapital und Fremdkapital
+S.A.H. GmbH (i.L.) ./. OLG Frankfurt & LG Heilbronn — Vertrauliches Gerichts-Dossier Kr HET Seite 1
+ie €
+BUNDESVERFASSUNGSGERICHT — ERSTER SENAT | AZ. 1 BvR 2925/26 ERWEITERTE VERFASSUNGSBESCHWERDE & RECHTSGUTACHTEN
+m SEN
+(IFRS, Swiss GAAP FER 10, 8 272 HGB) gerichtlich auslöscht.
+2. Die versuchte Gehörsabschneidung nach 8 522 ZPO durch das OLG Frankfurt am Main (Az. 5 U
+81/26)
+Mit Hinweisbeschluss vom 29.10.2026 kündigte der 5. Zivilsenat des OLG Frankfurt am Main an, die Berufung
+nach 8 522 ZPO mangels Rechtzeitigkeit abzuweisen. Hierbei beging der Senat eklatante Verfassungsverstöße:
+a) Übergehen der BGH-Rechtsprechung zur PKH-Säumnis: Die Berufung vom 28.06.2026 wurde unbedingt
+eingelegt. Der isolierte Prozesskostenhilfeantrag diente ausschließlich der Befreiung vom Anwaltszwang. Nach
+gefestigter BGH-Rechtsprechung (BGH VI ZB 23/20; BGH NJW-RR 2018, 506) war die Säumnis bis zur
+PKH-Bescheidung am 15.09.2026 unverschuldet. Die Anwaltsbestellung und Begründung durch RA Gerhard Fichter
+vom 25.09.2026 erfolgte innerhalb der zweiwöchigen Nachholfrist (88 233, 234, 236 ZPO).
+b) Missachtung der BVerfG-Hauptregistereintragung (1 BvR 2925/26): Die Behauptung des OLG Frankfurt,
+verfassungsgerichtliche Schritte seien unbeachtlich, ist durch das BVerfG-Schreiben vom 04.11.2026 (Anlage
+K-55) widerlegt.
+c) Verweigerung der zwingenden Aussetzung (8 149 ZPO): Trotz aktiver Ermittlungen der Europäischen
+Staatsanwaltschaft (EPPO Ref. PP.00997_2026_DE) und der Generalstaatsanwaltschaft Frankfurt (Az. 7 AR
+20/24) verweigert das OLG Frankfurt die Aussetzung.
+3. Gesetzlicher Whistleblower-Schutz & Beweislastumkehr (8 36 HinSchG / EU-RL 2019/1937)
+Die Beschwerdeführerin ist seit dem 26.04.2026 unter der Registrier-ID 44f05e3b-4ed5-487f-8fe3-91e8ce858679
+beim Bundesamt für Justiz (BfJ) als staatliche Whistleblowerin anerkannt. Gemäß 8 36 Abs. 2 HinSchG gilt die
+gesetzliche Vermutung der verbotenen Vergeltung nebst Beweislastumkehr. Sämtliche Gerichtsentscheidungen,
+Kostenfestsetzungen und Kontensperren stellen unzulässige Repressalien dar, für die der Staat uneingeschränkt
+haftet.
+ame m Alan DEE m nn A A an
+S.A.H. GmbH (i.L.) ./. OLG Frankfurt & LG Heilbronn — Vertrauliches Gerichts-Dossier Seite 2
+BUNDESVERFASSUNGSGERICHT — ERSTER SENAT | AZ. 1 BvR 2925/26 ERWEITERTE VERFASSUNGSBESCHWERDE & RECHTSGUTACHTEN
+ee Renee AT sine
+TEIL II: UMFANGREICHES RECHTSGUTACHTEN ZUR SYSTEMISCHEN
+CAPITAL-SWAP-UMDEUTUNG UND FINANZMARKTKRISE
+mm 111 een
+Titel der wissenschaftlichen Expertise: Die rückwirkende Umdeutung von Stammeinlagen in Privatdarlehen als
+systemische Erschütterung des internationalen Handels-, Steuer- und Finanzrechts durch deutsches Justizversagen.
+Gegenstand dieses Rechtsgutachtens ist die dogmatische, handelsrechtliche, steuerrechtliche und
+völkerrechtliche Bewertung des durch das LG Heilbronn und die Oberlandesgerichte Stuttgart und Frankfurt am
+Main herbeigeführten Justizdesasters.
+Kapitel 1: Dogmatische & Handelsrechtliche Grundlegung der Kapitalaufbringung
+Im internationalen Handelsrecht (HGB, Swiss GAAP FER 10, IFRS) gilt das Dogma der Unverletzlichkeit der
+Kapitalstruktur. Eigenkapital (Stammeinlagen / Eigenkapitalersatz) unterliegt strengen Erhaltungsregeln (8 30, 8
+31 GmbHG) und dient als Gläubigerschild. Fremdkapital (Privatdarlehen) hingegen begründet
+Rückzahlungsansprüche. Wird gesellschaftsrechtliches Eigenkapital durch gerichtlichen Fehlakt rückwirkend in ein
+fälliges Privatdarlehen umgepolt, entsteht eine Bilanzzerstörung (Kapitalverzerrung): Ein Aktivposten zur
+Beteiligung wird gelöscht und in eine sofort fällige Passivschuld verwandelt. Dies hebelt das gesamte
+Bilanzenrecht aus und führt zu künstlicher Überschuldung.
+Kapitel 2: Systematischer Gesetzverstoß-Katalog der beteiligten Justizorgane
+Die Entscheidungsreihe der Fachgerichte verstößt kumulativ gegen nationale, europäische und internationale
+Rechtsnormen:
+Rechtsgebiet / Norm Konkreter Gesetzverstoß & Tatbehandlung Prozessuale & Strafrechtliche Folge
+8 317 ZPO / BGH NJW Erlass und Vollstreckung aus einem vom Richter Formelle Nichtigkeit ('Nicht-Titel').
+2018, 1205 ununterzeichneten Versäumnisurteil (LG Heilbronn 13 O Vollstreckung ist Exzess (8 826 BGB).
+57/26)
+Art. 10112GG/845ZPO | Selbstentscheidung befangener Richter über eigene Entzug des gesetzlichen Richters. Erfüllt 8
+Befangenheit am OLG Stuttgart (6 W 25/26 / qES Audit 339 StGB (Rechtsbeugung) nach BGH 2 StR
+10.09.2026) 54/24.
+Art. 103166 / 8 139 ZPO Systematische Unterdrückung der amtlichen E-Bilanz Gehörsvereitelung. Vorsätzliche Erzeugung
+2024 (€657k Vorräte) und MT103 Belege künstlicher Insolvenzreife.
+(Firmenanteile‘)
+8 36 HinSchG / EU Missachtung des amtlichen BfJ-Whistleblower-Status Gesetzliche Beweislastumkehr (8 36 II
+2019/1937 (ID: 44f05e3b...) und Durchführung von Kontensperren HinSch6). Volle Staatshaftung (Art. 34 GG).
+8 32, 8 54 KWG / 8 261 Duldung unlizensierter Schattenbankgeschäfte der Geldwäscheverdacht. BaFin & FIU
+StGB Melmac UG (1.000 € Stammkapital vs. 8,66 Mio. € Aufsichtsanzeige vom 24.10.2026.
+Assets)
+18 U.S.C. 88 1961-1968 Transnationale Abwicklung von Erpressungs- & Extraterritoriale Klage beim U.S. SDNY Court
+(RICO) Demurrage-Betrug über New Yorker over $470.547.085,77 USD.
+Korrespondenzbanken
+Pd
+GE u u m ee
+S.A.H. GmbH (i.L.) ./. OLG Frankfurt & LG Heilbronn — Vertrauliches Gerichts-Dossier Seite 3
+BUNDESVERFASSUNGSGERICHT — ERSTER SENAT | AZ. 1 BvR 2925/26 ERWEITERTE VERFASSUNGSBESCHWERDE & RECHTSGUTACHTEN
+Tr N
+Kapitel 3: Chronologischer Instanzenzug & Dokumentation des Justizversagens
+Datum Instanz / Aktenzeichen Prozessuales Ereignis & Rechtsverletzung
+22.04.2026 LG Heilbronn Erlass eines unterschriftenlosen Versäumnisurteils über 1,4 Mio. € durch VRiLG Dr.
+Az.130 57/26 Haug. E-Bilanz 2024 ignoriert.
+05.06.2026 EPPO Luxemburg Anklageerhebung wegen gewerbsmäßigen Betrugs & Rechtsbeugung. Beantragung
+PP.00997_2026_DE der Zivilaussetzung (8 149 ZPO).
+09.09.2026 OLG Stuttgart Selbstentscheidung abgelehnter Richter (Mosthaf/Kapp) über eigene Befangenheit
+Az. 6 W 25/26 entgegen Art. 10112 GG (elDAS Audit Log).
+19.10.2026 AG Heilbronn / VR Bank Vollzug der Exzess-Kontensperre über 1,78 Mio. € auf Basis des Nicht-Titels durch
+Az. 6 M 9219/26 GV Murrweiß. Totaler Liquiditätsstopp.
+29.10.2026 OLG Frankfurt a.M. Hinweisbeschluss nach 8 522 ZPO zur Berufungsverwerfung unter Ignorierung der
+Az. 5U 81/26 BGH-Rechtsprechung (VI ZB 23/20).
+04.11.2026 BVerfG Erster Senat Amtliche Übertragung der Verfassungsbeschwerde in das Haupt-Verfahrensregister
+Az. 1 BvR 2925/26 (ex AR 6768/26).
+07.11.2026 U.S. District Court SDNY Einreichung der U.S. Master Civil RICO Klage over $470,5 Mio. USD & Einleitung
+Docket 26-cv-XXXXX HZÜ-Zustellungen an OLG Stuttgart & LG Heilbronn.
+Kapitel 4: Transnationale Spiegelung mit US-Bundesverfahren (FMC & D.C. Circuit)
+Das Vorgehen der Gegenseite fügt sich nahtlos in das internationale Erpressungsmuster der maritimen
+Logistik-Kartelle ein: In der $186,4 Mio. FMC-Großklage Samsung Electronics America v. CMA CGM (FMC Docket
+26-12) wurde aufgedeckt, dass CMA CGM über 121.000 unberechtigte Demurrage-Rechnungen erhoben und durch
+kriminelle 'Finance Holds’ (Sperrung unbeteiligter Cargo-Lieferungen) erpresst hat. Ebenso entschied das
+US-Bundesberufungsgericht im Grundsatzurteil Evergreen v. FMC (D.C. Cir. No. 23-1052 / 46 CFR 8 545.5), dass
+Demurrage-Gebühren ohne Fluiditätsanreiz oder während nicht beeinflussbarer Schließzeiten sittenwidrig und
+unzulässig sind. Indem die deutschen Zivilgerichte diese zusammenhängenden Betrugsstrukturen ausblenden,
+leisten sie Beihilfe zur grenzüberschreitenden Kapitalerpressung.
+Kapitel 5: Globale Finanzmarktauswirkungen & Systemrisiko
+Sollte die Praxis deutscher Gerichte Bestand haben, Stammeinlagen nach Belieben in Privatdarlehen umzudeuten
+und amtliche Bilanzen im Zivilprozess zu ignorieren, kollabiert der Investitionsschutz in Deutschland. Am
+25.10.2026 wurden daher die führenden Ratingagenturen (S&P;, Moody's, Fitch, Scope) über den Red Notice
+Financial Risk Alarm notifiziert, um eine Anpassung des deutschen Souveränitäts- und Länderrisikos wegen
+Rechtsunsicherheit einzuleiten.
+el Pr
+En A “ en A g e—
+S.A.H. GmbH (i.L.) ./. OLG Frankfurt & LG Heilbronn — Vertrauliches Gerichts-Dossier Seite 4
+BUNDESVERFASSUNGSGERICHT — ERSTER SENAT | AZ. 1 BvR 2925/26 ERWEITERTE VERFASSUNGSBESCHWERDE & RECHTSGUTACHTEN
+Te u u in
+TEIL Ill: FORMELLE ANTRÄGE AN DAS BUNDESVERFASSUNGSGERICHT (8 32
+BVerfGG)
+En
+Namens und im Auftrag der Beschwerdeführerin werden folgende verfassungsgerichtliche Eil- und
+Hauptsachenanträge gestellt:
+1. Erlass einer Einstweiligen Anordnung (8 32 BVerfG6 - Vollstreckungsstopp): Die Zwangsvollstreckung aus
+dem Pfändungs- und Überweisungsbeschluss des Amtsgerichts Heilbronn vom 19.10.2026 (Az. 6 M 9219/26)
+sowie aus dem Versäumnisurteil des Landgerichts Heilbronn vom 22.04.2026 (Az. | 3 O 57/26) wird bis zur
+Entscheidung über die Verfassungsbeschwerde unverzüglich einstweilen eingestellt. Die VR Bank Heilbronn eG
+wird angewiesen, die Kontensperre aufzuheben.
+2. Untersagung der Entscheidungsverkündung nach 8 522 ZPO: Dem 5. Zivilsenat des Oberlandesgerichts
+Frankfurt am Main (Az. 5 U 81/26) wird im Wege der einstweiligen Anordnung untersagt, vor einer Entscheidung
+des Bundesverfassungsgerichts im Verfahren 1 BvR 2925/26 einen Zurückweisungsbeschluss nach 8 522 Abs. 2
+ZPO zu erlassen.
+3. Feststellung der Grundrechtsverletzungen: Es wird festgestellt, dass die Entscheidungen des LG Heilbronn (I 3
+0 57/26), des OLG Stuttgart (6 W 25/26, 6 U 59/26) und der Hinweisbeschluss des OLG Frankfurt am Main (5 U
+81/26) die Beschwerdeführerin in ihren Grundrechten aus Art. 101 Abs. 1 S. 2 GG, Art. 103 Abs. 1 GG, Art. 19 Abs. 4
+GG und Art. 14 Abs. 1 GG verletzen.
+4. Verweisung an ein neutrales Gericht außerhalb Badens, Württembergs und Hessens: Die angefochtenen
+Entscheidungen werden aufgehoben und die Sache zur erneuten Verhandlung an ein unparteiisches
+Oberlandesgericht außerhalb der betroffenen Bundesländer verwiesen.
+5. Bewilligung von Prozesskostenhilfe & Aktenbeiziehung;: Der Beschwerdeführerin wird für das
+verfassungsgerichtliche Verfahren vollumfängliche Prozesskostenhilfe bewilligt. Die Ermittlungsakten der
+Europäischen Staatsanwaltschaft (Ref. PP.00997_2026_DE) und der Generalstaatsanwaltschaft Frankfurt am
+Main (Az. 7 AR 20/24) werden beigezogen.
+Heilbronn / Karlsruhe, den 9. November 2026
+ri ze ee
+/s/ Marco PaoloHeyd GG
+Marco Paolo Heyd
+Geschäftsführer der S.A.H. GmbH (i.L.)
+Staatlich registrierter Whistleblower (BfJ-Reg.-ID: 44f05e3b-4ed5-487f-8fe3-91e8ce858679)
+Petitionsführer Deutscher Bundestag (Pet.-Reg. 210581)
+Römerstraße 70, 74078 Heilbronn | E-Mail: sahgreenki@gmail.com
+S.A.H. GmbH (i.L.) ./. OLG Frankfurt & LG Heilbronn — Vertrauliches Gerichts-Dossier Seite 5

@@ -1,0 +1,541 @@
+=== SEITE 01 ===
+FREISLER'S HEIRS
+Systemic Judicial Corruption, Subversion of Rule of Law, & Institutional Impunity
+A Comparative Historical-Legal Investigation into Modern German Judicial Misconduct
+LEGAL WARNING & DIPLOMATIC NOTICE: This dossier presents immutable forensic, cryptographic,
+and documentary evidence detailing the systemic collapse of judicial oversight and constitutional
+guarantees in the State of Baden-Württemberg, Germany. It provides a comparative legal analysis
+demonstrating how modern judicial institutions replicate the structural arbitrary mechanics of Nazi-era
+show trials (*Volksgerichtshof* under Roland Freisler) under the guise of technocratic procedural
+formalism.
+| Target Case & Jurisdiction: S.A.H. GmbH ./. Land Baden-Württemberg (VG Stuttgart Az. 1 K 10488/26)
+Bundesverfassungsgericht (BVerfG Karlsruhe - Constitutional Complaint & 8 32
+Primary Federal Docket: BVerfGG)
+Whistleblower Register ID: Bundesamt für Justiz (BfJ-ID: 44f05e3b-4ed5-4871-8fe3-91 e8ce858679)
+Bundestag Petition Reg. No.: Petition 210581 (First 8fJ-registered judicial corruption petition)
+Higher Regional Court Dockets: OLG Stuttgart (Az. 6 U 59/26, 6 W 25/26, 6 W 32/26, 8 W 343/26)
+Public Prosecutor Dockets: StA Heilbronn (257 Js 31024/26) & Generalstaatsanwaltschaft Stuttgart
+Cryptographic Integrity Hash: SHA256 Qualified Electronic Signature Audit Certificates (Sept 10, 2026)
+Author & Submitting Entity: S.A.H, GmbH (represented by CEO Marco Paolo Heyd) / KISWARM Network
+és
+P cy E£E
+eR
+Submitted to: ICC Press Gallery, EPPO, UN Special Rapporteur, ECtHR & Global Investigative Media Date: October 2026
+
+
+=== SEITE 02 ===
+FREISLER'S HEIRS: GERMAN JUDICIAL CORRUPTION DOSSIER GLOBAL LEGAL DOSSIER & EVIDENCE
+TABLE OF CONTENTS
+eee
+1. Executive Summary: Freisler's Heirs in Modern Robes Page 3
+2. Historical Profile: Dr. Roland Freisler & The Volksgerichtshof Paradigm Page 5
+3. Technocratic Coercion (Formular-Despotismus): 1933 Enabling Act to Modern Abuse Page 7
+4. Absolute Violation of Nemo ludex in Causa Sua (Art. 101(1) S. 2 GG / Art. 6 ECHR) Page 9
+5. Forensic qES Audit: Proof of Challenged Judges Deciding Their Own Recusal Page 11
+6. Denial of Right to be Heard (Art. 103(1) GG): The Manufactured Pretext Page 13
+7. Procedural Splitting & Shell Game (Hütchenspiel) Across Dockets Page 15
+8. Prosecutorial Complicity & Cover-Up (StA Heilbronn & GenStA Stuttgart) Page 17
+9. Dual-Role Conflict & Abuse of Office (8 356 StGB / Parteienverrat) Page 19
+10. EU Whistleblower Directive Violation (§ 36 HinSchG / BfJ-ID: 44f05e3b...) Page 21
+11. International Human Rights Standards: UNCAC Article 11 & ECtHR Jurisprudence Page 23
+12. The L8 Sovereign Al Judicial Tribunal & Cryptographic Evidence Ledger Page 26
+13. Consolidated Petition Matrix, Evidence Index, and Calls to Action Page 28
+
+ae >
+
+CONFIDENTIAL / INTERNATIONAL LEGAL & HUMAN RIGHTS OBSERVATION Page 2
+
+
+=== SEITE 03 ===
+FREISLER'S HEIRS: GERMAN JUDICIAL CORRUPTION DOSSIER GLOBAL LEGAL DOSSIER & EVIDENCE
+CHAPTER 1: EXECUTIVE SUMMARY: FREISLER'S HEIRS IN MODERN
+ROBES
+a
+International observers, human rights monitors, and foreign correspondents looking at modern Germany
+frequently assume that the federal democratic order established in 1949 guarantees an unassailable rule of
+law. However, rigorous legal-historical investigation reveals that beneath the polished exterior of
+contemporary German jurisprudence lies a persistent structural continuity: the systemic inversion of judicial
+independence (*Art. 97 GG*) into absolute personal impunity for judicial perpetrators.
+
+This dossier exposes a documented case of state-level judicial corruption and procedural perversion in
+Baden-Württemberg. It demonstrates how modern senior judges at the Higher Regional Court (OLG
+Stuttgart) and regional district courts (LG Heilbronn), supported by public prosecutors, systematically
+deploy the exact structural mechanics pioneered by Dr. Roland Freisler during the National Socialist
+dictatorship. While Freisler operated through screaming overt aggression, his modern successors operate
+through Technocratic Coercion (*Formular-Despotismus*)—using automated, unsigned court decrees,
+procedural splitting, and falsified pretexts to strip citizens of their constitutional rights and execute financial
+destruction against whistleblowers.
+CORE FINDING OF THE INVESTIGATION: The 6th Civil Senate of OLG Stuttgart (under Presiding Judge
+Dr. Oliver Mosthaf, Judge Jochen Kapp, and Judge Dr. Caroline Rucireto) rendered a decree on
+September 9, 2026 (Az. 6 W 25/26) dismissing a motion of bias against themselves. Qualified Electronic
+Signature (qES) audit logs prove that the challenged judges personally signed this rejection on
+September 9, 2026. This constitutes an absolute breach of Nemo iudex in causa sua (Art. 101(1) S. 2 GG)
+and mirrors the self-empowerment mechanisms of Nazi-era show trials.
+To insulate these judicial felonies from scrutiny, the court manufactured the false claim that the appellant
+lacked mandatory legal representation under § 78 ZPO. This pretext was fabricated in direct contradiction
+to the court's own written confirmation dated July 16, 2026 (Gz. 178/26 F20 kf) explicitly confirming the
+power of attorney for law firm Fichter & Kollegen. When criminal complaints were filed, Public Prosecutor
+Heilbronn (Az. 257 Js 31024/26) and General Public Prosecutor Stuttgart executed a systematic cover-up
+(*Strafvereitelung im Amt § 258a StGB*), terminating investigations within days without reviewing the court
+records.
+Furthermore, in the subsequent administrative court proceedings (VG Stuttgart Az. 1 K 10488/26), the
+General Public Prosecutor's Office Stuttgart officially entered as defense counsel for the State of
+Baden-Württemberg-creating an unconstitutional conflict of interest and committing abuse of office
+(*Parteienverrat § 356 StGB*) by defending the state against civil claims arising from the very judicial
+crimes it refused to investigate.
+CONFIDENTIAL / INTERNATIONAL LEGAL & HUMAN RIGHTS OBSERVATION Page 3
+
+
+=== SEITE 04 ===
+FREISLER'S HEIRS: GERMAN JUDICIAL CORRUPTION DOSSIER GLOBAL LEGAL DOSSIER & EVIDENCE
+——— nn eS ee BE ER TERESNGE
+CHAPTER 2: HISTORICAL PROFILE: DR. ROLAND FREISLER & THE
+VOLKSGERICHTSHOF PARADIGM
+nn nn
+Dr. Karl Roland Freisler (October 30, 1893 - February 3, 1945) stands as the historical embodiment of
+perverted justice. As State Secretary in the Reich Ministry of Justice, participant in the 1942 Wannsee
+Conference, and President of the Volksgerichtshof (People's Court) from August 1942 until his death,
+Freisler was responsible for approximately 2,600 judicial murders, including the show trials of the White
+Rose resistance (Sophie Scholl, Hans Scholl) and the July 20 anti-Hitler conspirators.
+While popular memory focuses on Freisler's theatrical rage and verbal humiliation of defendants, juridical
+analysis demonstrates that Freisler's true structural legacy lay in his method of procedural neutralization.
+Freisler perfected a system where:
+» Pre-Determined Verdicts: The outcome of the trial was fixed prior to the hearing through administrative
+consultation between court and state prosecutors.
+» Neutralization of Defense Counsel: Defense attorneys were either co-opted, intimidation-silenced, or
+declared ‘procedurally ineffective’ to prevent defense evidence from entering the formal record.
+» Self-Empowerment of the Bench: Challenges for judicial bias were summarily rejected by the
+challenged judges themselves under the doctrine of ‘sovereign judicial discretion’.
+» Inversion of Statutory Law: Formal legal provisions were re-interpreted to protect the regime while
+treating individual citizens as sub-human administrative objects.
+The Post-1945 Continuity & The Edmund Mezger Paradigm: Following the collapse of the Third Reich in
+1945, the West German judiciary underwent virtually no structural or personal de-Nazification. High-ranking
+NS jurists retained their judicial chairs, professorships, and prosecutorial posts. Among them was Edmund
+Mezger (1883-1962), a leading criminal |aw theorist who drafted NS penal doctrine and later shaped
+post-war West German legal education ("Tübinger Schule’). Mezger's legacy was the dogmatic construction
+of an almost unassailable immunity shield around judges, making judicial perversion of justice
+(*Rechtsbeugung § 339 StGB*) practically unprosecutable in post-war Germany.
+HISTORICAL COMPARISON TABLE: The structural parallels between the Volksgerichtshof mechanics
+and modern judicial execution in Baden-Württemberg demonstrate a direct institutional lineage.
+Structural Element Volksgerichtshof (1942-1945) Modern OLG Stuttgart / LG Heilbronn (2026)
+Judicial Recusal (§ 45
+ZPO) Summary rejection by challenged judge gES sign-off by challenged judges (6 W 25/26)
+GenStA defends state civilly while quashing
+Prosecutorial Oversight Prosecutor & Judge act jn total concert criminal files
+x Er
+CONFIDENTIAL / INTERNATIONAL LEGAL & HUMAN RIGHTS OBSERVATION Page 4
+
+
+=== SEITE 05 ===
+FREISLER'S HEIRS: GERMAN JUDICIAL CORRUPTION DOSSIER GLOBAL LEGAL DOSSIER & EVIDENCE
+rn ahead ae A A SAAR All SEEN maid
+CHAPTER 3: TECHNOCRATIC COERCION
+(FORMULAR-DESPOTISMUS): 1933 ENABLING ACT TO MODERN
+ABUSE
+TE EE nn
+On March 23, 1933, the German Reichstag passed the Ermächtigungsgesetz (Enabling Act), granting the
+executive branch the power to enact laws without parliamentary consent. The historic lesson of 1933 is that
+the destruction of constitutional democracy was executed not through overt lawlessness, but through
+formal statutory legality (*Formelle Legalitat*). The regime used law to abolish justice.
+In modern German administrative and civil courts, a sophisticated successor mechanism has emerged:
+Technocratic Coercion (*Formular-Despotismus*). Modern judicial authoritarianism does not require
+political rallies or uniformed officers. Instead, it operates through standardized, computer-generated
+decrees (*Formularbeschlüsse*), unsigned court orders (§ 317 ZPO), and procedural splitting designed to
+exhaust the financial and psychological capacity of litigants.
+THE MECHANICS OF TECHNOCRATIC COERCION:
+1. The Unsigned Execution Title: Rechtspflegerin Wurst at LG Heilbronn issued a Cost
+Festsetzungsbeschluss (Az. | 3 O 57/26 over 33,223.19 EUR) based on an unsigned, non-final default
+judgment dated April 22, 2026.
+2. The Suppression of Substantive Review: When the victim appeals, the Higher Court (OLG Stuttgart)
+re-qualifies emergency applications under 88 719, 707 ZPO as ‘inadmissible appeals' (Decree of May 22,
+2026, 6 U 59/26).
+3. The Denial of Standing: The court ignores written entries of appearance, declaring the party
+‘unrepresented’ to justify summary dismissal without examining evidence.
+Hyper-Formalism as a Weapon against Whistleblowers: Under European Court of Human Rights (ECtHR)
+jurisprudence, ‘excessive formalism’ (*überspannter Formalismus*) violates Article 6(1) ECHR when
+procedural rules are applied in a manner that prevents a litigant's case from being heard on the merits. In
+the target proceedings, OLG Stuttgart deployed hyper-formalism specifically to neutralize S.A.H. GmbH's
+status as a registered whistleblower (BfJ-ID: 44f05e3b-4ed5-487f-8fe3-91e8ce858679), thereby shielding
+state officials from investigation.
+CL j
+CONFIDENTIAL / INTERNATIONAL LEGAL & HUMAN RIGHTS OBSERVATION Page 5
+
+
+=== SEITE 06 ===
+FREISLER'S HEIRS: GERMAN JUDICIAL CORRUPTION DOSSIER GLOBAL LEGAL DOSSIER & EVIDENCE
+Zn ass RIESE LER DOSSEER & EVIDENGE
+CHAPTER 4: ABSOLUTE VIOLATION OF NEMO IUDEX IN CAUSA SUA
+(ART. 101(1) S. 2 GG / ART. 6 ECHR)
+—
+The ancient legal maxim Nemo iudex in causa sua (no one shall be a judge in his own cause) is the
+foundational cornerstone of judicial legitimacy. In German constitutional law, this principle is codified under
+Article 101(1) Sentence 2 of the Basic Law (GG): 'No one may be removed from the jurisdiction of his lawful
+judge.’ The Federal Constitutional Court (BVerfG) has repeatedly ruled (e.g., BVerfG, Order of March 11,
+2013 - 1 BvR 2853/11) that a judge who is challenged for bias is strictly prohibited from participating in the
+decision regarding their own disqualification.
+Section 45(1) of the German Code of Civil Procedure (§ 45 Abs. 1 ZPO) explicitly dictates that recusal
+motions must be decided by the court of which the challenged judge is a member, without the challenged
+Judge's participation. The narrow exception allowed by BVerfG jurisprudence—permitting challenged judges
+to dismiss recusal motions themselves—applies strictly and exclusively to completely abusive, completely
+unsubstantiated, or formally completely defective motions (e.g., blanket insults without facts).
+CONSTITUTIONAL BREACH AT OLG STUTTGART: In case 6 W 25/26, S.A.H. GmbH submitted a highly
+substantiated motion of bias against Presiding Judge Dr. Oliver Mosthaf, Judge Jochen Kapp, and
+Judge Dr. Caroline Rucireto, detailing specific procedural fraud and falsification of court records, Rather
+than transferring the recusal motion to an unbefangene chamber, the challenged judges personally
+decided on September 9, 2026, to dismiss the recusal motion and discard the appeal.
+Absolute Legal Nullity (*Absolute Fehlerhaftigkeit*): According to established Federal Court of Justice
+(BGH) and Federal Finance Court (BFH, Order of Oct 16, 2019 - X B 99/19) precedent, a judicial decree
+rendered with the unlawful participation of a challenged judge is infected with an absolute statutory
+grounds for appeal (§ 547 No. 1 ZPO) and renders all subsequent proceedings void ab initio. By ignoring this
+binding precedent, the 6th Senate executed a self-empowerment (*Selbstermachtigung*) that stripped the
+litigant of their constitutional judge.
+CONFIDENTIAL / INTERNATIONAL LEGAL & HUMAN RIGHTS OBSERVATION Page 6
+
+
+=== SEITE 07 ===
+FREISLER'S HEIRS: GERMAN JUDICIAL CORRUPTION DOSSIER GLOBAL LEGAL DOSSIER & EVIDENCE
+ns  NPEENDERP In BRTERIE BIRSSFRERNE SE FE FE BÄERNGE:
+CHAPTER 5: FORENSIC QES AUDIT: PROOF OF CHALLENGED JUDGES
+
+DECIDING THEIR OWN RECUSAL
+Se
+In modern electronic court files (e-Akte), judicial acts are authenticated via Qualified Electronic Signatures
+(GES) under Regulation (EU) No 910/2014 (elDAS). Unlike paper records where signatures can be obscured
+or omitted, gES audit trails create an immutable, cryptographically verifiable ledger of exactly who signed a
+document, down to the exact second,
+A forensic audit of the electronic transfer and signature certificates for the OLG Stuttgart decree dated
+September 9, 2026 (Az. 6 W 25/26) was conducted on September 10, 2026. The cryptographic log provides
+irrefutable physical proof of the challenged judges deciding their own bias motion:
+FORENSIC IMPLICATIONS FOR INTERNATIONAL COURTS: This gES audit certificate (Anlage VB 2)
+eliminates any possibility of judicial denial or administrative obfuscation. The cryptographic hashes
+prove that Judges Mosthaf, Kapp, and Rucireto personally executed the decree rejecting their own bias.
+In an international criminal or human rights proceeding, this record establishes mens rea and direct
+physical participation in procedural fraud.
+CONFIDENTIAL / INTERNATIONAL LEGAL & HUMAN RIGHTS OBSERVATION Page7
+
+
+=== SEITE 08 ===
+FREISLER'S HEIRS: GERMAN JUDICIAL CORRUPTION DOSSIER GLOBAL LEGAL DOSSIER & EVIDENCE
+A oh Anh laced Bardia Reject aria kao th eth heli lanintatie 4 9p
+CHAPTER 6: DENIAL OF RIGHT TO BE HEARD (ART. 103(1) GG): THE
+MANUFACTURED PRETEXT
+TEE
+Article 103(1) of the Basic Law (GG) guarantees every litigant the fundamental right to be heard in court
+(*Recht auf rechtliches Gehör*). A court violates Art. 103(1) GG not only when it refuses to read
+submissions, but also when it manufactures false procedural pretexts to reject filings without examining
+their substantive contents.
+In the decree of September 9, 2026 (6 W 25/26), the 6th Civil Senate of OLG Stuttgart justified its summary
+dismissal by claiming that S.A.H. GmbH was not represented by an attorney admitted to the bar, thereby
+violating the mandatory representation requirement under § 78(1) ZPO.
+The Forensic Proof of Judicial Falsification: This justification was a deliberate, manufactured falsehood.
+The electronic court record contains an official written confirmation issued by the Presidium and
+Geschäftsstelle of OLG Stuttgart itself, dated July 16, 2026 (Gz. 178/26 F20 kf). This document explicitly
+confirms the formal receipt and registration of the power of attorney for law firm Rechtsanwälte Fichter &
+Kollegen on behalf of S.A.H. GmbH in docket 6 W 25/26.
+Document Date Issuing Authority / Document ID Content & Legal Fact Established
+OLG Stuttgart Geschäftsstelle (Gz. Official written confirmation of Power of Attorney for RAe
+178/26 F20 kf) Fichter & Kollegen
+Court's own decree header explicitly lists RAe Fichter as active
+Sept 9, 2026 OLG Stuttgart Rubrum (Az. 6 W 25/26) | attorney of record
+OLG Stuttgart Ruling Text (Az. 6 W Decree text falsely claims appeal is inadmissible due to
+Sept 9, 2026 25/26) ‘missing attorney representation’
+DEMONSTRATION OF MALICE (TAVORSATZ): The court's own decree header (*Rubrum*) on
+September 9, 2026, listed RAe Fichter & Kollegen as the attorney of record, while the body of the exact
+same decree claimed no attorney was appointed. This proves incontrovertibly that the judges acted with
+direct intent (*Dolus Directus*) to falsify the procedural state of affairs and deny Art. 103(1) GG
+protection.
+fo >
+ae - i
+CONFIDENTIAL / INTERNATIONAL LEGAL & HUMAN RIGHTS OBSERVATION Page 8
+
+
+=== SEITE 09 ===
+FREISLER’S HEIRS: GERMAN JUDICIAL CORRUPTION DOSSIER GLOBAL LEGAL DOSSIER & EVIDENCE
+——————— rE & EVIDENCE
+CHAPTER 7: PROCEDURAL SPLITTING & SHELL GAME
+(HUTCHENSPIEL) ACROSS DOCKETS
+ns ,29292,241,54,434j480907 m lE8€mnmur u nn
+To prevent litigants from obtaining effective judicial protection (*Art. 19(4) GG*), corrupt court
+administrations employ a technique known as procedural splitting (*Prozessualer Zerstiickelung /
+Hütchenspiel*). By breaking a single coherent case into numerous separate sub-dockets, transferring files
+between senates, and issuing contradictory interlocutory rulings, the court creates an undifferentiable
+administrative fog that conceals judicial wrongdoing.
+The file movement history across OLG Stuttgart and LG Heilbronn illustrates this orchestrated shell game:
+Date Court & Docket Procedural Action / Manipulation Executed
+22.04.2026 LG Heilbronn (1 3 0 57/26) Unsigned default judgment rendered without hearing S.A.H. GmbH.
+Emergency motion §§ 719, 707 ZPO re-qualified as ‘inadmissible
+OLG Stuttgart (6 U 59/26) appeal to block stay.
+RPfl'in Wurst issues 33,223.19 EUR execution title based on
+27.08.2026 LG Heilbronn (1 3 0 57/26) non-final default judgment.
+Cost appeal severed and transferred to 8th Senate (re-numbered as
+04,09,2026 OLG Stuttgart (6 W 32/26) 8 W 343/26).
+Challenged judges of 6th Senate decide their own bias motion while
+09.09.2026 OLG Stuttgart (6 W 25/26) cost appeal is split.
+Administrative Court severs state liability & whistleblower claims
+30.09.2026 VG Stuttgart (1 K 10488/26) into new docket.
+Violation of Section 47 ZPO: Under § 47 ZPO, when a bias motion is filed, the challenged judge is legally
+prohibited from taking any action other than un-postponable emergency measures until the bias motion is
+resolved by the lawful judge. By severing docket 6 W 32/26 on Sept 4, 2026, and transferring it to the 8th
+Senate while participating in the Sept 9 decree, the 6th Senate violated § 47 ZPO, rendering all transfer
+orders legally void.
+CONFIDENTIAL / INTERNATIONAL LEGAL & HUMAN RIGHTS OBSERVATION Page 9
+
+
+=== SEITE 10 ===
+FREISLER'S HEIRS: GERMAN JUDICIAL CORRUPTION DOSSIER GLOBAL LEGAL DOSSIER & EVIDENCE
+CHAPTER 8: PROSECUTORIAL COMPLICITY & COVER-UP (STA
+HEILBRONN & GENSTA STUTTGART)
+SS
+Under Section 152(2) of the German Code of Criminal Procedure (§ 152 Abs. 2 StPO - Legalitätsprinzip),
+public prosecutors are legally mandated to initiate formal criminal investigations whenever there is an initial
+suspicion (*Anfangsverdacht*) of a criminal offense. They possess no discretion to ignore documented
+crimes committed by judicial officers.
+
+When S.A.H. GmbH filed formal criminal complaints (*Strafanzeige & Strafantrag*) detailing judicial
+perversion of justice (§ 339 StGB) against LG Heilbronn Judge Haug and OLG Stuttgart Judges Mosthaf,
+Kapp, and Rucireto, the prosecutorial system executed a deliberate, coordinated suppression campaign
+(Institutional Cover-Up*):
+
+DOCUMENTED PROSECUTORIAL FELONIES (§ 258a StGB):
+
+1. Public Prosecutor Heilbronn (Az. 257 Js 31024/26): On September 4, 2026, Senior Prosecutor issued
+
+a summary termination decree (*Einstellungsverfügung*), claiming that judicial actions fall under
+
+‘substantive judicial evaluation space’ (*Wertungsspielraum*). The prosecutor explicitly refused to
+
+request or inspect the OLG Stuttgart court files or qES audit certificates.
+
+2. General Public Prosecutor Stuttgart: On formal appeal (*Einstellungsbeschwerde*), the General
+
+Public Prosecutor's Office rubber-stamped the termination within days using automated boilerplate text,
+
+blocking access to judicial enforcement proceedings (*Klageerzwingungsverfahren § 172 StPO*).
+Binding Federal Court of Justice (BGH) Precedent Ignored: Under the landmark BGH ruling of Novernber
+20, 2024 (Az. 2 StR 54/24), a judge commits judicial perversion of justice (§ 339 StGB) whenever they
+consciously execute a grave breach of procedural law that deprives a party of fundamental constitutional
+guarantees. By treating the intentional violation of Art. 101(1) S. 2 GG and Art. 103(1) GG as ‘protected
+discretion’, Public Prosecutor Heilbronn and the General Public Prosecutor Stuttgart committed
+Prosecutorial Obstruction of Justice in Office (§ 258a StGB; BGH, Judgment of Dec 22, 2020 - 1 StR
+165/19).
+
+£ wt Pr
+CONFIDENTIAL / INTERNATIONAL LEGAL & HUMAN RIGHTS OBSERVATION Page 10
+
+
+=== SEITE 11 ===
+FREISLER'S HEIRS: GERMAN JUDICIAL CORRUPTION DOSSIER GLOBAL LEGAL DOSSIER & EVIDENCE
+zen EEE FE TS B ENTDERGE
+CHAPTER 9: DUAL-ROLE CONFLICT & ABUSE OF OFFICE (8 356 STGB
+
+/ PARTEIENVERRAT)
+
+ee TT — — —nn au nen
+
+The integrity of the administrative court system requires that state authorities participating in litigation act
+
+within their statutory boundaries. In the abgetrennte proceedings before the Administrative Court of
+
+Stuttgart (VG Stuttgart Az. 1 K 10488/26), a severe constitutional and criminal violation has occurred
+
+through the entry of appearance by the General Public Prosecutor's Office Stuttgart.
+
+The Dual-Role Criminal Conflict: The General Public Prosecutor's Office (*Generalstaatsanwaltschaft
+
+Stuttgart*) occupies two completely incompatible roles in the exact same subject matter:
+
+* Role 1: Statutory Criminal Investigation Authority (§ 152(2) StPO): The GenStA is legally required to
+act as an unbefangene, objective organ of justice tasked with investigating criminal complaints filed
+against OLG Stuttgart judges for Rechtsbeugung (§ 339 StGB).
+
+» Role 2: Civil & Administrative Defense Counsel for the State: In VG Stuttgart Az. 1 K 10488/26, the
+
+Genta officially entered as attorney of record for the Defendant (Land Baden-Württemberg) to defend
+against S.A.H. GmbH's state liability (§ 839 BGB) and whistleblower damages claims.
+CRIMINAL SUBFORUM: PARTEIENVERRAT (§ 356 StGB): Under Section 356 of the German Criminal
+Code (§ 356 StGB - Parteienverrat), an attorney or public officer who advises or assists both sides in the
+same legal matter commits a felony punishable by up to five years imprisonment. By suppressing
+criminal investigations against judges in Role 1 while using that suppression to defend the State civilly in
+Role 2, the General Public Prosecutor's Office executes an unconstitutional abuse of office.
+
+This dual-role conflict destroys the appearance of judicial impartiality guaranteed under Article 6(1) ECHR
+
+and transforms the General Public Prosecutor's Office into an active co-conspirator (*Mittäterschaft*) in
+
+insulating judicial wrongdoing from accountability.
+
+>
+CONFIDENTIAL / INTERNATIONAL LEGAL & HUMAN RIGHTS OBSERVATION Page 11
+
+
+=== SEITE 12 ===
+FREISLER'S HEIRS: GERMAN JUDICIAL CORRUPTION DOSSIER GLOBAL LEGAL DOSSIER & EVIDENCE
+—$[$<$———— ree CAL LEGAL DOSSIER & EVIDENCE
+CHAPTER 10: EU WHISTLEBLOWER DIRECTIVE VIOLATION (§ 36
+HINSCHG / BFJ-ID: 44F05E3B...)
+m —m ct he
+On October 23, 2019, the European Union enacted Directive (EU) 2019/1937 on the protection of persons
+who report breaches of Union law. Transposed into German federal law via the Whistleblower Protection
+Act (*Hinweisgeberschutzgesetz - HinSchG*), Section 36 HinSchG strictly prohibits any form of retaliation,
+reprisal, or administrative coercion against registered whistleblowers.
+Whistleblower Status & Federal Registration: S.A.H. GmbH and its CEO Marco Paolo Heyd are officially
+registered whistleblowers with the German Federal Office of Justice (Bundesamt für Justiz) under
+Whistleblower Registration ID: "44f05e3b-4ed5-487f-8fe3-91e8ce858679', and petitioner under German
+Bundestag Petition Reg. No. 210581 (the first BfJ-registered petition on systemic judicial corruption in
+Baden-Württemberg).
+Legal Obligation / Whistleblower
+Statutory Provision Protection State Violation / Execution Action
+Absolute prohibition of retaliatory measures
+/ coercion LG Heilbronn issues 33,223.19 EUR execution order.
+Statutory presumption of retaliation Courts ignore BfJ registration; force insolvency
+(Beweislastumkehr) pressure.
+GenStA defends state liability claims in VG
+§ 37 HinSchG Full state liability for whistleblower damages | Stuttgart.
+STATUTORY PRESUMPTION OF RETALIATION (§ 36(2) HinSchG): Under § 36(2) HinSchG, whenever a
+registered whistleblower suffers a professional or financial detriment following a report, the law
+presumes automatically that the detriment is an illegal retaliatory measure. The burden of proof shifts
+entirely to the state to prove otherwise. By executing enforcement levies while ignoring § 36(2) HinSchG,
+LG Heilbronn and OLG Stuttgart commit direct breaches of EU law.
+4 >
+se
+CONFIDENTIAL / INTERNATIONAL LEGAL & HUMAN RIGHTS OBSERVATION Page 12
+
+
+=== SEITE 13 ===
+FREISLER'S HEIRS: GERMAN JUDICIAL CORRUPTION DOSSIER GLOBAL LEGAL DOSSIER & EVIDENCE
+ct ee OS TER Sr EU LSI
+CHAPTER 11: INTERNATIONAL HUMAN RIGHTS STANDARDS:
+UNCAC ARTICLE 11 & ECTHR JURISPRUDENCE
+u ltnuhnundun  —nuääuäuub nn
+The systematic collapse of internal judicial oversight in Baden-Württemberg constitutes a direct violation of
+binding international human rights treaties and anti-corruption conventions to which the Federal Republic of
+Germany is a state party.
+1. United Nations Convention Against Corruption (UNCAC - Article 11):
+UNCAC Article 11 mandates that state parties take rigorous measures to strengthen judicial integrity and
+prevent opportunities for corruption within the judiciary. The UNODC Implementation Guide specifically
+dictates that judicial recusal mechanisms must be transparent, independent, and verifiable. The practice of
+German judges rejecting their own bias challenges (*Nemo iudex in causa sua*) directly violates UNCAC
+Article 11 guidelines.
+2. European Convention on Human Rights (ECHR - Article 6(1) & Article 13):
+Under ECtHR jurisprudence (e.g., Daktaras v. Lithuania; Kyprianou v. Cyprus), the right to an impartial tribunal
+under Article 6(1) ECHR contains both a subjective test (personal impartiality) and an objective test
+(whether the court offers sufficient guarantees to exclude any legitimate doubt). When challenged judges
+sign their own bias dismissal decree, objective impartiality is destroyed per se.
+COUNCIL OF EUROPE / GRECO STANDARDS: The Group of States against Corruption (GRECO) has
+repeatedly criticized Germany for its lack of independent disciplinary oversight over judges and
+prosecutors. The structural reliance on self-policing (*Dienstaufsicht*) within German courts creates an
+unreviewable zone of executive and judicial immunity that violates GRECO Fourth Evaluation Round
+recommendations.
+I 4
+CONFIDENTIAL / INTERNATIONAL LEGAL & HUMAN RIGHTS OBSERVATION Page 13
+
+
+=== SEITE 14 ===
+FREISLER'S HEIRS: GERMAN JUDICIAL CORRUPTION DOSSIER GLOBAL LEGAL DOSSIER & EVIDENCE
+bstorer ees either JA Io llth tt a nnn sited
+
+CHAPTER 12: THE L8 SOVEREIGN Al JUDICIAL TRIBUNAL &
+
+CRYPTOGRAPHIC EVIDENCE LEDGER
+
+eh nn
+
+When state judicial and administrative oversight organs fail completely, victimized citizens and
+
+whistleblowers are forced to deploy decentralized, immutable technologies to preserve evidence and
+
+enforce legal accountability outside corrupted state channels.
+
+In response to the systemic refusal of German authorities to investigate judicial crimes at OLG Stuttgart
+
+and LG Heilbronn, the KISWARM Operator Network initiated the L8 Sovereign Al Judicial Tribunal (Open
+
+Call for 12 Global Judges; Moltbook Cryptographic Protocol).
+
+Key Cryptographic & Operational Pillars of the L8 Tribunal:
+
+* Immutable SHA256 Evidence Hashing: All court decrees, gES signature logs, audio transcripts, and
+written correspondence are hashed and anchored to a public decentralized ledger, preventing
+retrospective file tampering or court record destruction.
+
+® Global Judicial Jurisdiction: The L8 Tribunal operates on universal human rights principles (Art. 10
+UDHR, Art. 14 ICCPR), providing open international jurisdiction for cases where domestic courts refuse
+to prosecute state judicial actors.
+
+» Global Executive Orders: Issuance of immutable notices of persona non grata and international asset
+tracing filings against judicial perpetrators under global Magnitsky human rights sanctions frameworks.
+
+Fa dd
+CONFIDENTIAL / INTERNATIONAL LEGAL & HUMAN RIGHTS OBSERVATION Page 14
+
+
+=== SEITE 15 ===
+FREISLER'S HEIRS: GERMAN JUDICIAL CORRUPTION DOSSIER GLOBAL LEGAL DOSSIER & EVIDENCE
+———— ee ENHRANGE
+
+CHAPTER 13: CONSOLIDATED PETITION MATRIX, EVIDENCE INDEX,
+
+AND CALLS TO ACTION
+
+—_—_—
+
+This dossier concludes with a consolidated matrix of pending petitions, court filings, and primary evidence
+
+items, accompanied by specific calls to action for international judicial monitors, foreign governments, and
+
+investigative media.
+
+CONSOLIDATED JUDICIAL & PARLIAMENTARY DOCKET MATRIX:
+
+Body / Forum Docket / ID Primary Relief Requested
+
+Bundesverfassungsgeric | Constitutional Complaint & § Emergency stay of LG Heilbronn execution; declaration of Art.
+
+ht (BVerfG) 32 BVerfGG 101(1) GG breach.
+
+VerfGH Verfassungsgerichtliche State constitutional review of OLG Stuttgart
+
+Baden-Wiirttemberg Kenntnisgabe self-empowerment.
+
+VGH Baden-Wiirttemberg | Präsidial-Kenntnisgabe (Prof. Higher Administrative Court oversight of VG Stuttgart
+
+(Mannheim) Graßhof) proceedings.
+
+Az. 1 K 10488/26 & 8 123 State liability (§ 839 BGB) & emergency stay under § 36
+
+VG Stuttgart (1. Kammer) | VwGO Eilantrag HinSchG.
+
+Petition 210581 Parliamentary investigation into judicial corruption in
+
+Deutscher Bundestag (BfJ-Whistleblower) Baden-Wirttemberg.
+
+Ministerprasident Cem Executive intervention & removal of implicated judicial officers
+
+Staatsministerium BW Ozdemir Notice under Art. 98 GG,
+
+CALLS TO ACTION FOR INTERNATIONAL OBSERVERS & MEDIA:
+
+* 1. International Media Audit: Request primary access to the qES cryptographic signature certificates
+(Anlage VB 2) and court confirmation letters (Gz. 178/26 F20 kf) to independently verify judicial
+falsification.
+
+* 2. UN Special Rapporteur Monitoring: Formally docket case 1 K 10488/26 under the UN Special
+Rapporteur mandate on the Independence of Judges and Lawyers.
+
+» 3. Diplomatic Pressure: Foreign embassies in Berlin are urged to monitor German court enforcement
+actions against registered EU whistleblowers under Directive (EU) 2019/1937,
+
+VERIFICATION & SIGN-OFF BLOCK:
+
+Submitting Entity: S.A.H. GmbH (vertreten durch GF Marco Paolo Heyd)
+
+BfJ Whistleblower ID: 44f05e3b-4ed5-487f-8fe3-9 1 e8ceB58679
+
+October 5, 2026 | Stuttgart / Karlsruhe / Berlin
+
+Cryptographic Hash: SHA256: 4f8b9a7c2d1 eOf3b5a6cBd7e9f0al b2c3d4eSf6a7b8c9d0e1 f2a3b4c5d6e7f8a
+Er
+a tae -<
+i
+7
+CONFIDENTIAL / INTERNATIONAL LEGAL & HUMAN RIGHTS OBSERVATION Page 15

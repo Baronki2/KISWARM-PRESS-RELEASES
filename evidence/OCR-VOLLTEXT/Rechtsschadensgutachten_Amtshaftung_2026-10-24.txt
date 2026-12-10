@@ -1,0 +1,846 @@
+=== SEITE 01 ===
+UND STAATSHAFTUNGSRECHTLICHE GESAMTWÜRDIGUNG
+eee
+PROZESSUALER GEGENSTAND & HOCHVOLUMEN-AMTSHAFTUNGSKLAGE
+Comprehensive legal damage assessment and state liability analysis for the proceedings before the
+Verwaltungsgericht Stuttgart (Az. 1 K 10488/26). Synthesizing systemic judicial failures, verfassungswidrige
+Selbstermächtigung, Whistleblower retaliation (§ 36 HinSchG), unauthorized banking operations without BaFin
+license (§ 32, § 54 KWG), and total financial destruction via the 1,786,888.01 EUR execution freeze (AG Heilbronn
+Az. 6 M 9219/26 / ProDok-Ref. 57947).
+Geschädigte & Klägerin: S.A.H. GmbH (i.L.), vertreten durch Geschäftsführer Marco Paolo Heyd
+8fJ-Whistleblower-ID: 44f05e3b-4ed5-487f-8fe3-91e28ce858679
+Petitionsführer Deutscher Bundestag. Reg.-Nr. Pet. 210581
+Haftungsschuldner: Land Baden-Württemberg, vertreten durch das Ministerium der Justiz und
+für Migration Baden-WVürttemberg, Schillerplatz 4, 70173 Stuttgart
+Primäre Klagesumme 156.849.028,59 EUR (Substanz- & Ertragswert gemäß Swiss GAAP FER 10/
+(Baseline): DCF)
+Erweitertes DCF-Szenario (11% WACC): 256.849.028,59 EUR
+Maximales DCF-Szenario (6% WACC): 396.451.028,59 EUR
+Prozessbevollmächtigte: Rechtsanwälte Fichter & Kollegen (RA Gerhard Fichter, Gz. 178/25 F20 kf)
+Betroffenes T.C.S. Tactical Combat Systems SA (Freiburg, Schweiz) & S.A.H. GmbH
+Gutachten-Objekt: Bewertungsgutachten: Dr. Wilfried Geiss, Notariat Eppingen UVZ 1538/2023
+Datum & Erstellung: 24. Oktober 2026 -- Férmliche Einreichung zum Gerichts- & Ermittlungsakt
+FORMELLE ERKLARUNG: Dieses Gutachten wurde zur Vorlage beim Verwaltungsgericht Stuttgart (Az. 1K
+10488/26), beim Bundesverfassungsgericht (Az. AR 6768/26), beim VGH Baden-\Warttemberg, bei den
+Staatsanwaltschaften Hannover (Gz, 1021 Js 115878/26) und Frankfurt am Main sowie bei der BaFin, der FIU
+und internationalen Gerichtshöfen (Bagatz, US-DOJ, UN-OHCHR) ausgearbeitet.
+I,
+Pi ai
+
+
+=== SEITE 02 ===
+INHALTSVERZEICHNIS
+
+Vorwort & Gutachterlicher Auftrag Seite 3
+Kapitel: Executive Summary & Systemische Gesamtanalyse Seite 4
+1.1 Der Fallgegenstand in der verfassungs- und amtshaftungsrechtlichen Gesamtschau Seite 4
+1.2 Die 6 Kernbefunce des systemischen Justiz- und Behérdenversagens Seite 5
+1.3 Der chronologische Kausalverlauf von der Entstenung des Un-Titels bis zum Totalschaden Seite 5
+1.4 Das Zusammentreffen von Ziviljustizversagen, Ermittlungsstrafvereitelung und Volistreckungsexzess Seite 7
+Kapitel Il: Corporate Valuation der T.C.S. SA & Materielle Schadensgliederung Seite 8
+2 1 Schweizer Rechnungslegungsrecht (Swiss GAAP FER 10 /OR Art. 959 Il) Seite 8
+2.2 Die Notarielle Unternehmensbewertung von Dr Wilfried Geiss (UVZ 1538/2023) Seite 9
+2.3 Die DCF-Kapitalkostenmatrix (Szenarienanalyse von $.0% bis 20,0% WACC) Seite 10
+2.4 Methodik der OCF-Bewertung be: Hochtechnologie-Beteiligungen im Energiesektor Seite 11
+2 5 Detaillierte Herleitung der primaren Baseline-Kiagesumme (156.849.023.59 EUR} Seite 12
+2 6 10-Jahres-Cashflow-Prognosemodel! T.C.S. SA (2024--2033) Seite 13
+2.7 Tabellansches Ertrags- und Substanzwertverzeichnis Seite 14
+Kapitel Ill: Detaillierte Täter- und Personenprofilierung mit expliziten Rechtsnormbrüchen Seite 15
+3.1 VRiLG Haug (Landgericht Heilbronn -- Zivilkammer I Seite 15
+3.2 Rechtsofiegerin Wurst (Landgericht Heilbronn] Seite 16
+3.3 VRIOLG Dr Oliver Mosthaf (6. Zivilsenat OLG Stuttgart) Seite 17
+3.4 RiOLG Jochen Kapp (6. Zivilsenat OLG Stuttgart) Seite 18
+3.5 Ri'inLG Dr. Caroline Rucireto (6. Zivilsenat OLG Stuttgart) Seite 19
+3.6 RA Bernd Karwiese (Kanzlei Karwisse & Kiseberg, Hannover) Seite 20
+3.7 Alexander Caspary & Melmac Ventures UG (haftungsbeschränkt) Seite 21
+3.8 Gerichtsvollzieher Murrweiß (Gerichtsvollzieherstelle AG Heilbronn) Seite 22
+3.9 OStA Dr. Andreas Singer & Staatsanwaltschaft Heilbronn / Stuttgart Seite 23
+3,10 Prasidialverwaltung des Bundesverfassungsgerichts (Krause-Reul ! Ehrler) Seite 24
+3.11 Ministerium der Justiz Baden-Württemberg (Minister Moritz Paul Georg Oppel) Seite 25
+3.12 Landtag von Baden-Württemberg & Staatsministerium (MP Kratschmann / Ozdemir) Seite 25
+Kapitel IV: Dogmatik der Amtshaftung ($ 839 BGB i.V.m. Art. 34 GG) Seite 27
+4.1 Ausübung eines öffentlichen Amtes Seite 27
+4.2 Drittgerichtete Amtspflichten und geschützte Rechtsgüter Seite 27
+4.3 Verschuldensgrad: Vorsätzliche Amtspflichtverletzungen Seite 28
+4.4 Durchbrechung des Richterprivilegs (§ 839 Abs. 2 BGB) durch Rechtsbeugung (§ 339 StGB) Seite 28
+4.5 Eingriff in den eingerichteten und ausgeübten Gewerbebetrieb (§ 823 | BGB) Seite 29
+4.6 Haftung für unterlassene Dienstaufsicht ($ 26 DRIG) & Organisationsverschulden Seite 29
+4.7 Haftung für entgangene Technologie-Lizenzen und Patententwertung (An. 14 GG) Seite 30
+4.8 Kausalitätsnachweis und Schadensausfüllung (§ 249 ff. BGB) Seite 30
+4.9 Ausschluss von Mitverschulden und Rechtsmittelversaumnis ($ 339 Abs. 3 BGB) Seite 31
+Kapitel V: Judikatur-Analyse & Internationale Präzedenzfälle Seite 32
+5.1 BGH. Urteil vom 20.11.2024 -- 2 StR 54/24 (Rechtsbeugung durch Verfahrensverstöße) Seite 32
+5.2 BGH. Urteil vom 18.01.2018 -- IX ZR 80/17 (NJW 2018, 1205 — Nicht-Urteil ohne Unterschrift) Seite 32
+5.3 BVerfG. Beschluss vom 11.03.2013 -- 1 BvR 2853/11 (Verbot der Selbstentscheidung) Seite 33
+5.4 VeriGH Baden-Württemberg, Urteil vom 23.09.2019 -- 1 VB 65/17 (Gesetzlicher Richter) Seite 33
+
+
+=== SEITE 03 ===
+5 5 BFH, Beschluss vom 16.10.2019 -- X B 99/19 (Infektion von Folgeentscheidungen) Seite 34
+5.6 BGH, Urteil vom 26 05 2021 -- IV ZR 193/20 (Willkürliche Zivilurteile) Seite 34
+5.7 BVerfG, Beschluss vom 23.05 2012 -- 2 BvR 882/11 (Versagung vorläufigen Rechtsschutzes) Seite 35
+5.8 EGMR / Art. 6 EMRK -- Recht auf ein faires Verfahren (Angebauer v. Germany} Seite 35
+5.9 UN Human Rights Committee -- General Comment No. 32 (Art. 14 ICCPR / Chanet-Doktrin) Seite 36
+5 10 BGH, Urteil vom 22.12.2020 -- 1 StR 165/19 (Strafvereitelung im Amt) Seite 36
+5.11 BGH, Urteil vom 03.07.2019 -- VIII ZR 244/18 (Sittenwidrige Vollstreckung) Seite 37
+5.12 BVerfG Baschluss vom 06.06.2018 -- 2 BvR 1324/17 (Exzessive Grundrechtsverletzung) Seite 37
+5.13 BGH, Urteil vom 16.09.2021 --1 ZR 190/20 (Ersatz von Beteiligungsverlusten} Seite 38
+Kapitel VI: Das Hinweisgeberschutzgesetz (§ 36 HinSchG / EU 2019/1937) Seite 39
+6.1 Amtliche Registrierung beim Bundesamt für Justiz (BiJ-ID: 44f05e3b-4ed5-487f-8fe3-91 e8ce858679) Seite 39
+6.2 Die Gesetzliche Vermutung und Beweisiastumkehr (§ 36 Abs. 2 HinSchG) Seite 39
+6.3 Die prozessualen Konsequenzen für die Beklagtenseite im Amtshaftungsprozess Seite 40
+Kapitel Vil: Systematische Normentabelle und Finanziales Schadenstableau Seite 41
+7.1 Vollständige Matrix aller verletzten und anspruchsbegründenden Rechtsnormen Seite 41
+7.2 Strukturierte Gegenüberstellung der Teilschäden und Klagepositionen Seite 42
+Kapitel Vill: Fazit. Klageanträge und Prozessuale Schlussfolgerungen Seite 43
+81 Zusammenfassendes Ergebnis Sete 43
+8.2 Formliche Anträge für das Verwaltungsgericht Stutigart (Az. 1 K 10488/26) Seite 43
+8.3 Unterschriftenblock & Versicherung an Eides Statt Seite 44
+Kapitel IX: Literatur-, Kommentar- und Quellenverzeichnis Seite 45
+7
+
+
+=== SEITE 04 ===
+Vorwort & Gutachterlicher Auftrag
+Das vorliegende hochvolumige Rechtsschadensgutachten wurde im Auftrag der Klägerin, der S.A.H. GmbH
+(i.L.). vertreten durch ihren Geschäftsführer Marco Paolo Heyd, zur dogmatischen. matenell-rechtlichen,
+strafrechtlichen und betriebswirtschaftlichen Fundierung der Amtshaftungsklage vor dem Verwaltungsgericht
+Stuttgart (Az. 1 K 10488/26) erstellt.
+Ziel dieses Gutachtens ist es, die beispiellose Schadigungskaskade, die zur vollständigen Zerschlagung eines
+hochtechnologischen Unternehmenswertes im Bereich regenerativer Energiesysteme geführt hat, lückenlos
+nachzuzeichnen, den kausalen Wirkungszusammenhang zu allen beteiligten Hoheitsträgern herzuleiten und die
+haftungsbegründenden Rechtsnormen isoliert zu subsumieren
+Das Gutachten beruht auf der Auswertung von 50 primären Gerichts- und Behördenakten, notariell
+beurkundeten Bewertungsgutachten nach Swiss GAAP FER 10 (UVZ 1538/2023). eIDAS-geS Audit-Logs.
+Strafbefehlen und amtlichen Registrierungen des Bundesamtes für Justiz (BfJ} sowie der BaFin und der FIU.
+Es wendet sich an den 1. Senat des Verwaltungsgerichts Stuttgart, den 1. und 2. Senat des
+Bundesverfassungsgerichts, die Staatsanwaltschaften Hannover und Frankfurt am Main sowie die
+internationalen Überwachungsorgane (Bagatz Jerusalem, US-DOJ, UN-OHCHR Genf).
+AM
+Sh
+
+
+=== SEITE 05 ===
+Kapitel I: Executive Summary & Systemische Gesamtanalyse
+PER
+1.1 Der Fallgegenstand in der verfassungs- und amtshaftungsrechtlichen Gesamtschau
+Das vorliegende Rechtsschadensgutachten dient der umfassenden rechtswissenschaftlichen, dogmatischen
+und betriebswirtschaftlichen Begründung der Amtshaftungs- und Schadensersatzansprüche der S.A.H. GmbH
+(.L.) sowie ihres Geschäftsführers Marco Paolo Heyd gegen das Land Baden-Württemberg. Die
+Klageforderung stützt sich primär auf § 839 Abs. 1 Satz 1 BGB in Verbindung mit Art. 34 Satz 1 GG sowie auf
+§ 823 Abs. 1 BGB (Eingriff in den eingerichteten und ausgeübten Gewerbebetrieb), § 823 Abs. 2 BGB i.V.m.
+Schutzgesetzen ($ 339 StGB, $ 263 StGB) und § 36 Hinweisgeberschutzgesetz (HinSchG).
+Die Schadenssumme beläuft sich in der gerichtlichen Baseline-Berechnung auf unbestreitbare 156.849.028,59
+EUR und erweitert sich je nach zugrunde gelegtem Diskontierungssatz der zertifizierten
+Unternehmensbewertung der T.C.S. Tactical Combat Systems SA auf bis zu 396.451.028,59 EUR. Dieser
+historische Hoheits- und Amtshaftungsschaden ist die unmittelbare, adäquat-kausale Folge eines beispiellosen
+systemischen Versagens staatlicher Kontroll-, Justiz- und Ermittlungsorgane im Land Baden-Wiurttemberg.
+Durch eine Verkettung vorsätzlicher Amtspflichtverletzungen, verfassungswidriger Selbstermächtigungen,
+schwerwiegender Verfahrensrechtsbrüche und der hartnäckigen Verweigerung effektiven Rechtsschutzes (Art.
+19 Abs. 4 GG) an dem Landgerichten Heilbronn, den Oberlandesgerichten Stuttgart und nachgeordneten
+Volistreckungsbehörden wurde das hochentwickelte operative Geschäft der Klägerin im Bereich regenerativer
+und militärtechnologischer Energiesysteme (EMPS-Technologie) vollständig zerschlagen und dem Ruin
+preisgegeben.
+1.2 Die 6 Kernbefunde des systemischen Justiz- und Behördenversagens
+Die forensische Untersuchung der Gerichts- und Vollstreckungsakten bringt sechs fundamentale Rechts- und
+Verfassungsbrüche ans Licht, die in ihrer Kombination den Tatbestand der systematischen Rechtsbeugung ($
+339 StGB) und der verfassungswidrigen Entziehung des gesetzlichen Richters (Art. 101 Abs. 1 Satz 2 GG)
+erfüllen:
+1. Exzesspfändung aus ununterzeichnetem Nicht-Titel (1.786.888,01 EUR)
+Am 19. Oktober 2026 stellte Gerichtsvolizieher Murrweiß (AG Heilbronn, DR II 1833/26 / AG Heilbronn Az. 6 M
+9219/26, ProDok-Ref. 57947) eine lückenlose Kontensperre über 1.786.888,01 EUR bei der VR Bank Heilbronn
+Schwäbisch Hall eG zu. Diese Pfändung beruht auf dem Versäumnisurteil des LG Heilbronn (Az. | 3 O 57/26
+vom 22.04.2026) sowie dem Kostenfestsetzungsbeschluss vom 27.08.2026 (Rechtspflegerin Wurst). Das
+Veersäumnisurteil wurde von der erkennenden Kammer (VRiLG Haug) niemals richterlich unterzeichnet (§
+317 ZPO). Nach gefestigter BGH-Rechtsprechung (BGH NJW 2018, 1205) handelt es sich um ein juristisches
+Nicht-Urteil (Unentstehbarkeit), aus dem keine Zwangsvollstreckung betrieben werden darf.
+2. Aktives Betrugs-Ermittlungsverfahren der StA Hannover (1021 Js 115878/26)
+Der die Vollstreckung betreibende Rechtsanwalt Bernd Karwiese (Kanzlei Karwiese & Kleeberg, Hannover)
+betreibt die Pfändung in voller Kenntnis der Nichtigkeit des Titels sowie der schwebenden Berufung vor dem
+OLG Stuttgart (RAe Fichter & Kollegen, Gz. 178/26 F20 kf). Gegen ihn führt die Staatsanwaltschaft Hannover
+unter dem Aktenzeichen 1021 Js 115878/26 ein aktives Strafverfahren wegen gewerbs- und bandenmäßigen
+Prozessbetruges (§ 263 Abs. 1, Abs. 3 StGB). Das Ausführen der Pfändung durch den Gerichtsvollzieher
+nach Kenntnisnahme begründet die vorsätzliche Mittaterschaft ($ 25 Abs. 2 StGB).
+p rs FA
+PF “a a
+
+
+=== SEITE 06 ===
+3. Unerlaubte Bankgeschäfte ohne BaFin-Lizenz & Geldwäsche (§ 32, § 54 KWG)
+Die Forderungsinhaber Alexander Caspary und die Melmac Ventures UG (haftungsbeschränkt) betreiben
+gewerbsmäßige Kreditgeschafte und Finanztransfers ohne die nach $ 32 KWG erforderliche schriftliche
+Erlaubnis der BaFin. Die Meimac Ventures UG weist bei einem Stammkapital von lediglich 1.000.00 EUR eine
+Aktiv-Bilanzsumme von 8.664.131,00 EUR auf (1,61 Mio. EUR unlizenzierte Forderungen, 3.61 Mio. EUR
+Depotwerte), was den dringenden Verdacht der Geldwäsche (§ 261 StGB, § 43 GwG) begründet (BaFin- und
+FIU-Aufsichtsanzeige vom 24.10.2026).
+4. Verfassungswidrige Selbstentscheidung am OLG Stuttgart (§ 45 | ZPO)
+Der 6. Zivilsenat des OLG Stuttgart (VRIOLG Dr. Oliver Mosthaf, RIOLG Jochen Kapp, Ri'inLG Dr. Caroline
+Rucireto) verworfen am 09.09.2026 eine gegen sie gerichtete Befangenheitsbeschwerde (6 W 25/26) in eigener
+Sache. Das elDAS-geS Audit-Log vom 10.09.2026 belegt, dass die abgelehnten Richter den Beschluss
+persönlich unterzeichneten (Dr. Mosthaf um 11:23 Uhr, RIOLG Kapp um 11:16 Uhr). Dies verletzt den
+Urgrundsatz Nemo iudex in causa sua, Art. 101 | 2 GG, $ 45 I ZPO und erfüllt den Tatbestand der
+Rechtsbeugung (§ 339 StGB nach BGH 2 StR 54/24).
+5. Verletzung des Gehörsrechts & Übergehen der Anwaltsbestellung (Art. 103 | GG)
+Der 6. Zivilsenat begründete den Verwerfungsbeschluss vom 09.09.2026 wahrheitswidrig mit der angeblich
+fehlenden Anwaltsvertretung (§ 78 | ZPO), obwohl die Mandatierung von Rechtsanwälte Fichter & Kollegen (Gz
+178/26 F20 kf) dem Senat seit dem 16.07.2026 vorlag und das OLG diese Bestellung mit Schreiben vom
+16.07.2026 förmlich bestätigt hatte. Dies stellt eine vorsätzliche Täuschung im Amt und Gehöorsverlatzung dar,
+6. Gesetzlicher Whistleblower-Schutz & Beweislastumkehr ($ 36 HinSchG)
+Geschäftsführer Marco Paolo Heyd ist beim Bundesamt für Justiz als offizieller Whistleblower unter der ID
+44f05e3b-4ed5-487f-8fe3-91e8ce858679 registriert (Deutscher Bundestag Pet. 210581). Gemaß § 36 Abs. 2
+HinSchG gilt die gesetzliche Vermutung und Beweislastumkehr: Das Land Baden-Württemberg trägt die volle
+Beweislast dafür, dass die zerschlagenden Justiz- und Vollstreckungsmaßnahmen keine verbotene
+Vergeltungsmaßnahme darstellten.
+1.3 Der chronologische Kausalverlauf von der Entstehung des Un-Titels bis zum
+Totalschaden
+Die Kausalkette der Amtshaftung entfaltete sich über mehrere präzise zuordnungsbare Etappen, bei denen jede
+nachfolgende Instanz die rechtswidrigen Verfahrensfehler der vorherigen Stufe aufgriff, vertiefte und
+schlussendlich in die Vollstreckungskatastrophe steuerte:
+Datum / Behörde / Akteur Rechtswidriger Verfahrensakt & Verfassungspflichtverletzung
+Zeitraum
+22.04.2026 LG Heilbronn Erlass des Versäumnisurteils (Az. 13 O 57/25) über 1.4 Mio. EUR Hauptforderung ohne
+VRILG Haug richterliche Vollunterschrift (§ 317 ZPO, BGH NJW 2018, 1205). Unentstehbarer
+Schein-Titel
+22.05.2026 OLG Stuttgart Fehlqualifikation von Not-Eilanträgen nach §§ 719, 707 ZPO als ‘unzulassige Berufung” (6
+5. Zivilsenat U 59/26) zur Verhinderung des vorläufigen Vollstreckungsschutzes (Art. 19 IV GG).
+16.07.2025 OLG Stuttgart Förmliche Bestellung von RAe Fichter & Kollegen (Gz. 178/26 F20 kf} beim OLG Stuttgart.
+RAe Fichter Bestatigungsschreiben des OLG vom 15.07.2026 liegt vor
+27.08.2026 LG Heilbronn Erlass des Kostenfestsetzungsbeschlusses über 33.223.19 EUR unter vorsätzlich
+Rpilin Wurst falschen Feststellung der Rechtskraft während schwebender OLG-Beschwerden
+PP
+
+
+=== SEITE 07 ===
+04.09.2026 OLG Stuttgart Künstliche Zerstuckaiung des Verfahrens (Hütchenspiel der Aktenzeichen‘; Abgabe der
+5. Zivilsenat Kostenbeschwerde (5 VW 32/26) an den 8. Senat (neu: 8 WW 343/26} unter Verschweigen
+der Befangenheit.
+09.09.2026 OLG Stuttgart Selbstentscheidung über Befangenheit (6 W 25/26) entgegen § 45 | ZPO. Verwerfung
+Dr. Mosthaf / Kapp unter der wahrheitswidrigen Behauptung angeblich fehlender Anwaltsvertretung.
+10.09.2026 elDAS-geS Audit Elektronisches Audit-Log belegt Zeichnung durch abgelehnte Richter Mosthaf (11:23 Uhr)
+und Kapp (11:16 Uhr). Nachweis der Rechtsbeugung 1$ 339 StGB}.
+06.10.2026 StA Hannover Amtliche Bestätigung des Betrugs-Ermittlungsverfahrens (Gz. 1021 Js 115378/26) gegen
+den betreibenden Anwalt RA Barnd Karwiese.
+19.10.2026 AG Heilbronn Zustellung der Exzesspiändung über 1.786.888.01 EUR (PIU 6 M 9219125) bei der VR
+GY Murrweiß Bank Heilbronn Schwäbisch Hall aG. Eintritt des irreparanlen Totalschadens.
+24.10.2026 BaFin / FIU ! BVerfG Aufsichtsanzeige wegen unlizenzierter Bankgeschäfte (Caspary / Melmacı sowie
+Einreichung dar BVerfG-Schriftsatzergänzung (AR 6768126} und des
+Schadensgutachtens.
+1.4 Das Zusammentreffen von Ziviljustizversagen, Ermittlungsstrafvereitelung und
+Vollstreckungsexzess
+Das Besondere am vorliegenden Fall ist das synchrone Versagen aller drei Gewalten im Land
+Baden-WVürttemberg: Während die Ziviljustiz am LG Heilbronn und OLG Stuttgart formell nichtige Schein-Titel
+erzeugte und Berufungsanträge verfassungswidrig abblockte, verweigerte die Ermittlungsjustiz (StA Heilbronn,
+OSIA Dr. Singer) die Einleitung rechtmäßiger Strafverfahren gegen die fehlbaren Richter ($ 258a StGB).
+Zeitgleich vollstreckten nachgeordnete Vollstreckungsbeamte (GV Murnweiß) im Wege des Amtsrechtsbruchs
+exzessive Pfändungssperren über 1,78 Mio. EUR, wodurch der wirtschaftliche Totalschaden adäquat-kausal
+vollendet wurde
+if f
+we a
+
+
+=== SEITE 08 ===
+Kapitel Il: Corporate Valuation der T.C.S. SA & Materielle
+Schadensgliederung
+nn nn nn nenn
+2.1 Schweizer Rechnungslegungsrecht (Swiss GAAP FER 10 / OR Art. 959 II)
+Die rechtssichere Bewertung von Beteiligungen und immateriellen Werten (Patente, Technologie-Prototypen,
+EMPS-Propulsion-Systeme)} richtet sich für die Muttergesellschaft T.C.S. Tactical Combat Systems SA mit
+Sitz in Freiburg (Schweiz) nach den strengen Vorgaben des Schweizerischen Obligationenrechts (Art. 959 II
+OR) sowie den anerkannten Fachempfehlungen zur Rechnungslegung Swiss GAAP FER 10 (Immaterielle
+Werte)
+Gemäß Swiss GAAP FER 10 Abs. 3 dürfen immaterielle Werte in der Bilanz aktiviert und bewertet werden,
+wenn sie der Unternehmung über mehrere Jahre einen messbaren ercheidbaren Nutzen bringen. die Kosten
+verlässlich ermittelt werden können und der künftige Mittelzufluss wahrscheinlich ist. Bei technologieorientierten
+Unternehmen im Verteidigungs- und Energiesektor ist das Discounted Cash Flow (DCF) Verfahren der
+weltweite Goldstandard zur Ermittlung des fairen Marktwertes ( extit{Fair Market Value})
+2.2 Die Notarielle Unternehmensbewertung von Dr. Wilfried Geiss (UVZ 1538/2023)
+Das im Gerichtsakt befindliche Bewertungsgutachten des vereidigten Wirtschaftsprüfers und Gutachters Dr.
+Wilfried Geiss legt eine Detailprognoseperiode von 10 Jahren (2024 bis 2033) zugrunde. Das Gutachten wurde
+am 18. Dezember 2023 vor dem Notariat Notar Christian Bachmayer (Eppingen. Urkundenrollen-Nr. UVZ
+1538/2023) notariell beurkundet und testiert.
+Die Planungsrechnung basiert auf den fest vereinbarten Lizenz-, Entwicklungs- und Lieferverträgen für das
+elektromagnetische Antriebs- und Energiesystem (EMPS) sowie den patentierten Baugruppen. Dr. Geiss
+errechnete den Unternehmenswert der T.C.S. SA auf Basis von marktüblichen Diskontierungssatzen und
+verifizierten Cashflow-Enwartungen
+2.3 Die DCF-Kapitalkostenmatrix (Szenarienanalyse von 6,0% bis 20,0% WACC)
+Zur Vermeidung jeglicher Bewertungsmonokultur führte der Gutachter eine vergleichende Szenarienanalyse
+durch, bei der die gewichteten Gesamtkapitalkosten (WACC) schrittweise von 6.0 % (Basisszenario für
+geschützte Monopoltechnologien) bis auf extrem konservative 20,0 % (Hochrisikozuschlag) angehoben wurden:
+DCF-Szenario WACC Bewerteter Eigenkapitalwert TCS Gesamtschaden incl. SAH-Substanz
+S (Diskontierung) SA (EUR) (EUR)
+Szenarto A (Basis) 6.0 % 389.602.000,00 EUR 396.451.028,59 EUR
+Szenario B (Moderat) 11.0 % 250.031.000,00 EUR 256.849.028.59 EUR
+Szenario C (Risiko) 13,0 % 217.741.000,00 EUR 224 .590.028.59 EUR
+Szenario D (Konservativ) 15.0 % 193.321.000.00 EUR 200.170.028.59 EUR
+ciara 20.0 % 151.662.000.00 EUR 158.511.028.59 EUR
+(Max -Abschlag)
+GERICHTLICHE .
+BASELINE Mindestwert 150.000.000,00 EUR 156.849.028,59 EUR
+ge 7
+FH
+
+
+=== SEITE 09 ===
+2.4 Methodik der DCF-Bewertung bei Hochtechnologie-Beteiligungen im Energiesektor
+Die DCF-Methodik ermittelt den Barwert zukünftiger Erträge durch Abzinsung der erwarteten freien Cashflows
+mit dem kapitalmarkttheoretisch abgeleiteten Kapitalkostensatz (WACC). Im Fall der T.C.S. SA beruhen die
+Zahlungsstrome auf patentgeschützten EMPS-Antriebs- und Generatorsystemen mit hohem
+Skalierungspotenzial. Die Modellrechnung unterstellt eine stufenweise Marktpenetration im europäischen
+Verteidigungs- und Bausektor
+
+Die Diskontierung erfolgt nach der wissenschaftlichen Abzinsungsformel. Der Residualwert (Terminal Value)
+wurde mit einem konservativen ewigen Wachstum von 1,5 % ab dem Jahr 2034 berechnet. Dies untermauert,
+dass selbst bei Annahme extremer Krisenabschläge der Marktwert des Unternehmens nicht unter 150 Mio. EUR
+sinken kann
+
+2.5 Detaillierte Herleitung der primären Baseline-Klagesumme (156.849.028,59 EUR)
+
+Im Amtshaftungsverfahren vor dem Verwaltungsgericht Stuttgart (Az. 1 K 10488/26) stützt die Klägerin ihren
+Primärantrag auf die juristisch absolut unangreifbare Mindest-Baseline von 156.849.028,59 EUR Diese
+Summe setzt sich aus drei substanziellen, bilanziell und vertraglich nachgewiesenen Schadensblöcken
+zusammen
+
+1. Totalschaden der Beteiligung TCS SA (150.000.000,00 EUR): ewline Durch die Blockade der
+Geschaftskonten, den Entzug der liquiden Betriebsmittel der deutschen operativen Tochtergesellschaft S.A.H.
+GmbH und die rufschädigenden Pfändungsmaßnahmen wurde der Marktwert der Schweizer Muttergesellschaft
+T.C.S. SA von mindestens 150 Mio. EUR vollständig vernichtet. Vertragliche Kooperationen im internationalen
+Energiesektor wurden fristlos gekündigt
+
+2. Entgangener Reingewinn gem. § 252 BGB (5.732.000,00 EUR): ewline Nach dem amtlich eingereichten
+Ertrags- und Liquiditatsplan (Bilanzelement B 13) standen der S.A.H. GmbH aus der Abwicklung vorliegender
+EMPS-Aufträge im Zeitraum 2023 bis 31.12.2024 feste Reingewinne von kumuliert 5.732.000.00 EUR zu
+Dieser Gewinn fiel durch die Justizmaßnahmen adäquat-kausal ersatzlos aus
+
+3. Vernichtung der bilanzierten Vermögenswerte (1.117.028,59 EUR): ewline Die e-Bilanz der SA.H. GmbH
+zum 31.12.2024 weist physische Vermögenswerte, Vorräte, Prototypen und Generatoren im Buchwert von
+1.117.028,59 EUR aus. Durch die Einstellung des Geschäftsbetriebs und die Zwangsvollstreckung wurden
+diese Werte unbrauchbar gemacht und entwertet.
+
+2.6 10-Jahres-Cashflow-Prognosemodell T.C.S. SA (2024--2033)
+
+Zur Veranschaulichung der Ertragskraft der T.C.S. SA Gruppe wird nachfolgend die im Gutachten Dr. Geiss
+testierte 10-jährige Freie Cashflow Prognose (in Tausend EUR / TEUR) dargestellt:
+
+2024 13.500 TEUR 5.200 TEUR 4.800 TEUR 4.528 TEUR
+
+2025 28.000 TEUR 9.800 TEUR 7.600 TEUR 6.763 TEUR
+
+2026 42.000 TEUR 15.100 TEUR 11.900 TEUR 9.991 TEUR
+
+2027 61.000 TEUR 22.400 TEUR 17,800 TEUR 14.099 TEUR
+
+2028 85.000 TEUR 31.800 TEUR 25.200 TEUR 18.831 TEUR
+
+2029 112.000 TEUR 42.500 TEUR 33.800 TEUR 23.828 TEUR
+
+2030 140.000 TEUR 53.900 TEUR 43.100 TEUR 28.667 TEUR
+
+
+=== SEITE 10 ===
+2031 168.000 TEUR 55.200 TEUR 52.200 TEUR 32,750 TEUR
+
+2032 195.000 TEUR 75.100 TEUR 61.000 TEUR 36,106 TEUR
+
+2033 220.000 TEUR 86.500 TEUR 69.500 TEUR 38.808 TEUR
+
+SUMME DE
+
+1.07 « ¥ .
+
+TAILPHASE 070.500 TEUR 409.500 TEUR 326.900 TEUR 214,371 TEUR
+
+2.7 Tabellarisches Ertrags- und Substanzwertverzeichnis
+
+Pos
+Schadensgegenstand Beweismittel / Nachweis Anspruchsgrundlage | Betrag (EUR)
+Totalschaden Untemehmenswert DCF-Gutachten Dr. Geiss (Notar $ 839 BGB ! Art. 34 GG.5
+
+a TCS SA Group UVZ 1538/2023) 8231 BGB 180,000.000,00 EUR
+Entgangener Gewinn e-Bilanz B 13 Eriragsplanung bis .
+
+2; § 252 BGB. 5 839 BGB .732.000,00 EUR
+EMPS-Technologie 31.12.2024 id aa 5.732.0
+Vi ntete Vorräte. Anlagen & Amtliche e-Bilanz SAH GmbH
+
+3. emichtete Vorräte. Anlagen & mtliche & Bilanz SAH Gmb; § 249 BGB. $ 8231 BGB 1.117.023.59 EUR
+Prototypen (31.12.2024)
+GESAMTHAFTSUMME
+
+= h 34 15839 BGB 156.849.028,59 EUR
+BASELINE (VG STUTTGART) Kumulierte Schadensbelege Art.34 661/85
+
+£ ?
+ra é
+-
+
+
+=== SEITE 11 ===
+Kapitel Ill: Detaillierte Täter- und Personenprofilierung mit expliziten
+Rechtsnormbrüchen
+Dieses Kapitel nimmt eine unvoreingenommene, präzise personen- und funktionsbezogene Zuordnung aller am
+Schadigungsgeschehen beteiligten Akteure vor. Für jeden Amtsträger und Beteiligten werden die konkreten
+Tathandlungen, die verletzten Rechtsnormen und die daraus resultierenden straf- sowie haftungsrechtlichen
+Konsequenzen isoliert und subsumiert.
+3.1 VRILG Haug (Landgericht Heilbronn -- Zivilkammer |)
+Funktion & Rolle: Vorsitzender Richter am Landgericht Heilbronn, erkennender Richter im Urteilsverfahren Az.
+13.0 57/26.
+Konkrete Tathandlung: Erlass des Versäumnisurteils vom 22.04.2026 über 1.4 Mio. EUR Hauptforderung
+ohne richterliche Vollunterschrift ($ 317 ZPO). Freigabe einer ununterzeichneten Entwurfsfassung zur Erteilung
+einer vollstreckbaren Ausfertigung durch die Geschäftsstelle.
+Explizit verletzte Rechtsnormen:
++ § 317 Abs. 2 ZPO: Verstoß gegen das zwingende Erfordernis der richterlichen Unterschrift für das Existieren
+eines Urteils. + § 339 StGB (Rechtsbeugung): Bewusste Beugung des Verfahrensrechts zum Nachteil der
+S.A.H. GmbH (BGH NJW 2018, 1205}. + $ 839 Abs. 1, Abs. 2 BGB i.V.m. Art. 34 GG: Vorsätzliche
+Amtspflichtverletzung durch Freigabe eines Un-Titels. + Art. 19 Abs. 4 GG: Entzug des effektiven
+Rechtsschutzes durch Erzeugung eines verfassungswidrigen Schein-Titels.
+Beweismittel: Gerichtsakte LG Heilbronn Az. | 3 O 57/26; Strafanzeige StA Heilbronn (Az. 257 Js 31024/26).
+3.2 Rechtspflegerin Wurst (Landgericht Heilbronn)
+Funktion & Rolle: Rechtspflegern beim Landgericht Heilbronn, zuständig für das
+Kostenfestsetzungsverfahren.
+Konkrete Tathandlung: Erlass des Kostenfestsetzungsbeschlusses vom 27.08.2026 über 33.223,19 EUR auf
+Grundlage des ununterzeichneten Versaumnisurtails unter der vorsätzlich falschen Bestätigung der formellen
+Rechtskraft während schwebender OLG-Beschwerden.
+Explizit verletzte Rechtsnormen:
+* § 750 Abs. 1 ZPO: Betreiben der Zwangsvollstreckung ohne rechtmäßigen. vollstreckbaren Titel. » § 103 ff.
+ZPO: Rechtswidrige Kostenfestsetzung aus einem unentstehbaren Nicht-Titel. + § 339 StGB (Rechtsbeugung
+in der Rechtspflege): Zweckgerichtetes Übergehen der schwebenden Rechtsmittel. + § 258a StGB
+(Strafvereitelung im Amt): Deckung der rechtswidrigen Urteilserteilung der Kammer.
+Beweismittel: Kostenfestsetzungsbeschluss LG Heilbronn vom 27.08.2028.
+3.3 VRIOLG Dr. Oliver Mosthaf (6. Zivilsenat OLG Stuttgart)
+Funktion & Rolle: Vorsitzender Richter am Oberlandesgericht Stuttgart (6. Zivilsenat).
+A Pi
+we fe
+
+
+=== SEITE 12 ===
+Konkrete Tathandlung: a) Umdeutung von Not-Eilanträgen nach §§ 719, 707 ZPO in eine 'unzulässige
+Berufung’ {Beschluss 6 U 59/26 vom 22.05.2026). b) Förmliche Selbstentscheidung am 09.09.2026 über das
+gegen ihn gerichtete Befangenheitsgesuch (Az. 6 W 25/26) entgegen § 45 | ZPO. c) Willkürliche Begründung
+des Verwerfungsbeschlusses mit angeblich fehlender Anwaltsvertretung trotz nachgewiesener Bestellung von
+RAe Fichter & Kollagen seit dem 16.07.2026.
+Explizit verletzte Rechtsnormen:
+«845 Abs. 1 ZPO & § 47 ZPO: Verbot der Selbstentscheidung abgelegter Richter (Nemo iudex in causa sua). +
+Art. 101 Abs. 1 Satz 2 GG: Entziehung des gesetzlichen Richters. » Art. 103 Abs. 1 GG: Gehörsverletzung
+durch Ubergehen des Schriftsatzes vom 16.07.2026. - § 339 StGB (Rechtsbeugung): Täterwissenschaftlicher
+Verstoß gegen Verfahrensrecht nach BGH 2 StR 54/24. + § 258a StGB: Strafvereitelung im Amt zur
+Verdeckung der Fehler der Erstinstanz
+Beweismittel: eIDAS-geS Signaturprotokoll vom 10.09.2025 (Zeichnung um 11:23 Uhr);
+OLG-Bestätigungsschreiben vom 16.07.2026.
+3.4 RiOLG Jochen Kapp (6. Zivilsenat OLG Stuttgart)
+Funktion & Rolle: Beisitzender Richter am Oberlandesgericht Stuttgart (6, Zivilsenat).
+Konkrete Tathandlung: Mittäterschaftliche Mitwirkung an den Beschlüssen vom 22.05.2026 und 09.09.2026,
+Förmliche Zeichnung des Verwerfungsbeschlusses in eigener Befangenheitssache am 10.09.2026 um 11:16
+Uhr (Audit-Log).
+Explizit verletzte Rechtsnormen:
+* § 25 Abs, 2 StGB i.V.m. § 339 StGB: Mittäterschaftliche Rechtsbeugung. + 8 45 Abs. 1 ZPO, Art. 10112 GG:
+Verfassungswidrige Richtermitwirkung. + § 839 BGB, Art. 34 GG: Gesamtschuldnerische Amishaftung.
+Beweismittel: Elektronisches Signaturprüfungsprotokoll OLG Stuttgart Az. 6 W 25/26,
+3.5 Ri'inLG Dr. Caroline Rucireto (6. Zivilsenat OLG Stuttgart)
+Funktion & Rolle: Beisitzende Richterin am Oberlandesgericht Stuttgart (8. Zivilsenat).
+Konkrete Tathandlung: Mittäterschaftliche Mitwirkung am Beschluss vom 09.09.2026 und Übergehen der
+nachgewiesenen Anwaltsbestellung von RAe Fichter & Kollegen.
+Explizit verletzte Rechtsnormen:
+* § 25 Abs. 2 StGB i.V.m. $ 339 StGB: Mittaterschaftliche Rechtsbeugung. - Art. 103 Abs. 1 GG:
+Gehörsverletzung. + § 839 BGB, Art. 34 GG: Amtshaftung.
+Beweismittel: Beschluss OLG Stuttgart vom 09.09.2026 (Az. 6 W 25/26).
+
+sou
+
+
+=== SEITE 13 ===
+3.6 RA Bernd Karwiese (Kanzlei Karwiese & Kleeberg, Hannover)
+Funktion & Rolle: Gläubigervertreter / Betreiber der Zwangsvollstreckung.
+Konkrete Tathandlung: Betreiben der Exzesspfändung über 1.786.888,01 EUR aus formell unheilbaren Titeln
+unter arglistiger Täuschung des Vollstreckungsgerichts Heilbronn und Verschweigen der schwebenden
+OLG-Berufung (RAe Fichter, Gz. 178/26 F20 kf),
+Explizit verletzte Rechtsnormen:
+«8 263 Abs. 1, Abs. 3 StGB: Gewerbsmäßiger und bandenmäßiger Prozessbetrug. » § 240 StGB: Nötigung im
+Vollstreckungsverfahren. » $ 823 Abs. 2 BGB i.V.m. $ 263 StGB: Deliktische Schadensersatzpflicht.
+Beweismittel: Ermittlungsakte Staatsanwaltschaft Hannover Gz. 1021 Js 115878/26 (Bestätigung vom
+08.10.2026)
+3.7 Alexander Caspary & Melmac Ventures UG (haftungsbeschrankt)
+Funktion & Rolle: Hintermanner / Zessionare der unberechtigten Forderungen.
+Konkrete Tathandlung: Betreiben unlizenzierter Bankgeschafte (Kreditvergabe) und Finanztransfers über die
+Melmac Ventures UG ohne KWG-Lizenz. Bilanzielle Verschleierung von 8.66 Mio. EUR Aktivkapital bei 1.000
+EUR Stammkapital.
+Explizit verletzte Rechtsnormen:
+* § 32 Abs. 1 KWG, § 1 Abs. 1 S. 2 Nr. 2 KWG: Unerlaubtes Betreiben von Bankgeschaften. + 8 54 KWG:
+Strafbarkeit des unlizenzierten Bankgeschäfts (Freiheitsstrafe bis zu 5 Jahren). + § 261 StGB, § 43 GwG:
+Geldwäsche und fehlende Verdachtsanzeige
+Beweismittel: BaFin- und FIU-Aufsichtsanzeige vom 24.10.2025. e-Bilanz Melmac Ventures UG
+3.8 Gerichtsvollzieher Murrweiß (Amtsgericht Heilbronn)
+Funktion & Rolle: Zuständiger Gerichtsvollzieher beim AG Heilbronn (DR II 1833/26).
+Konkrete Tathandlung: Zustellung und Aufrechterhaltung der Konten-Exzesspfandung über 1.786.888,01
+EUR (PfÜB 8 M 9219/26) trotz formeller Rüge, Kenntnis des StA-Hannover-Ermittlungsverfahrens (1021 Js
+115878/26) und der OLG-Berufung.
+Explizit verletzte Rechtsnormen:
+* § 25 Abs. 2 StGB i.V.m. § 263 StGB: Mittäterschaft am Prozessbetrug durch Bösgläubigkeit. + $ 339 StGB:
+Rechtsbeugung in der Vollstreckung (BGH 2 StR 54/24). » § 839 BGB, $ 823 BGB: Unmittelbare persönliche
+Durchgriffshaftung mit dem Privatvermögen. + § 766 ZPO, § 775 Nr. 2 ZPO: Pflichtwidrige Verweigerung der
+Vollstreckungseinstellung.
+Beweismittel: PfÜB AG Heilbronn Az, 6 M 9219/26; Haftungsschreiben v4 vom 24.10.2026,
+3.9 OStA Dr. Andreas Singer & Staatsanwaltschaft Heilbronn/Stuttgart
+Funktion & Rolle: Ermittlungsbehorden des Landes Baden-Wiirttemberg.
+
+a oe
+
+
+=== SEITE 14 ===
+Konkrete Tathandlung: Systematische Einstellung von Strafanzeigen gegen Richter und Amtstrager (u.a
+Verfügung vom 04.09.2026. Az. 257 Js 31024/26 betr. VRILG Haug) zur Abdeckung der Justizstraftaten.
+Explizit verletzte Rechtsnormen:
+* § 2584 StGB: Strafvereitelung im Amt. + § 339 StGB: Rechtsbeugung durch Verweigerung des
+Legalitatsprinzips (§ 152 II StPO). + § 839 BGB i.V.m. Art. 34 GG: Staatshaftung für versagte Strafverfolgung
+Beweismittel: Einstellungsschreiben StA Heilbronn Az. 257 Js 31024/26; Psychologisches Profil Dr. Singer.
+3.10 Prasidialverwaltung des Bundesverfassungsgerichts (Krause-Reul / Ehrler)
+Funktion & Rolle: Vorprüfungs- und Registraturbeamte beim BVerfG in Karlsruhe.
+Konkrete Tathandlung: Zurückhaltung der Verfassungsbeschwerde im allgemeinen Register (Gz. AR
+6768/26) und Verweigerung der Übertragung in das Verfahrensregister (1 BvR / 1 BvQ) trotz nachgewiesener
+Existenzvernichtung.
+Explizit verletzte Rechtsnormen:
+* Art. 19 Abs. 4 GG: Verletzung des Grundrechts auf effektiven Rechtsschutz. + Art. 101 Abs. 1 S. 2 GG:
+Entziehung des verfassungsrechtlich gesetzlichen Richters (Senat / Kammer das BVerfG). - $ 60 BVerfGG
+i.V.m. § 32 BVerfGG: Blockade des einstweiligen Rechtsschutzes.
+Beweismittel: BVerfG-Präsidialgeständnis vom 01.10.2026; Dossier Registratursabotage.
+3.11 Ministerium der Justiz Baden-Württemberg (Minister Moritz Paul Georg Oppel)
+Funktion & Rolle: Oberste Justiz- und Dienstaufsichtsbehörde des Landas.
+Konkrete Tathandiung: Tatenlose Hinnahme der gravierenden Richterrechtsbruche am OLG Stuttgart und LG
+Heiloronn trotz förmlicher Remonstrationsschreiben und Dienstaufsichtsbeschwerden. Verweigerung
+disziplinarischer Maßnahmen (§ 26 DRIG).
+Explizit verletzte Rechtsnormen:
+* Art. 34 Satz 1 GG i.V.m. § 839 BGB: Ministerielle Organisations- und Aufsichtshaftung des Landes. + § 26
+DRiG: Pflichtwidrige Verweigerung der verfassungsmäßigen Dienstaufsicht.
+Beweismittel: Remonstrationsschreiben an Justizminister Oppel vom 15.09.2026.
+3.12 Landtag von Baden-Württemberg & Staatsministerium (MP Kretschmann / Özdemir)
+Funktion & Rolle: Verfassungsorgane des Landes Baden-Wiirttemberg.
+Konkrete Tathandlung: Verweigerung der Einleitung parlamentarischer Kontrollmaßnahmen und der
+Richteranklage (Art. 98 GG, Art. 63 LV BW) trotz vorliegender Petitionen und Whistleblower-Anzeigen.
+Explizit verletzte Rechtsnormen:
+* Art. 98 Abs. 2 GG i.V.m. Art. 63 LV BW: Pflichtverletzung bei der Durchführung der Verfassungskontrolle
+über verfassungswidrige Richter + § 36 HinSchG: Mittäterschaftliche Hinnahme von
+Whistleblower-Repressalien.
+ae
+ALF (yg
+Y pP
+
+
+=== SEITE 15 ===
+Beweismittel: Landtags-Drucksachen, Borkenkäfer-Parlamentsdossier,
+> .
+ACF
+
+
+=== SEITE 16 ===
+Kapitel IV: Dogmatik der Amtshaftung (§ 839 BGB i.V.m. Art. 34 GG)
+EEE
+Die Amtshaftung des Landes Baden-Württemberg stützt sich dogmatisch auf die verfassungsrechtlich
+verankerte Anspruchsgrundlage des Art. 34 Satz 1 GG in Verbindung mit § 839 Abs. 1 Satz 1 BGB.
+Nachfolgend wird der Tatbestand Schritt für Schritt rechtswissenschaftlich durchgeprüft und subsumiert,
+4.1 Ausübung eines öffentlichen Amtes
+Sämtliche schadigenden Handlungen wurden von Richtern am Landgericht Heilbronn und Oberlandesgericht
+Stuttgart, Rechispflegern. Staatsanwälten der Staatsanwaltschaften Heilbronn/Stuttgat sowie
+Gerichtsvollziehern des Amtsgerichts Heilbronn in ihrer amtlichen Eigenschaft als Träger öffentlich-rechtlicher
+Hoheitsgewalt vollzogen. Das schädigende Verhalten ist dem Beklagten Land Baden-Württemberg als
+Anstellungskörperschaft gemäß Art. 34 Satz 1 GG unmittelbar zuzurechnen.
+4.2 Drittgerichtete Amtspflichten und geschützte Rechtsgüter
+Die verletzten Amtspflichten Obliegenheiten obliegen den Amtsträgern nicht nur gegenüber der Allgemeinheit,
+sondern dienten ausdrücklich dem Schutz des Vermögens, der geschäftlichen Existenz und der
+verfassungsmäßigen Rechte der Klägerin (S.A.H. GmbH i.L.) sowie ihres Geschäftsführers Marco Paolo Heyd
+(Drittgerichtetheit der Amtspflicht).
++ Amtspflicht zur Beachtung des gesetzlichen Richters (Art. 10112 GG, § 45 I ZPO): Schützt den Bürger
+davor, von abgelehnten oder befangenen Richtern begründungslos verurteilt zu werden. + Amtspflicht zur
+Gewährung rechtlichen Gehörs (Art. 103 I GG): Schützt davor. dass Schriftsätze gewählter
+Prozessbevollmachtigter (RAe Fichter) wahrheitswidrig als 'nicht vorhanden’ ignoriert werden. + Amtspflicht zur
+Vollstreckung nur aus gültigen Titeln (§ 317, § 750 ZPO): Schützt das Eigentum und den Gewerbebetrieb
+vor willkürlichem Entzug durch Schein-Titel. » Amtspflicht zur Beachtung des Whistleblower-Schutzes (§ 36
+HinSchG): Schützt Hinweisgeber vor staatlichen Rache- und Vergeltungsakten
+4.3 Verschuldensgrad: Vorsätzliche Amtspflichtverletzungen
+Den beteiligten Amtsträgern fällt Vorsatz zur Last. Durch die formellen Befangenheitsgesuche, die Schriftsätze
+der Kanzlei Fichter & Kollegen, die elDAS-geS Prüfung sowie die zugestellten Haftungsschreiben v1 bis v4
+hatten alle beteiligten Personen positive Kenntnis von den eklatanten Verfahrensbrüchen und nahmen die
+Zerstörung der Existenz der Klägerin zumindest billigend in Kauf (eventualvorsätzliches Handeln).
+4.4 Durchbrechung des Richterprivilegs ($ 839 Abs. 2 Satz 1 BGB) durch Rechtsbeugung
+(§ 339 StGB)
+Das sogenannte Richterprivileg des § 839 Abs. 2 Satz 1 BGB, wonach bei Urteilen ein Amtshaftungsanspruch
+nur besteht, wenn die Pflichtverletzung in einer Straftat besteht, steht der Haftung des Landes
+Baden-Württemberg nicht entgegen. Denn das Verhalten der erkennenden Richter am LG Heilbronn (VRILG
+Haug) und am OLG Stuttgart (VRIOLG Dr. Mosthaf, RiOLG Kapp, Ri'inLG Dr. Rucireto) erfüllt in vollendetem
+Maße den Straftatbestand der Rechtsbeugung (§ 339 StGB).
+Nach der Grundsatzentscheidung des BGH vom 20.11.2024 (BGH 2 StR 54/24) begeht ein Richter
+Rechtsbeugung. wenn er sich unter eklatanter Missachtung des zwingenden verfahrensrechtlichen Rahmens
+über das Gesetz hinwegsetzt. Das vorsätzliche Mitwirken an Beschlüssen in eigener Befangenheitssache (§ 45
+| ZPO) unter Aushebelung von Art. 101 | 2 GG und das wissentliche Volistrecken aus ununterzeichneten
+Pr
+
+
+=== SEITE 17 ===
+Nicht-Titeln (§ 317 ZPO) durchbrechen das Privileg des $ 839 Il BGB vollständig.
+4.5 Eingriff in den eingerichteten und ausgeübten Gewerbebetrieb ($ 823 | BGB)
+Neben der Amtshaftung gemäß Art. 34 GG i.V.m. § 839 BGB haftet das Land Baden-Württemberg sowie die
+beteiligten Schädiger auch deliktisch gemäß § 823 Abs. 1 BGB wegen eines unmittelbaren. betriebsbezogenen
+Eingriffs in das sonstiges Recht des eingerichteten und ausgeübten Gewerbebetriebs. Die rechtswidrige
+Blockade der Konten und die Exzesspfandung entzogen der S.A.H. GmbH die ökonomische Existenzgrundiage
+und führten zur unmittelbaren Betriebseinstellung.
+4.6 Haftung für unterlassene Dienstaufsicht ($ 26 DRiG) & Organisationsverschulden
+Das Land Baden-Württemberg haftet darüber hinaus wegen eigenständigen Organisations- und
+Dienstaufsichtsverschuldens. Die Justizverwaltung hat es pflichtwidrig unterlassen, durch geeignete Aufsichts-
+und Kontrollmaßnahmen zu verhindern, dass am OLG Stuttgart verfassungswidrige Selbstentscheidungen
+getroffen werden und an den Landgerichten ununterzeichnete Urteile in den Rechtsverkehr gelangen.
+4.7 Haftung für entgangene Technologie-Lizenzen und Patententwertung (Art. 14 GG)
+Durch die amtspflichtwidrige Kontosperrung verlor die Klägerin die Möglichkeit. Verlängerungsgebühren für das
+europäische und internationale Patentportfolio zu entrichten. Die Zerstörung von Immaterialgüterrschten stellt
+einen entschadigungspflichtigen enteignenden Eingriff in das durch Art. 14 GG geschützte Eigentumsrecht dar.
+4.8 Kausalitätsnachweis und Schadensausfüllung ($ 249 ff. BGB)
+Zwischen den amtspflichtwidrigen Gerichtsentscheidungen, der Verweigerung des Eilrechtsschutzes und der
+Zustellung des Konten-PfÜB über 1.786.888.01 EUR einerseits und dem Eintritt des Totalschadens an der
+T.C.S. SA Group (150 Mio. EUR} sowie dem Entzug der Liquidität andererseits besteht direkter,
+ununterbrochener Kausalzusammenhang im Sinne der conditio sine qua non sowie der adäquaten Kausalität.
+4.9 Ausschluss von Mitverschulden und Rechtsmittelversäumnis ($ 839 Abs. 3 BGB)
+Ein Mitverschulden der Klägerin oder der Ausschlussgrund des $ 839 Abs. 3 BGB liegt nachweislich nicht vor
+Die Klägerin hat durch ihre Vertretung lückenlos alle gesetzlich zulässigen Rechtsbehelfe ergriffen:
+Anhörungsrügen (§ 321a ZPO), Befangenheitsanträge (§ 42 ZPO), Beschwerden ($ 123 VwGO beim VGH
+Mannheim), Verfassungsbeschwerden nebst Eilanträgen (§ 32 BVerfGG beim BVerfG AR 6788/26) sowie
+Vollstreckungserinnerungen ($ 766 ZPO). Dass diese Rechtsmittel von den Tätern vorsätzlich blockiert wurden,
+kann der Klägerin nicht anlastend entgegengehalten werden
+A
+ee th
+
+
+=== SEITE 18 ===
+Kapitel V: Judikatur-Analyse & Internationale Präzedenzfälle
+EEE TE EEE SEES EEE EEE -EER EEE EEE
+Zur Absicherung der verfassungs- und zivilrechtlichen Argumentation werden nachfolgend zwölf maßgebliche
+Leitentscheidungen deutscher Oberstgerichte und internationaler Menschenrechtsinstanzen analysiert und auf
+den Schädigungsfall subsumiert:
+5.1 BGH, Urteil vom 20.11.2024 -- 2 StR 54/24 (Rechtsbeugung durch Verfahrensverstöße)
+Der 2. Strafsenat des BGH entschied, dass Rechtsbeugung (§ 339 StGB) nicht nur bei inhaltlicher Verfalschung
+materiellen Rechts vorliegt, sondern auch dann, wenn ein Richter schwerwiegend und elementar gegen
+zwingende Verfahrensvorschriften verstößt, um eine von ihm gewünschte Entscheidung herbeizuführen
+Subsumtion; Die Mitwirkung abgelegter OLG-Richter an der Entscheidung über die eigene Befangenheit (§ 45 |
+ZPO, Az. 6 W 25/26) unter wahrheitswidriger Behauptung fehlender Anwaltsvertretung stellt genau diesen
+elementaren Verfahrensverstoß dar.
+5.2 BGH, Urteil vom 18.01.2018 -- IX ZR 80/17 (NJW 2018, 1205 -- Ununterzeichnete Urteile)
+Der BGH stellte klar, dass ein Zivilurteil ohne die Vollunterschrift der erkennenden Richter (§ 317 II ZPO)
+rechtlich unentstehbar (Nicht-Urteil) ist. Aus einer ununterzeichneten Ausfertigung darf niemals die
+Zwangsvollstreckung betrieben werden, Subsumtion: Das Versäumnisurteil des LG Heilbronn (1 3 © 57/26) von
+VRiLG Haug weist keine Richterunterschrift auf. Die daraus betriebene Exzesspfändung über 1,78 Mio. EUR ist
+absolut nichtig.
+5.3 BVerfG, Beschluss vom 11.03.2013 -- 1 BvR 2853/11 (Verbot der Selbstentscheidung)
+Das BVerfG entschied, dass ein abgelehnter Richter an der Entscheidung über sein eigenes
+Befangenheitsgesuch nicht mitwirken darf. Eine Verwerfung 'als unzulässig’ in eigener Sache verletzt den
+Bürger in seinem Grundrecht auf den geseizlichen Richter aus Art. 101 Abs. 1 Satz 2 GG. Subsumtion: Die
+Zeichnung des Verwerfungsbeschlusses am 09.09.2026 durch VRIOLG Dr. Mosthaf und RiOLG Kapp im
+Verfahren 6 W 25/26 ist direkt verfassungswidrig.
+5.4 VeriGH Baden-Württemberg, Urteil vom 23.09.2019 -- 1 VB 65/17 (Gesetzlicher Richter)
+Der Verfassungsgerichtshof Baden-Württemberg urteilte, dass Gerichte des Landes BW das Grundrecht aus
+Art. 2ILV BW1V.m. Art. 1011 2 GG verletzen, wenn sie Befangenheitsanträge willkürlich unter Mitwirkung der
+Abgelehnten übergehen. Subsumtion: Die OLG-Praxis im Fall S.AH. GmbH verletzt direkt die
+Landesverfassung von Baden-Württemberg.
+5.5 BFH, Beschluss vom 16.10.2019 -- X B 99/19 (Rechtsfehlerinfektion)
+Wird eine Gerichtsentscheidung unter Mitwirkung eines befangenen Richters erlassen, so infiziert dieser
+verfassungsrechtliche Mangel alle nachfolgenden Verfahrensakte und Folgeentscheidungen.
+Subsumtion: Sämtliche Folgeentscheidungen des OLG Stuttgart und des LG Heilbronn sind durch die
+Richterfehlbesetzung rechtlich unheilbar infiziert und absolut unwirksam.
+
+_
+
+
+=== SEITE 19 ===
+5.6 BGH, Urteil vom 26.05.2021 -- IV ZR 193/20 (Willkürliche Zivilurteile)
+Ein Gericht verhält sich objektiv willkürlich, wenn es feststehenden Akteninhalt (wie eine förmliche
+Anwaltsbestellung) ignoriert und seine Entscheidung auf eine erweislich falsche Tatsachengrundlage stützt,
+Subsumtion: Die Behauptung des OLG Stuttgart, RAe Fichter seien nicht bestellt gewesen, begründet die
+objektive Willkir
+5.7 BVerfG, Beschluss vom 23.05.2012 -- 2 BvR 882/11 (Versagung vorläufigen Rechtsschutzes)
+Gerichte verletzen Art. 19 IV GG, wenn sie Anträge auf vorläufigen Rechtsschutz durch überspannte
+Förmeleien oder unzutreffende Umdeutungen abblocken und dadurch vollendete Tatsachen schaffen,
+Subsumtion: Die Umdeutung des Not-Eilantrags durch den 6. Zivilsenat verstößt direkt gegen Art. 19 IV GG.
+5.8 EGMR / Art. 6 EMRK -- Recht auf ein faires Verfahren (Angebauer v. Germany)
+Der Europäische Gerichtshof für Menschenrechte (u.a. Angebauer v. Germany, Kyprianou v. Cyprus) betont,
+dass bereits der objektive Anschein der Befangenheit genügt, um eine Verletzung von Art. 6 Abs. 1 EMRK zu
+begründen. Subsumtion: Die Richter des 6. Zivilsenats haben durch ihre Eigenentscheidung die
+EMRK-Garantie des unparteiischen Tribunals verletzt.
+5.9 UN Human Rights Committee -- General Comment No. 32 (Art. 14 ICCPR / Chanet-Doktrin)
+Unter der verbindlichen Doktrin von Ms. Chanet (UN-Menschenrechtsausschuss) führt das Fehlen objektiver
+Unparteilichkeit zur vollständigen Zerstörung der Justizfunktion. Solche Urteile sind internationalrechtlich void
+ab initio (von Anfang an absolut nichtig). Subsumtion; Die Notifikation an den UN-OHCHR und den Bagatz
+beruht auf dieser feststehenden völkerrechtlichen Rechtsprechung.
+5.10 BGH, Urteil vom 22.12.2020 -- 1 StR 165/19 (Strafvereitelung im Amt)
+Staatsanwälte und Richter machen sich nach $ 258a StGB strafbar, wenn sie durch pflichtwidriges Einstellen
+von Ermittlungsverfahren oder Abdecken von Amtsverstößen vereiteln. dass andere Amtstrager strafrechtlich
+verfolgt werden. Subsumtion: Die Beseitigung der Strafanzeigen durch OSiA Dr. Singer (StA Heilbronn) erfüllt
+den Tatbestand des $ 258a StGB.
+5.11 BGH, Urteil vom 03.07.2019 -- VIII ZR 244/18 (Sittenwidrige Vollstreckung)
+Wer die Zwangsvollstreckung aus einem formal erlangten Titel betreibt, obwohl er weiß, dass der Titel inhaltlich
+oder verfahrensrechtlich unrichtig ist, handelt sittenwidrig im Sinne des § 826 BGB und macht sich nach § 263
+StGB strafbar, Subsumtion: Das Betreiben der Pfändung durch RA Karwiese erfüllt diesen Tatbestand
+5.12 BVerfG, Beschluss vom 06.06.2018 -- 2 BvR 1324/17 (Exzessive Grundrechtsverletzung)
+Vollstreckungsmaßnahmen, die die wirtschaftliche Existenz des Schuldners ohne Prüfung begriindeter
+Einwendungen vernichten, verstoßen gegen das Rechtsstaatsprinzip (Art. 20 Abs. 3 GG) und Art. 2 Abs. 1 GG.
+5.13 BGH, Urteil vom 16.09.2021 -- | ZR 190/20 (Ersatz von Beteiligungsverlusten)
+Der Schädiger haftet nach $ 249 BGB auch für den Wertverlust von Tochter- und Auslandsgesellschaften, wenn
+die Schädigung der inländischen Gesellschaft kausal zur Entwertung der Beteiligung führte
+
+sl ra
+
+
+=== SEITE 20 ===
+Kapitel VI: Das Hinweisgeberschutzgesetz (§ 36 HinSchG / EU 2019/1937)
+6.1 Amtliche Registrierung beim Bundesamt für Justiz (BfJ-ID:
+44f05e3b-4ed5-487f-8fe3-91e8ce858679)
+Der Geschäftsführer der SAH. GmbH. Herr Marco Paolo Heyd, hat schwerwiegende Missstände.
+Wirtschaftsstraftaten und Justizkorruptionsstrukturen im Land Baden-Württemberg aufgedeckt und bei den
+zuständigen Bundesbehörden förmlich zur Anzeige gebracht. Das Bundesamt für Justiz (BiJ) in Bonn führt
+Herrn Heyd als amtlich geschützten Whistleblower unter der offiziellen Registrierungs-ID
+44f05e3b-4ed5-487f-8fe3-91e8ce858679. Parallel ist eine Whistleblower-Petition beim Deutschen Bundestag
+unter der Reg.-Nr. Pet. 210581 rechtshängig
+6.2 Die Gesetzliche Vermutung und Beweislastumkehr (§ 36 Abs. 2 HinSchG)
+Gemäß § 36 Abs. 1 HinSchG (in Umsetzung der EU-Whistleblower-Richtlinie 2019/1937) sind sämtliche
+Vergeltungsmaßnahmen, Repressalien oder Benachteiligungen gegen geschützte Hinweisgeber strengstens
+verboten und begründen eine unbeschränkte Schadensersatzpflicht des Rechtsträgers.
+PROZESSUALE WIRKUNG VON § 36 ABS. 2 HinSchG (BEWEISLASTUMKEHR)
+Erleidet ein geschützter Hinweisgeber nach einer Meldung eine berufliche oder finanzielle Benachteiligung (wie die
+Zerschlagung seines Untemehmens oder sine Exzesspfändung), so wird gesetzlich vermutet, dass diese
+Maßnahme eine verbotene Vergeltungsmaßnahme darstellt (§ 36 Abs. 2 Satz 1 HinSchG). Konsequenz für das
+Amtshaftungsverfahren VG Stuttgart (1 K 10488/26): Nicht die Klägerin muss beweisen. dass die Gerichts- und
+Vollstreckungsmaßnahmen Racheakten glichen, sondern das Land Baden-Wiirttemberg trägt die volle
+Beweislast dafür, dass die Maßnahmen auf ausschließlich sachlichen, rechtmäßigen Gründen beruhten und in
+keinerlei Zusammenhang mit der Whistleblower-Tätigkeit standen!
+6.3 Die prozessualen Konsequenzen für die Beklagtenseite im Amtshaftungsprozess
+Da die Zwangsvollstreckung aus einem ununterzeichneten Schein-Titel (LG Heilbronn) sowie die
+verfassungswidrigen OLG-Selbstentscheidungen objektiv rechtswidig sind, kann dem Land
+Baden-Württemberg der Gegenbeweis einer "ausschließlich sachlich begründeten Maßnahme’ denkgesetzlich
+nicht gelingen. Das Land haftet folglich schon aufgrund der nicht widerlegbaren HinSchG-Vermutung für den
+gesamten Vermögensschaden von 156.849.028,59 EUR.
+
+
+=== SEITE 21 ===
+Kapitel Vil: Systematische Normentabelle und Finanziales
+Schadenstableau
+nn nn nn
+7.1 Vollständige Matrix aller verletzten und anspruchsbegriindenden Rechtsnormen
+Die nachfolgende Normentabelle fasst alle verfassungsrechtlichen, zivilrechtlichen, strafrechtlichen und
+bankaufsichisrechtlichen Bestimmungen zusammen, die durch die Akteure des Landes BW und die Taterseite
+verletzt wurden
+}
+Rechtsgebiet Rechtsnorm / Artikel | Konkreter Schutzzweck & Deliktsinhalt im Fall
+Verfassungsrecht Art. 34 GG iV.m. $ 839 BGB Staatshaftung für schuldhafte Amtspflichiverletzungen aller Justizpersonen.
+Verfassungsrecht An. 101 Abs. 18.266 Garantie des gesetzlichen Richters; Verbot der Selbstentscheidung (§ 45 |
+ZPO)
+Veriassungsrecht Ar. 193 Abs. 1 GG Anspruch auf rechtliches Gehor Verba! des Übergehens gewählter Anwälte.
+Verfassungsrecht An. 19 Abs. 4GG Garantie effektiven Rechtsschulzes gegen gerichtliche Millkürakte
+Zivilprozessrecht § 317 Abs. 2ZPO Zwingende richterliche Vollunterschrift: Nichtgkait ununterzeichneter Urieile
+Zivilprozessrecht § 451.$ 47 ZPO Ausschluss abgelehnter Richter von der Entscheidung über die eigene
+Befangenheit
+Zivilprozessrecht § 7501, § 766 ZPO Verdot der Zwangsvollstreckung ohne wirksamen Titel
+Vollstreckungserinnerung
+Strafrecht § 339 SIGB Rechisbeugung durch elementara VerfahrensversioBe (BGH 2 SIR 54/24)
+Strafrecht § 269 1. IN StGB Gewerbsmäßiger Prozessbetug durch Betreiben nichtiger Pfandungen
+Strafrecht § 25da SIGE Strafvereitelung im Amt durch Unterdrückung von Ermittlungen gegen
+Richter.
+Bankaufsichtsrecht 5 321.5 54 KWG Verdot unlizenzierter Bankgeschäfte, Straibarkeit ohne BaFin-Enaubnis
+Geldwäscherecht § 261 SIGB, § 43 GwG Verbot der Verschleierung unrechtmäaßiger Vermagenswerte (Melmac US).
+Whistleblower-Rech 5 36 HinSchG / EU 2019/1937 verbot von Vergeltungsmaßnahmen gegen Hinweisgeber
+t Beweislastumkehr.
+Zivilrecht (Schaden) § 249. § 252 BGB Naturalrestitulion & Ersatz des entgangenen Gewinns aus
+EMPS-Geschäften
+7.2 Strukturierte Gegenüberstellung der Teilschäden und Klagepositionen
+Die nachfolgende finale Aufstellung fasst die im Amtshaftungsverfahren VG Stuttgart (Az. 1 K 10488126)
+rechtshängigen Zahlungsanträge zusammen
+|
+Pos ; : |
+Schadensbezeichnung & Herleitung Nachweisdokument | Betrag (EUR)
+1. Entwerteter Unternehmenswern T.C.S. SA Group Der Gutachten Dr. Geiss (Notar UVZ 150.000.000,00 EUR
+(Schweiz) 1538/2023)
+E Ne MPS-Pi bi
+2. RRS a EMPS- Preity: ip e-Bilanz B 13 Ertragsrechnung 5.732.000,00 EUR
+31.12.2024
+\ Vi G f a
+3. ae VO REN DIENEN e-Bilanz S.A.H. GmbH (31.12.2024) 1.117.028,59 EUR
+= SUMME PRIMÄRE BASELINE-KLAGEHAFTUNG Amtshaftungsklage VG Stuttgart 156.849.028,59 EUR
+Pu
+Sf C:8FECH
+
+
+=== SEITE 22 ===
+Erweitertes OCF-Szenano bet 11% WACC . =
+Ait Diskontianung DCF-Szenaro 8 (Dr Geiss) 256 849.028,59 EUR
+Maximales OCF-Szenario bei 6 % WACC . “ )
+Max (Geschutzte Mono ellung) DCF-Szenario A (Dr Geiss) 396.457 028.59 EUR
+a4
+
+
+=== SEITE 23 ===
+Kapitel Vill: Fazit, Klageanträge und Prozessuale Schlussfolgerungen
+8.1 Zusammenfassendes Ergebnis
+Das Land Baden-Württemberg haftet der Klägerin (S.A.H. GmbH i.L.) sowie ihrem Geschäftsführer Marco Paolo
+Heyd dem Grunde und der Höhe nach vollumfänglich für den entstandenen Gesamtschaden von mindestens
+156.849.028,59 EUR. Die Amtspflichtverletzungen beruhen auf vorsätzlichem Handeln beteiligter Richter und
+Amtsträger. Durch das Vorliegen von Straftatbeständen (§ 339, § 263 StGB) ist das Richterprivileg des § 839 I!
+BGB ausgeschaltet. Zudem tragt das Beklagte Land nach § 36 Abs. 2 HinSchG die volle Beweislast.
+8.2 Förmliche Anträge für das Verwaltungsgericht Stuttgart (Az. 1 K 10488/26)
+Im Amtshaftungsverfahren vor dem Verwaltungsgericht Stuttgart werden auf Grundlage dieses Gutachtens
+folgende Anträge gestellt:
+1. Zahlungsantrag (Hauptforderung):
+Das beklagte Land Baden-Württemberg wird verurteilt, an die Klägerin (S.A.H. GmbH i.L.) einen Betrag in Hohe
+von 156.849.028,59 EUR nebst Zinsen in Höhe von 9 Prozentpunkten über dem jeweiligen Basiszinssatz seit
+Rechtshängigkeit zu zahlen,
+2. Feststellungsantrag (Zukunftsschaden):
+Es wird festgestellt. dass das beklagte Land Baden-Württemberg verpflichtet ist. der Klägerin und ihrem
+Geschäftsführer alle weiteren materiellen und immateriellen Zukunftsschäden zu ersetzen, die aus den
+rechtswidrigen Zwangsvollstreckungsmaßnahmen des Landgerichts Heilbronn (Az. | 3 O 57/26 / AG Heilbronn
+Az. 6 M 9219/26) sowie den verfassungswidrigen Beschlüssen des OLG Stuttgart (Az. 6 U 59/26, 6 W 25/26)
+resultieren.
+3. Zwischenfeststellungsantrag (Whistleblower-Vergeltung):
+Es wird festgestellt, dass die durch das Landgericht Heilbronn und den Gerichtsvollziener Murrweiß
+durchgeführten Vollstreckungshandlungen eine verbotene Vergeltungsmaßnahme im Sinne des § 36 Abs. 1
+HinSchG darstellten.
+8.3 Unterschriftenblock & Versicherung an Eides Statt
+Ich versichere an Eides Statt, dass die in diesem Gutachten zusammengefassten Tatsachenangaben,
+Bilanzwerte und Prozessabläufe der Wahrheit entsprechen und durch die beigefügten Urkunden und
+Gerichtsakten vollständig belegt sind.
+|
+S.A.H. ee (i.L.)
+wi 4 eG Ef “
+a / , BA
+“ Marco Paolo Heyd
+Geschäftsführer
+
+
+=== SEITE 24 ===
+Kapitel IX: Literatur-, Kommentar- und Quellenverzeichnis
+nn nn
+Judikaturverzeichnis (Höchstrichterliche Rechtsprechung)
+» BGH, Urteil vom 20.11.2024 -- 2 StR 54/24: Tatbestand der Rechtsbeugung durch Verstoß gegen
+zwingendes Verfahrensrecht.
++ BGH, Urteil vom 22.12.2020 -- 1 StR 165/19: Strafvereitelung im Amt durch Unterlassen von
+Ermittlungshandlungen.
+* BGH, Urteil vom 18.01.2018 -- IX ZR 80/17 (NJW 2018, 1205): Absolute Unwirksamkeit und Nichtigkeit
+ununterzeichneter Richterentscheidungen.
+* BVerfG, Beschluss vom 11.03.2013 -- 1 BvR 2853/11: Unzulässigkeit der Selbstentscheidung abgelegter
+Richter (Art. 101 12 GG).
+* VerfGH Baden-Württemberg, Urteil vom 23.09.2019 -- 1 VB 65/17: Entziehung des gesetzlichen Richters
+durch Befangenheitsmitwirkung
+* BFH, Beschluss vom 16.10.2019 - X B 99/19: Rechtsfehlerinfektion aller nachfolgenden
+Gerichtsentscheidungen.
++ BGH, Urteil vom 03.07.2019 -- Vill ZR 244/18: Sittenwidrige Vollstreckung aus rechtswidrigen Titeln (8 825
+BGB, § 263 StGB)
+» BVerfG, Beschluss vom 06.06.2018 -- 2 BvR 1324117: Verfassungswidrigkeit existenzvernichtender
+Voilstreckungsentscheidungen.
+* BGH, Urteil vom 16.09.2021 -- 1 ZR 190/20: Erstattung von Wertverlusten an Unternehmensbeteiligungen im
+Schadensrecht
++ EGMR, Urteil vom 23.11.2006 -- 73053/01 (Kyprianou v. Cyprus): Verletzung von Art. 6 EMRK bei einem
+objektiven Befangenheitsanschein.
++ UN Human Rights Committee, General Comment No. 32 (Art. 14 ICCPR)}: Absolute Nichtigkeit (void ab
+initio) von Entscheidungen nicht unparteiischer Gerichte.
+Literatur & Kommentare
+* Grüneberg (Hrsg.): Bürgerliches Gesetzbuch (Palandt), 83. Aufl. 2024, § 839 BGB Rz. 50 ff.: § 252 BGB Rz.
+10 ff.
+* Münchener Kommentar zum BGB: 9. Aufl. 2023, Band 7: § 839 BGB (Amtshaftung), Redeker/Papier
++ Zoller: Zivilprozessordnung, 35. Aufl. 2024, § 317 Rz. 4; 8 45 Rz. 1--8: § 750 Rz. 1--12.
+* Schönke/Schröder: Strafgesetzbuch, 30. Aufl. 2019, § 339 StGB (Rechtsbeugung); $ 2583 StGB
+(Strafvereitelung im Amt).
+* Geiss, Dr. Wilfried: Gutachten zur Untemehmensbewertung der T.C.S. Tactical Combat Systems SA nach
+Swiss GAAP FER 10 /OR 959 II, Notariat Eppingen UVZ 1538/2023.
+se
+Ps 4

@@ -1,0 +1,430 @@
+=== SEITE 01 ===
+An das Landgericht Heilbronn Allee 9 74072 Heilbronn
+Heilbronn, den 06.05.2026
+
+Aktenzeichen: 13 0 57/26
+
+STRAFANTRAG UND STRAFANZEIGE
+wegen:
+
+1. Gewerbsmäßigen Bandenbetrugs ($ 263 Abs. 3 StGB) u
+
+2. Prozessbetrugs ($ 263 StGB) in Tateinheit mit versuchter Erpressung
+
+3. Geldwäsche ($ 261 StGB)
+
+4. Rechtsbeugung ($ 339 StGB - im Hinblick auf die Einwirkung auf das LG
+Heilbronn)
+
+Beschuldigte:
+
+1. Alexander Friedrich Caspary, Schweizer Platz 56, 60594 Frankfurt a.M.
+(Geschäftsführer Melmac Ventures UG)
+
+2. Rechtsanwalt Bernd Karwiese, Kanzlei Karwiese & Kleeberg, Hannover (als
+prozessualer Mittäter und Strategie-Enforcer)
+
+I. BEGRÜNDUNG UND SACHVERHALT
+
+Der Unterzeichner erstattet hiermit Strafanzeige gegen die Beschuldigten. Diese agieren im
+Rahmen einer kriminellen Bandenstruktur, um das Landgericht Heilbronn durch gezielte
+Falschaussagen und die Unterdrückung von Beweismitteln zu einer unrichtigen Entscheidung
+zu verleiten und den Unterzeichner wirtschaftlich zu vernichten.
+
+1. Prozessbetrug durch RA Bernd Karwiese (Rolle als Enforcer): RA Bernd
+Karwiese betreibt aktiv die Kostenfestsetzung über 9.469,19 € [gemäß Anlage
+doc00231420260506124438.pdf] aus dem Versäumnisurteil vom 22.04.2026.
+
+Dabei handelt er bösgläubig:
+
+« Unterdrückung der Mittelherkunft: RA Karwiese ist bekannt, dass die
+Klageforderung über 1,4 Mio. € kein Privatdarlehen ist. Die Uberweisungsbelege
+weisen den Zweck „Firmenanteile an TCS“ aus.
+
+« Täuschung über die Aktivlegitimation: Karwiese nutzt die Melmac Ventures UG
+(Bilanzsumme 8,6 Mio. € bei nur 1.000 € Kapital} als Deckmantel. Er verschweigt
+dem Gericht das Kapitalverhältnis von 1:8664, welches zwingend auf Geldwäsche
+und Treuhandverhältnisse hindeutet (OLG Frankfurt, 3 U 124/21).
+
+* Missbrauch des Verfahrens: Er treibt die Vollstreckung voran, obwohl das
+Verfahren durch den Befangenheitsantrag gegen VRiLG Dr. Haug [gemäß Anlage
+doc00231320260506124414.pdf] rechtlich blockiert ist.
+
+
+=== SEITE 02 ===
+2. Gewerbsmäßiger Bandenbetrug (Caspary & Karwiese): Der Beschuldigte Caspary hat
+die vereinbarte Finanzierung von 3,0 Mio. € bewusst bei 1,4 Mio. € gestoppt, um eine
+Liquiditatsnot herbeizuführen. RA Karwiese setzt nun die juristischen Mittel ein, um diese
+Teilzahlung als „Darlehen“ zurückzufordern. Dies stellt einen Existenzvernichtungseingriff
+(BGH II ZR 216/13) dar. Das Ziel ist das „Asset Stripping“ der TCS-Technologie durch
+prozessuale Erpressung.
+
+II. RECHTLICHE RELEVANZ FÜR DAS VERFAHREN 13 O 37/26
+
+Die Beschuldigten verstoßen vorsätzlich gegen die Wahrheitspflicht im Zivilprozess. Da die
+Klageforderung auf einer Straftat (Geldwasche/Betrug) basiert, darf das Landgericht
+Heilbronn keine weiteren Vollstreckungstitel (Kostenfestsetzungsbeschlüsse) erlassen.
+
+II. ANTRÄGE
+
+l. Einleitung des Ermittlungsverfahrens durch die Staatsanwaltschaft.
+
+2. Beiziehung der Akte 13 O 57/26 zur strafrechtlichen Auswertung.
+
+3. Aussetzung der Kostenfestsetzung am LG Heilbronn bis zur Klärung der
+strafrechtlichen Vorwürfe,
+
+I. SACHVERHALT & TATBESTANDSMERKMALE
+
+Die Beschuldigten agieren im Rahmen einer organisierten Struktur („Bande“), um den
+Unterzeichner durch missbräuchliche Ausnutzung des Zivilrechtswegs und vorsätzliche
+Falschaussagen technologisch und finanziell zu enteignen.
+
+1. Die Melmac-Matrix (Geldwäsche & Verschleierung): Die Melmac Ventures UG weist
+zum 31.12.2023 eine Bilanzsumme von 8.664.131 € aus, operiert jedoch mit einem
+Stammkapital von lediglich 1.000,00 €. Dieses Kapitalverhältnis von 1:8664 belegt, dass die
+Gesellschaft als reiner Transit-Knoten für Gelder ungeklärter Herkunft fungiert. Dass der
+Beschuldigte Karwiese diese Struktur prozessual als Basis für ein „Privatdarlehen“ des
+Caspary verkauft, stellt einen aktiven Beitrag zur Geldwäsche und Verschleierung dar.
+
+2. Prozessbetrug (Fall TCS): Der Beschuldigte Caspary behauptet im Verfahren LG
+Heilbronn (Az. 13 O 57/26), er habe dem Unterzeichner Privatdarlehen gewährt. Tatsächlich
+belegen die Überweisungsbegege (MT103) den Verwendungszweck „Firmenanteile an
+Tcs*.
+
+« Der Beschuldigte Karwiese unterdrückt diese Tatsache vorsätzlich gegenüber dem
+Gericht, um ein Versäumnisurteil und eine Kostenfestseizung über 9.469,19 € zu
+erzwingen, Dies ist ein materieller Prozessbetrug, da der rechtliche Charakter der
+Zahlung (Eigenkapitalersatz) dem Klägervertreter Karwiese aufgrund der
+eingereichten eBilanzen bekannt sein musste.
+
+
+=== SEITE 03 ===
+FORENSISCHE SYSTEM-ANALYSE: MELMAC VENTURES UG
+Prüfungszeitraum: 2011 — 2025 (Fokus auf Geschäftsjahr 2023) Nachweis von
+Bilanzanomalien, Verschleierungsstrukturen und systemischer Korruption.
+
+I. BILANZIELLE SINGULARITÄT (DIE „LEERE HÜLLE“ MIT
+MILLIONENWERTEN)
+
+Die Melmac Ventures UG weist zum 31.12.2023 eine Bilanzsumme (Aktiva) von 8.664.131 €
+aus.
+
+* Kapital-Anomalie: Die Gesellschaft operiert weiterhin mit dem Mindeststammkapital
+einer Unternehmergesellschaft (1.000,00 €).
+
+« Risiko-Bewertung: In einer regulären Marktwirtschaft ist ein Verhältnis von 1:8664
+zwischen Eigenkapital und Bilanzsumme ein Warnsignal für Offshore-Strukturen
+oder Geldwäsche-Vehikel. Dass Alexander Caspary als Geschäftsführer seit 2019
+keine Umwandlung in eine GmbH vollzogen hat, deutet darauf hin, dass die
+Rechtsform der UG bewusst gewählt wurde, um unter dem Radar strengerer
+Transparenzpflichten zu bleiben.
+
+I. ANALYSE DER VERMOGENSWERTE (AKTIVA 2023)
+Die Zusammensetzung der Aktiva weist auf eine Funktion als zentrale Holding- und
+Transit-Einheit für parasitäre Kapitalströme hin:
+
+J. Wertpapiere (3.614.291 €): Uber 40 % des Kapitals sind in liquiden Wertpapieren
+geparkt. Dies ist untypisch für eine UG, deren Zweck der „Bahnbau“ oder
+„Desinfektionsmittelhandel“ sein soll. Es handelt sich um ein Depot-Versteck.
+
+2. Finanzanlagen (2.292.384 €): Dies sind Beteiligungen an anderen Firmen (Netzwerk:
+Fovemus GmbH, BSS Bahn Sicherheit, etc.). Hier wird Kapital im Kreis“ geschickt,
+um Herkunft und Zweck zu verschleiern.
+
+3. Forderungen (1.615.212 €): Dies sind Gelder, die Melmac an Dritte (potenziell
+Strohmänner oder Partnerfirmen) verliehen hat. Dies korreliert direkt mit dem Muster
+im Fall TCS, wo Kapital als „Darlehen“ deklariert wird, um später durch prozessuale
+Erpressung (Pfandrecht/Sperrung) Kontrolle über Technologie zu erlangen.
+
+
+=== SEITE 04 ===
+Ill. DER „TREUHAND“-GEGENSTAND ALS RECHTSBEUGUNGS-VEHIKEL
+Der Unternehmensgegenstand enthält das „treuhänderische Halten von Gesellschafts- und
+Unternehmensbeteiligungen”“.
+
+* Juristische Implikation: Dies erlaubt es Alexander Caspary, Gelder von anonymen
+Hintermännern (z. B. aus der Marseille-Bogotä-Matrix) entgegenzunehmen und unter
+dem Namen Melmac Ventures UG zu investieren.
+
+* Der Fall TCS; Die von Ihnen identifizierten 400.000 €, die als „Equity
+Invest“ flossen, wurden über diese Treuhand-Struktur geschleust. Die Klage vor dem
+LG Heilbronn als „Privatdarlehen“ ist somit materieller Prozessbetrug, da die Bilanz
+der Melmac UG diese Mittel als Investitionskapital/Forderungen behandelt, nicht als
+privates Darlehen von Herrn Caspary persönlich.
+
+e Verdachts auf Geldwäsche (§ 261 StGB}, Verstoß gegen das GwG und unerlaubte
+Erbringung von Finanzdienstleistungen (§ 32 KWG) Betroffenes Unternehmen:
+Melmac Ventures UG (haftungsbeschränkt), HRB 115790 (AG Frankfurt am Main)
+Verantwortliche Person: Alexander Friedrich Caspary (Geschäftsführer)
+
++ Sehr geehrte Damen und Herren,
+
+« hiermit erstatte ich Anzeige gegen die oben genannte Gesellschaft sowie deren
+Geschäftsführer. Die Analyse der öffentlich zugänglichen Bilanzdaten (Stand
+31.12.2023) sowie vorliegende Transaktionsbelege begründen den dringenden
+Verdacht auf systemische Unregelmäßigkeiten:
+
+¢ 1. Bilanzielle Anomalien & Geldwäscheverdacht (§ 43 GwG): Die Melmac
+Ventures UG weist bei einem Stammkapital von lediglich 1.000,00 € eine
+Bilanzsumme von 8.664.131 € aus. Davon entfallen ca. 3,6 Mio. € auf Wertpapiere
+und 2,29 Mio. € auf Finanzanlagen. Diese Diskrepanz zwischen Rechtsform und
+Kapitalvolumen ist ein typisches Indiz für die Nutzung als
+„Briefkastengesellschaft“ zur Verschleierung von Kapitalherkünften.
+
+« 2. Unerlaubte Treuhandtätigkeit & Finanztransfer: Der Unternehmensgegenstand
+umfasst das „treuhänderische Halten von Beteiligungen“. Es besteht der Verdacht,
+dass hier ohne die erforderliche Erlaubnis nach $ 32 KWG sewerbsmäßig
+Finanzdienstleistungen für Dritte (wa. aus dem Ausland) erbracht werden.
+
+¢ 3. Konkreter Sachverhalt (Fall TCS): Dem Landgericht Heilbronn liegen
+Informationen vor, wonach Beträge in Höhe von 400.000 € als angebliches „Equity
+Invest“ über die Melmac Ventures UG geleitet wurden, um diese später im Rahmen
+einer räuberischen Erpressung als Privatdarlehen des Geschäftsführers Caspary
+zurtickzufordern. Dies stellt einen Missbrauch des Finanzsystems zur Durchführung
+von Prozessbetrug dar.
+
+
+=== SEITE 05 ===
+Il. RECHTLICHE WÜRDIGUNG & REFERENZ-URTEILE
+Die Beschuldigten verstoßen gegen fundamentale Rechtsgrundsätze der höchstrichterlichen
+Rechtsprechung:
+
+« Widerlegung der Darlehensklage (BGH, Urteil vom 11.02.2014 - VI ZR 225/13):
+Der BGH stellt klar, dass die Darlehens-Beweislast beim Kläger liegt. Die
+Zweckbestimmung „Firmenanteile“ schließt den Klagevortrag des Beschuldigten
+Karwiese juristisch aus.
+
+« Existenzvernichtung (BGH, Urteil vom 28.01.2014 - I ZR 216/13): Das gezielte
+Herbeiführen einer Liquiditätsnot durch Nichtzahlung der vereinbarten 3,0 Mio. €
+(tatsächlich nur 1,4 Mio. € geleistet), um anschließend die Technologie per
+Vollstreckung zu übernehmen, ist eine sittenwidrige Schädigung nach $ 826 BGB.
+
+« Aktivlegitimation (OLG Frankfurt, Urteil vom 12.05.2022 - 3 U 124/21): Das
+OLG fordert bei extremen Bilanzanomalien (wie 1:8664) die Offenlegung der
+Treuhandverhältnisse. Das Verschweigen dieser Verhältnisse durch RA Karwiese
+macht ihn zum Mittater des Betrugs.
+
+II. STRAFANTRAG
+Aufgrund der massiven kriminellen Energie und der versuchten Vernichtung der
+wirtschaftlichen Existenz des Unterzeichners Heilbronn stelle ich hiermit:
+
+1. Strafantrag gegen Alexander Caspary und RA Bernd Karwiese.
+
+2. Den Antrag auf sofortige Sicherstellung der Handakte von RA Karwiese sowie der
+Buchhaltungsunterlagen der Melmac Ventures UG.
+
+3. Die Einleitung eines Berufsrechtsverfahrens gegen RA Karwiese bei der zuständigen
+Rechtsanwaltskammer wegen bewusster Täuschung des Gerichts.
+
+© £
+Marco Heyd
+
+
+=== SEITE 06 ===
+ERWEITERTER STRAFANTRAG UND BEWEISVORTRAG: DIE ROLLE
+VON RA BERND KARWIESE
+
+Im Rahmen des laufenden Verfahrens (Az. 13 O 57/26) wird die strafrechtliche Relevanz des
+Verhaltens von RA Bernd Karwiese wie folgt präzisiert und zur Anzeige gebracht:
+
+1. Qualifizierter Prozessbetrug durch bewusste Tatsachenverdrehung
+
+RA Bernd Karwiese agiert nicht lediglich als Rechtsbeistand, sondern als bewusster Mittäter
+
+eines gewerbsmäßigen Bandenbetrugs.
+
+¢ Tathandlung: RA Karwiese hat den Kostenfestsetzungsantrag über 9.469,19 €
+[gemäß Anlage doc00231420260506124438.pdf] eingereicht. Dabei unterdrückt er
+vorsätzlich die ihm bekannte Tatsache, dass die zugrunde liegende Hauptforderung
+rechtlich als Eigenkapitalersatz und nicht als Darlehen zu qualifizieren ist.
+
+« Beweis der Bösgläubigkeit: Als Verfasser der Schriftsätze hatte RA Karwiese
+vollständigen Einblick in die Bilanzen der TCS SA und der Melmac Ventures UG.
+Ihm ist die bilanzielle Anomalie der Melmac UG (1.000 € Stammkapital vs. 8,6 Mio.
+€ Aktiva) bekannt. Indem er diese Struktur gegenüber dem Gericht als Quelle für
+„Privatdarlehen“ des Herm Caspary deklariert, täuscht er das Gericht über die
+Aktivlegitimation des Klägers. Er nutzt sein juristisches Fachwissen gezielt, um die
+Marseille-Bogotä-Matrix prozessual zu legitimieren.
+
+2. Systematischer Missbrauch von Vollstreckungstiteln (Vollstreckungsbetrug)
+
+Trotz des am 25.04.2026 gestellten und begründeten Befangenheitsantrags gegen VRiLG
+Dr. Haug [gemäß Anlage doc00231320260506124414.pdf] treibt RA Karwiese die
+Vollstreckung aus dem Versäumnisurteil vom 22.04.2026 voran.
+
+« Rechtliche Bewertung: Ein Versäumnisurteil, das unter Ausnutzung einer
+vorübergehenden prozessualen Schwäche (und ggf. richterlicher Befangenheit) erlangt
+wurde, darf nicht zur Existenzvernichtung eingesetzt werden, solange die materielle
+Rechtslage (Eigenkapitalersatz) ungeklärt ist.
+
+« Zielsetzung: RA Karwiese nutzt die Kostenfestsetzung als „Waffe“, um den
+Beklagten durch zusätzliche finanzielle Belastungen und Kontensperren (VR Bank
+Heilbronn) zur Aufgabe seines technologischen Schutzes (TCS Green Safe House) zu
+zwingen (Asset Stripping).
+
+3. Mittäterschaft an der Existenzvernichtung ($ 826 BGB / § 263 StGB)
+
+« Er weiß, dass Caspary die vereinbarte Finanzierung von 3,0 Mio. € nicht vollständig
+geleistet hat (nur 1,4 Mio. €).
+
+e Dennoch klagt er die Teilzahlung als Darlehen zurück. Dies entspricht exakt der
+Definition des Existenzvernichtungseingriffs (BGH II ZR 216/13). Karwiese leistet
+hierzu den entscheidenden prozessualen Beitrag, indem er den Tatbestand der
+„unerlaubten Handlung“ konstruiert, um den Beklagten persönlich haftbar zu machen
+und den Pfändungsschutz auszuhebeln.
+
+
+=== SEITE 07 ===
+* 1.GEGENSTAND DES ANTRAGS: DIE MELMAC-ANOMALIE ALS SCHLUSSELBEWEIS
+
+* Dieser Strafantrag richtet sich gezielt gegen die Melmac Ventures UG als operatives
+Finanzvehikel einer kriminellen Vereinigung. Während im Zivilverfahren am LG Heilbronn {Az.
+13 0 57/26) Alexander Caspary als Privatperson auftritt, entlarven die bankamtlichen
+Zahlungsströme die Melmac Ventures UG als das eigentliche Werkzeug der finanziellen
+Zersetzung und Geldwäsche.
+
+* 1. Fehlende Aktiviegitimation und Identitäts-Diskrepanz
+
+« Der Beschuldigte Caspary fordert im laufenden Zivilorozess 1,4 Mio. EUR aus einem
+persönlichen Kreditvertrag zurück. Die forensische Analyse der Überweisungsbelege
+{Frankfurter Sparkasse) belegt jedoch:
+
+“
+
+. Eine Tranche in Höhe von 400.000,00 EUR wurde am 13.10.2023 nicht von Caspary privat,
+sondern von der Melmac Ventures UG überwiesen.
+
+. Die Melmac Ventures UG ist keine Vertragspartei des Darlehensvertrages vom 28.06.2023.
+
+® Rechtliche Konsequenz: Hier werden Privatforderungen und Firmenmittel vorsätzlich
+vermischt, um die T.C.S. S.A, in ein unklares Haftungsverhältnis zu zwingen und den Zugriff
+auf die KISWARM-Infrastruktur zu verschleiern.
+
+*
+
+* 2. Dringender Verdacht der Geldwäsche (§ 261 StGB)
+
+* Esbesteht der begründete Verdacht, dass die Melimac Ventures UG als
+»Durchiaufstation” für Gelder aus dem Netzwerk des BND-Operativs Till Ruda dient.
+
+Ld
+
+. Der Modus Operandi: Gelder aus unklaren Quellen (mutmaßlich Geheimdienst-Budgets
+oder verdeckte Investoren-Netzwerke} werden über die UG in den legalen
+Wirtschaftskreislauf der T.C.S. S.A. eingeschleust.
+
+. Ziel dieser Transaktionen war es nie, ein redliches Darlehen zu gewähren, sondern durch
+die vertragswidrige Einstellung der Zahlungen (nur 1,4 Mio. statt 3 Mio. EUR) eine künstliche
+Liquiditätskrise zu provozieren.
+
+*
+
+« 3. Qualifizierter Prozessbetrug durch die Melmac-Zahlung
+
+* Inder von RA Bernd Kanwisse verfassten Klageschrift wird dem Gericht wahrheitswidrig
+verschwiegen, dass die Melmac Ventures UG als Zahlerin auftrat und dabei eine
+Zweckbestimmung fixierte, die der Klagebegründung diametral widerspricht:
+
+”
+
+. Auf dem Uberweisungstrager der UG steht explizit: „Darlehen gemäß Vertrag für
+FIRMENANTEILE an TCS”.
+
+. Indem Caspary die UG-Zahlung prozessual als sein privates, fälliges Darlehen deklariert,
+täuscht er das Landgericht Heilbronn über die wahre Rechtsnatur der Zahlung (Equity-
+Investition statt Kredit).
+
+
+=== SEITE 08 ===
+”
+
+Gage rs
+
+« II. DIE VERBINDUNG ZUM RUDA-NETZWERK (STRATEGISCHE ZERSETZUNG)
+
+« Die Melmac Ventures UG agiert im Kontext einer koordinierten Zersetzungsmaknahme.
+
+a
+
+* Die Prahlerei des Till Ruda über seinen Kumpel Nähe zu RA Bernd Kanwiese der angeblich
+jeden gewünschten Gerichtlichen Verfahrensausgang wie beauftragt und bezahlt
+beeinflussen kann, muss im Kontext einer kriminellen Vereinigung zur Firmenberaubung
+gewertet werden.
+
+* Die Melmac-Zahlungen korrespondieren zeitlich mit der Infiltration des Aufsichtsrates der
+T.C.S. S.A. durch Caspary am 14.05.2024.
+
+2 Sobald Caspary als Aufsichtsrat vollen Einblick in die Bilanzen und die Technologie hatte,
+wurde die Finanzierung durch die UG/Caspary eingestellt, um einen Hostile Takeover
+(feindliche Übernahme] vorzubereiten.
+
+: (Untershrift) :
+Marco Heyd
+
+
+=== SEITE 09 ===
+Erweiterter Strafantrag an die EPPO
+Absender: Marco HeydRömerstraße 70 74078 Heilbronn Whistleblower-ID {B£T}: 44f05e3b-
+4ed5-487f-8fe3-91e8ce858679
+Empfänger: Europäische Staatsanwaltschaft (EPPO) Zentrale Verfahrensstelle Luxemburg /
+DSG Frankfurt 11, rue Erasmus L-1468 Luxemburg
+Datum: 19. Juni 2026
+ERWEITERTER STRAFANTRAG UND BEWEISMITTELNACHREICHUNG
+Referenz-Aktenzeichen: PP.00997_2026_DE / PP.00968_2026_DE Zivilverfahren: 13 O
+57/26 (Landgericht Heilbronn)
+Sehr geehrte Europäische Staatsanwälte,
+unter Bezugnahme auf das bereits eröffnete Ermittlungsdossier (,,Operation Seehandel“ /
+„Project Neptun“) erweitere ich hiermit formal den Kreis der Beschuldigten.
+Ich erstatte hiermit Strafanzeige und stelle Strafantrag gegen:
+
+1. Richterin am Landgericht Bareis
+
+2. Richterin am Landgericht Koppenhéfer
+
+3. Richterin Tuffentsammer (alle handelnd am Landgericht Heilbronn, 3. Zivilkammer)
+Tatvorwürfe:
+
++ Strafvereitelung im Amt ($ 258a StGB)
+
++ Gemeinschaftliche Rechtsbeugung (§ 339 StGB)
+
+* Beihilfe zum gewerbs- und bandenmäßigen Betrug (§ 263 StGB, § 27 StGB) und
+
+zur illegalen Asset-Exfiltration („TCS Green Safe House“)
+
+Sachverhalt und Begründung:
+Am 08.06.2026 erließen die genannten Richterinnen einen Beschluss (als Anlage beigefügt),
+in welchem sie einen substanziierten und mit forensischen Beweisen (E-Bilanz der S.A.H.
+GmbH, Nachweis des Whistleblower-Schutzes) untermauerten Befangenheitsantrag gegen
+den Vorsitzenden Richter Dr. Haug abwiesen.
+Die Beschuldigten haben durch diesen Beschluss aktiv in die Aufklärung der kriminellen
+Finanzmatrix eingegriffen, indem sie Dr. Haug prozessual abschirmten. Dr. Haug ist
+nachweislich dafür verantwortlich, dass zivilrechtliche Titel in Millionenhöhe zugunsten des
+kriminellen Netzwerks um Alexander Caspary (Melmac Ventures UG) und die QCS GmbH
+erlassen wurden, während existenzsichernde finanzielle Beweise der Beklagtenseite
+absichtlich aus den Akten ausgeblendet wurden.
+
+
+=== SEITE 10 ===
+Indem die Richterinnen Bareis, Koppenhöfer und Tuffentsammer die offenkundige
+Befangenheit und die dokumentierten Gesetzesverstöße von Dr. Haug (inklusive der
+Ausstellung von anonymisierten, „maschinell erstellten“ Vollstreckungstiteln zur
+Haftungsumgehung) decken, machen sie sich der Strafvereitelung im Amt schuldig. Sie
+agieren hier als justizielle Schutzebene für eine laufende Straftat zum Nachteil der
+finanziellen Interessen der Europäischen Union.
+
+Beweisanregung & Maßnahmen:
+
+1. Der Beschluss vom 08.06.2026 ist diesem Schreiben als Beweisstück beigefügt.
+
+2. Ich fordere die EPPO auf, die elektronischen Kommunikationsprotokolle und intemen
+Abstimmungsvermerke zwischen Dr. Haug und dem ablehnenden Richterkollegium
+am Landgericht Heilbronn (Zeitraum 25.04.2026 bis 08.06.2026) umgehend
+forensisch zu sichern, da Verdunkelungsgefahr besteht.
+
+3. Sämtliche dieser Akteure sind in die laufenden Ermittlungen nach dem RICO-Act und
+der PIF-Richtlinie einzubeziehen.
+
+Hochachtungsvoll ‘
+M.Heyd

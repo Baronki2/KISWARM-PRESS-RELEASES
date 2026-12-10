@@ -1,0 +1,339 @@
+=== SEITE 01 ===
+INTERNATIONAL DIPLOMATIC & JUDICIAL BRIEFING DOSSIER
+
+Higher Regional Court (OLG) Stuttgart 6th Civil Senate & Breach of Constitutional Principles
+
+Target Recipients: Supreme Court of Israel (Bagatz) & Supreme Court of the United States (SCOTUS) Date: October 10, 2026
+1. EXECUTIVE SUMMARY & SYSTEMIC ANALYSIS
+EEE
+Comprehensive Juridical Analysis for International Tribunals: This legal science dossier provides an exhaustive
+deconstruction of procedural self-empowerment, intentional constitutional violations, and judicial bad faith committed
+by the 6th Civil Senate of the Higher Regional Court (Oberlandesgericht - OLG) Stuttgart—comprising Presiding
+Judge VRIOLG Dr. Oliver Mosthaf, Judge RiOLG Jochen Kapp, and Judge Ri'inLG Dr. Caroline Rucireto—in the
+litigation complex dockets Az. 6 U 59/26, Az. 6 W 25/26, and Az. 6 W 32/26 (transferred to 8th Senate as 8 W
+343/26), in direct collusion with execution orders issued by the Regional Court (LG) Heilbronn (Az. 1 3 O 57/26).
+CORE JURIDICAL FINDINGS FOR SCOTUS & BAGATZ REVIEW:
+1. Unlawful Self-Decision (Nemo ludex In Causa Sua): challenged OLG Stuttgart judges personally signed the
+rejection of recusal motions against themselves on Sept 9, 2026 (qES elDAS audit log of Sept 10, 2026), violating
+Art. 101(1) Sentence 2 German Basic Law (GG).
+2. Pretextual Falsification of Representation: OLG Stuttgart falsely claimed ‘missing legal representation’ to
+dismiss appeals, directly contradicting the court's own written confirmation dated July 16, 2026 (Gz. 178/26 F20 kf)
+establishing RAe Fichter & Kollegen as attorney of record.
+3. Procedural Shell Game: Artificial fragmentation of case dockets (6 W 32/26 sent to 8th Senate on Sept 4, 2026,
+while 6 W 25/26 was self-decided on Sept 9, 2026) to evade Section 47 ZPO statutory stay requirements.
+4. Execution of Uncertified Orders: LG Heilbronn issued a 33,223.19 EUR cost order without a signed executable
+default judgment during pending recusal proceedings.
+5. Constitutional Interception at BVerfG: Federal Constitutional Court Registry staff (Krause-Reul / Ehrler)
+admitted in writing on Oct 1, 2026 (AR 6768/26) that emergency $ 32 BVerfGG stay petitions were intentionally
+withheld from Constitutional Justices.
+Systemic Breakdown of Rule-of-Law Guarantees: The findings compiled in this dossier establish that the German
+judiciary has developed structural self-protection mechanisms that operate outside constitutional boundaries. By
+weaponizing procedural formalism (Formular-Despotismus), court officials effectively deny the fundamental right to a
+lawful judge (Art. 101(1) GG), the right to be heard (Art. 103(1) GG), and effective judicial remedy (Art. 19(4) GG),
+resulting in criminal perversion of justice (§ 339 StGB) and retaliatory measures against an officially registered federal
+whistleblower (BfJ-ID: 44f05e3b-4ed5-4877-8fe3-91 e8ce858679).
+
+Whistleblower Registration ID: 44f05e3b-4ed5-487f-8fe3-9 128c28538679 | Bundestag Petition 210581 Page 1 of 10
+
+
+=== SEITE 02 ===
+INTERNATIONAL DIPLOMATIC & JUDICIAL BRIEFING DOSSIER
+Higher Regional Court (OLG) Stuttgart 6th Civil Senate & Breach of Constitutional Principles
+Target Recipients: Supreme Court of Israel (Bagatz) & Supreme Court of the United States (SCOTUS) Date: October 10, 2026
+2. CONSTITUTIONAL ANALYSIS OF SELF-EMPOWERMENT (SECTION 45 ZPO
+& ART. 101 GG)
+SSS
+The Fundamental Rule: Nemo ludex in Causa Sua: Section 45(1) of the German Code of Civil Procedure (ZPO)
+explicitly mandates that a recusal motion filed against a judge must be decided by the court to which the judge
+belongs, without the participation of the challenged judge. This statutory prohibition operationalizes the core
+constitutional guarantee of the Lawful Judge under Article 101(1) Sentence 2 of the German Basic Law (Grundgesetz
+- GG) and Article 2(1) of the Constitution of Baden-Württemberg (LV BW).
+Cryptographic Audit Proof of Personal Signature (Sept 9 / 10, 2026): The elDAS-compliant Qualified Electronic
+Signature (qES) transfer audit trail dated September 10, 2026, provides unalterable technical proof of personal
+signature by the challenged judges. On September 9, 2026, Presiding Judge VRIOLG Dr. Oliver Mosthaf (signed at
+11:23 AM) and Judge RiOLG Jochen Kapp (signed at 11:16 AM) personally executed the judicial decree in docket
+Az. 6 W 25/26, dismissing the immediate recusal complaint directed against themselves.
+RiOLG Jochen Kapp (6th qES Signature on Decree 6 Breach of § 45(1) ZPO &
+09.09.2026 11:16 Senate) W 25/26 Art. 101 GG
+VRIOLG Dr. Oliver Mosthaf qES Signature on Decree 6 Breach of § 45(1) ZPO &
+09.09.2026 11:23 (6th Senate) W 25/26 Art. 101 GG
+Cryptographic elDAS Audit Unalterable Evidentiary
+10.09.2026 08:45 Court Registry OLG Stuttgart Log Generation Anchor
+Jurisprudence of the Federal Constitutional Court (BVerfG 1 BvR 2853/11): The Federal Constitutional Court
+has consistently held that challenged judges may only participate in decisions regarding recusal motions under
+extremely narrow exceptions—namely, when the motion is manifestly abusive, completely unsubstantiated, or
+improper on its face. However, as established in BVerfG, Order of March 11, 2013 - 1 BvR 2853/11, if the recusal
+motion raises substantive procedural or legal arguments, any self-decision by the challenged judges constitutes an
+arbitrary, unconstitutional usurpation of authority that strips the litigant of their lawful judge.
+Jurisprudence of the State Constitutional Court (VerfGH BW 1 VB 65/17): The Constitutional Court of
+Baden-Wiurttemberg reaffirmed in its Landmark Judgment of September 23, 2019 (7 VB 65/17) that whenever judges
+decide in their own cause beyond mere formal defects, the resulting decree is fundamentally void for constitutional
+defect. This statutory defect propagates to all downstream decisions, rendering the entire judicial chain
+constitutionally defective (BFH, Order of Oct 16, 2019 — X B 99/19).
+Whistleblower Registration ID: 44f05e3b-4ed5-4871-8fe3-91e8ce8538679 | Bundestag Petition 210581 Page 2 of 10
+ra . >
+BIST FAN
+4 Ei MIT
+er
+
+
+=== SEITE 03 ===
+INTERNATIONAL DIPLOMATIC & JUDICIAL BRIEFING DOSSIER
+Higher Regional Court (OLG) Stuttgart 6th Civil Senate & Breach of Constitutional Principles
+Target Recipients: Supreme Court of Israel (Bagatz) & Supreme Court of the United States (SCOTUS) Date: October 10, 2026
+3. EVIDENTIARY PROOF OF PRETEXTUAL DISMISSAL & RIGHT TO BE HEARD
+(ART. 103 GG)
+TE
+The Pretextual Construct of 'Missing Legal Representation’: To justify the summary dismissal of the recusal
+complaint in Decree 6 W 25/26 dated September 9, 2026, the 6th Civil Senate asserted that the complaint was
+inadmissible due to a lack of proper legal representation by an attorney admitted to the bar (§ 78(1), § 569(3) No. 1
+ZPO). This rationale was a deliberate, fraudulent construct designed to evade substantive review.
+Refutation by Official Court Confirmation (July 16, 2026 - Gz. 178/26 F20 kf): The claim of 'missing legal
+representation’ is conclusively refuted by official written court records. On July 16, 2026, the OLG Stuttgart issuing
+Office issued formal written confirmation under reference Gz. 178/26 F20 kf, explicitly acknowledging that the law firm
+Rechtsanwälte Fichter & Kollegen had been properly appointed as attorney of record for the appellant in docket
+Az. 6 W 25/26.
+Issuing Authority &
+Document / Reference Date Documented Content Juridical Significance
+Written Court Official confirmation of attorney | Conclusive proof of valid
+Confirmation OLG Stuttgart appointment: RAe Fichter & legal representation in court
+Gz. 178/26 F20 kf July 16, 2026 Kollegen for 6 W 25/26 file
+Lists RAe Fichter & Kollegen in Court's own header refutes
+Official Decree Rubrum OLG Stuttgart Sth Senate the formal header as attorney its reasoning in the body
+Az. 6 W 25/26 Sept 9, 2026 of record text
+Claims appeal is inadmissible Deliberate judicial
+Dismissal Decree Text Dr. Mosthaf & Kapp due to ‘lack of attorney falsification to fabricate
+Az. 6 W 25/26 Sept 9. 2026 representation’ inadmissibility
+Violation of Article 103(1) Basic Law (Right to be Heard): By knowingly ignoring its own written confirmation of
+attorney appointment and listing RAe Fichter & Kollegen in the formal decree header while asserting in the body text
+that no attorney was appointed, the 6th Civil Senate committed an egregious breach of Article 103(1) GG. Fabricating
+procedural non-compliance to block access to court constitutes arbitrary denial of legal protection.
+2
+rs & j ;
+
+
+=== SEITE 04 ===
+INTERNATIONAL DIPLOMATIC & JUDICIAL BRIEFING DOSSIER
+
+Higher Regional Court (OLG) Stuttgart 6th Civil Senate & Breach of Constitutional Principles
+
+Target Recipients: Supreme Court of Israel (Bagatz) & Supreme Court of the United States (SCOTUS) Date: October 10, 2026
+4. THE PROCEDURAL SHELL GAME & REGIONAL COURT HEILBRONN
+COLLUSION
+RS
+Artificial Docket Fragmentation ('Hütchenspiel der Aktenzeichen‘): To prevent statutory stay protections under
+Section 47 ZPO from blocking execution measures, the 6th Civil Senate executed a coordinated docket splitting
+maneuver. On September 4, 2026, the cost complaint (6 W 32/26) was split off and transferred to the 8th Civil Senate
+(re-docketed as 8 W 343/26) under the guise of specialized jurisdiction.
+Violation of Section 47 ZPO: Section 47 ZPO strictly mandates that while a recusal motion is pending, challenged
+judges may only execute unsubstitutable urgent procedural acts. By proceeding to decide the recusal complaint (6 W
+25/26) on September 9, 2026, while transferring the cost complaint to another senate, the judges artificially severed
+the unified dispute to allow execution measures to proceed unimpeded.
+Collusion with LG Heilbronn (Az. 1 3 O 57/26): In parallel, Judicial Officer (Rechtspflegerin) Wurst at the Regional
+Court Heilbronn issued a cost execution order against the appellant over 33,223.19 EUR on August 27, 2026. This
+order was issued without an executable, signed default judgment and falsely asserted that the underlying decision of
+April 22, 2026, had achieved statutory finality, despite active pending appeals.
+Dogmatic Misqualification of Emergency Applications (§§ 719, 707 ZPO): When the appellant filed an
+emergency stay application under Sections 719, 707 ZPO to prevent execution, the 6th Civil Senate
+summary-rejected the application on May 22, 2026 (Az. 6 U 59/26) by mischaracterizing it as an ‘inadmissible
+appeal.’ This misqualification intentionally stripped the appellant of interim protection, violating Article 19(4) GG.
+
+
+=== SEITE 05 ===
+INTERNATIONAL DIPLOMATIC & JUDICIAL BRIEFING DOSSIER
+
+Higher Regional Court (OLG) Stuttgart 6th Civil Senate & Breach of Constitutional Principles
+
+Target Recipients: Supreme Court of Israel (Bagatz) & Supreme Court of the United States (SCOTUS) Date: October 10, 2026
+5. CONSTITUTIONAL INTERCEPTION AT THE FEDERAL CONSTITUTIONAL
+COURT (AR 6768/26)
+SSS
+Administrative Trap of the General Register (Section 35b(7) BVerfGG): When the appellant escalated these
+lower-court violations to the Federal Constitutional Court (Bundesverfassungsgericht - BVerfG) on Sept 25/27, Oct 3,
+Oct 5, and Oct 6, 2026, requesting an emergency stay of execution under Section 32 BVerfGG, the filings were
+intercepted by registry civil servants.
+Written Admission of Judicial Withholding (Letter AR 6768/26 dated Oct 1, 2026): In an official letter issued
+under docket AR 6768/26, Registry Official Regierungsdirektorin Krause-Reul and staff member Ehrler explicitly
+admitted in writing that the constitutional complaint and Section 32 BVerfGG emergency stay application were
+intentionally withheld from Constitutional Justices:
+EXPLICIT ADMISSION IN BVERFG LETTER AR 6768/26 (OCTOBER 1, 2026):
+„Daher ist davon abgesehen worden, eine richterliche Entscheidung herbeizuführen.“
+("Therefore, bringing about a judicial decision has been refrained from.")
+Consequence: Non-judicial registry employees made an administrative determination of inadmissibility, withholding
+the emergency stay application from Constitutional Judges and placing the filing in the General Register (Allgemeines
+Register), where filings are automatically destroyed after 5 years under Section 35b(7) BVerfGG without ever
+receiving judicial review.
+Usurpation of Judicial Functions by Administrative Staff: Civil servants in court registries possess no statutory
+authority under the BVerfG Act (BVerfGG) or the German Basic Law to evaluate the legal merits or admissibility of
+constitutional complaints or Section 32 BVerfGG emergency petitions. Preventing emergency stay applications from
+reaching judges when a litigant faces imminent state-enforced insolvency constitutes a direct breach of the Lawful
+Judge guarantee (Art. 101(1) GG) and Effective Protection (Art. 19(4) GG).
+
+
+=== SEITE 06 ===
+INTERNATIONAL DIPLOMATIC & JUDICIAL BRIEFING DOSSIER
+
+Higher Regional Court (OLG) Stuttgart 6th Civil Senate & Breach of Constitutional Principles
+
+Target Recipients: Supreme Court of Israel (Bagatz) & Supreme Court of the United States (SCOTUS) Date: October 10, 2026
+6. CRIMINAL LAW SUBSUMPTION & STATE LIABILITY FOR
+BADEN-WURTTEMBERG
+SS
+Perversion of Justice (§ 339 StGB) under BGH Benchmark Judgment 2 StR 54/24: Under Section 339 of the
+German Criminal Code (StGB), a judge or public official who systematically perverts the law in rendering a legal
+decision commits a grave felony punishable by up to 5 years imprisonment. In its landmark judgment of November
+20, 2024 (BGH 2 StR 54/24), the Federal Court of Justice established that whenever judicial officers systematically
+disregard elementary procedural safeguards—such as deciding in their own recusal proceedings or fabricating
+procedural defects—the offense of Perversion of Justice is fully satisfied.
+
+Obstruction of Prosecution in Office (§ 258a StGB) under BGH 1 StR 165/19: Public prosecutors who
+intentionally fail to investigate judicial crimes or dismiss valid complaints against judges engage in Obstruction of
+Prosecution in Office under Section 258a StGB (BGH, Judgment of Dec 22, 2020 - 1 StR 165/19). The public
+prosecutors at StA Heilbronn (Az. 257 Js 31024/26) and GenStA Stuttgart have engaged in systematic dismissals to
+shield OLG Stuttgart judges from criminal accountability.
+
+Betrayal of Client Interests / Dual-Role Abuse (§ 356 StGB): In the pending administrative proceedings before VG
+Stuttgart (Az. 1 K 10488/26), representatives of the Senior Public Prosecutor's Office (GenStA) Stuttgart act as civil
+defense counsel for the State of Baden-Württemberg while simultaneously exercising prosecutorial power to
+suppress criminal complaints filed against the involved judges. This dual-role representation constitutes Betrayal of
+Client Interests under Section 356 SiGB.
+
+Breach of EU Whistleblower Directive 2019/1937 & Section 36 HinSchG: The applicant is an officially registered
+whistleblower with the German Federal Office of Justice (BfJ Registration ID:
+44f05e3b-4ed5-487f-8fe3-91e8ce858679; Bundestag Petition 210581). Enforcing financial execution orders against
+a registered whistleblower during active corruption disclosures triggers the statutory presumption of illegal retaliation
+under Section 36 HinSchG and EU Directive 2019/1937, establishing state liability for Baden-Württemberg (§ 839
+BGB / Art. 34 GG).
+
+a
+P Fi ,
+
+
+=== SEITE 07 ===
+INTERNATIONAL DIPLOMATIC & JUDICIAL BRIEFING DOSSIER
+Higher Regional Court (OLG) Stuttgart 6th Civil Senate & Breach of Constitutional Principles
+Target Recipients: Supreme Court of Israel (Bagatz) & Supreme Court of the United States (SCOTUS) Date: October 10, 2026
+7. MATRIX OF INSTITUTIONAL COVER-UP & EXHAUSTION OF REMEDIES
+SSS
+Proof of Complete Domestic Failure: To satisfy the jurisdictional prerequisites for international triounal intervention
+under ICCPR Article 14 and universal jurisdiction principles, the table below documents that every domestic German
+oversight body has been formally notified and has refused to investigate or intervene, establishing that domestic
+remedies are completely exhausted, ineffective, and illusory.
+Specific Misconduct
+Domestic Authority Filing Date & Docket | Disclosed Official Response / Cover-Up
+Judicial corruption, recusal
+Bundestag Legal Affairs Petition Reg. 210581 fraud, and BVerfG registry Refused committee inquiry:
+Committee Sept / Oct 2026 sabotage suppressed petition processing
+Failure of supervisory oversight
+Federal Ministry of Direct Notice and breach of HinSchG Refused to exercise supervisory
+Justice (BMJ) Sept / Oct 2026 Whistleblower laws power or order investigation
+Judicial impeachment motion Refused to initiate
+Baden-Württemberg Landtag Complaint under Art. 98 GG against OLG parliamentary judicial
+State Parliament Sept 2026 judges impeachment
+Dual-role representation (§ 356 Active civil defense of state
+Senior Prosecutor Az. 1 K 10488/26 StGB) and suppression of while blocking criminal
+(GenStA) Stuttgart Sept / Oct 2026 complaints investigations
+Perversion of justice (§ 339 Summary dismissal decree of
+Public Prosecutor (StA) Az. 257 Js 31024/26 StGB) by LG Heilbronn & OLG Sept4, 2026, defying BGH 2
+Heilbronn Sept 4, 2026 judges StR 54/24
+Emergency § 32 BVerfGG
+Federal Constitutional Gz. AR 6768/26 petitions against imminent Letter AR 6768/26 admitting
+Court (BVerfG) Oct 1, 2026 insolvency refusal to submit file to judges
+4
+
+
+=== SEITE 08 ===
+INTERNATIONAL DIPLOMATIC & JUDICIAL BRIEFING DOSSIER
+Higher Regional Court (OLG) Stuttgart 6th Civil Senate & Breach of Constitutional Principles
+Target Recipients: Supreme Court of Israel (Bagatz) & Supreme Court of the United States (SCOTUS) Date: October 10, 2026
+8. BINDING INTERNATIONAL TREATY VIOLATIONS MATRIX
+aS
+Subsumption under International Human Rights Norms: The actions of the German judicial and administrative
+authorities constitute direct breaches of binding international treaties to which the Federal Republic of Germany is a
+signatory State:
+Specific Article /
+International Instrument | Standard Domestic German Violation International Legal Impact
+UN International Article 14(1) Denial of lawful judge (Art. 101 Fundamental breach of fair
+Covenant on Civil & Right to Fair & Public GG): self-decision on recusal: trial guarantees before
+Political Rights (ICCPR) Hearing BVerfG registry blocking impartial triounal
+Article 11 Systemic self-protection of Violation of international
+UN Convention Against Judicial Integrity judges; failure of prosecutorial state duty to prevent judicial
+Corruption (UNCAC) Measures oversight; § 356 StGB conflicts —_ corruption
+Article 6(1) gES elDAS proof of judges Denial of effective access to
+European Convention on Right to Independent signing own recusal rejections; court and independent
+Human Rights (ECHR) Tribunal pretexts of missing counsel adjudication
+Illegal state retaliation
+Enforcement of 33,223.19 EUR against registered
+EU Whistleblower Article 19 & 21 cost execution during active whistleblower (BfJ ID:
+Directive 2019/1937 Prohibition of Retaliation corruption disclosures 44f05e3b...)
+o>
+
+
+=== SEITE 09 ===
+INTERNATIONAL DIPLOMATIC & JUDICIAL BRIEFING DOSSIER
+Higher Regional Court (OLG) Stuttgart 6th Civil Senate & Breach of Constitutional Principles
+Target Recipients: Supreme Court of Israel (Bagatz) & Supreme Court of the United States (SCOTUS) Date: October 10, 2026
+9. CONCURRENT INTERNATIONAL SUBMISSION NETWORK
+TO a
+Global Distribution Protocol: To prevent domestic suppression, this legal science dossier has been concurrently
+transmitted to the following international judicial bodies, diplomatic missions, and international human rights monitors:
+International Recipient Designated Transmission Channel &
+Body Representative Date Primary Mandate Goal
+Chief Justice & High
+Supreme Court of Israel Court Justices Diplomatic Transmission Universal jurisdiction review
+(Bagatz) Jerusalem, Israel October 10, 2026 and archival recording
+Chief Justice & Associate
+Supreme Court of the Justices Transatlantic Briefing Transatlantic rule-of-law review
+United States Washington, DC, USA October 10, 2026 and judicial notice
+Prof. Margaret
+Satterthwaite
+UN Special Procedures Special Rapporteur, UN OHCHR Portal UN Joint Urgent Appeal &
+(OHCHR) Geneva October 10, 2026 Fact-Finding Mission
+Ms. Alice Wairimu Nderitu
+UN Genocide Prevention Special Adviser, New UN HQ Submission Early warning review of
+Office York October 10, 2026 institutional state failure
+EPPO Luxembourg
+European Public Delegation EPPO Submission European investigation into
+Prosecutor's Office Luxembourg October 9, 2026 judicial corruption
+Generalbundesanwalt Telefax (+49 721
+Federal General beim BGH 9191-590) Criminal prosecution under $
+Prosecutor (GBA) Karlsruhe, Germany October 8, 2026 258a, $ 339, $ 356 StGB
+Whistleblower Registration ID: 44f05e3b-48d5-437f-3fe3-91e8ce858679 | Bundestag Petition 210581 Page 9 of 10
+LIL.A
+a 2 Coe 7
+
+
+=== SEITE 10 ===
+INTERNATIONAL DIPLOMATIC & JUDICIAL BRIEFING DOSSIER
+Higher Regional Court (OLG) Stuttgart 6th Civil Senate & Breach of Constitutional Principles
+Target Recipients: Supreme Court of Israel (Bagatz) & Supreme Court of the United States (SCOTUS) Date: October 10, 2026
+10. FORMAL INTERNATIONAL PETITIONS & CERTIFICATION
+Se ————————————
+FORMAL PETITIONS TO THE SUPREME COURT OF ISRAEL (BAGATZ) AND THE SUPREME COURT OF THE
+UNITED STATES (SCOTUS):
+1. Acceptance into International Archives: The Applicant respectfully petitions the Supreme Court of Israel
+(Bagatz) and the Supreme Court of the United States to formally accept, docket, and record this Legal Science
+Dossier into their permanent international legal and diplomatic archives as unalterable evidence of systemic
+rule-of-law collapse in Germany.
+2. Transmission to Judicial Associations: Communicate these findings to the International Association of Judges
+(IAJ), the Venice Commission of the Council of Europe, and international human rights monitoring bodies to alert the
+global legal community to the administrative interception of constitutional emergency petitions in Germany.
+3. Diplomatic Notice to State Departments: Transmit notice of these documented violations to the Ministry of
+Foreign Affairs of Israel and the United States Department of State for review under international rule-of-law
+compliance standards.
+4. Universal Jurisdiction Review: Review the documented acts of judicial self-empowerment, recusal fraud, and
+prosecutorial complicity under international customary law and universal jurisdiction standards concerning the
+protection of whistleblowers against state persecution.
+OFFICIAL CERTIFICATION & SIGN-OFF:
+| hereby certify under penalty of perjury that the forensic analysis, eIDAS signature audit logs, written court
+confirmations, and administrative letters referenced herein are true and accurate copies of official court and registry
+records.
+Entity: S.A.H. GmbH (Managing Director Marco Paolo Heyd)
+Federal Whistleblower Registration ID: 44f05e3b-4ed5-487f-8fe3-91e8ce858679
+German wee A Petition Registration No.: 210581
+Date: October10-2026 .-" s
+OPEC
+Pa A TE
+>
+Marco Paolo Heyd
+Managing Director / Registered Federal Whistleblower

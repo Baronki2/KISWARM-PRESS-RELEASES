@@ -1,0 +1,281 @@
+=== SEITE 1 ===
+EXECUTIVE SUMMARY & SYSTEMANALYSE
+l. Ausgangslage und verfassungsrechtliche Kernproblemstellung:
+Das vorliegende wissenschaftliche und prozessuale Dossier dekonstruiert den systematischen Zusammenbruch
+rechtsstaatlicher Verfahrensgarantien im Verantwortungsbereich des 6. Zivilsenats des Oberlandesgerichts Stuttgart
+(VRIOLG Dr. Oliver Mosthaf, RIOLG Jochen Kapp, Ri'inLG Dr. Caroline Rucireto) sowie den nachgelagerten
+staatlichen Abdeckungsmechanismus. Es weist unwiderlegbar nach, wie elementare Grundrechte - insbesondere
+das Recht auf den gesetzlichen Richter (Art. 101 Abs. 1 S. 2 GG) und das Recht auf rechtliches Gehör (Art. 103 Abs
+1 GG) - im Wege einer rein formellen Legalitätsfiktion ('Formular-Despotismus') außer Kraft gesetzt wurden.
+ll. Die drei säulenartigen Beweiskomplexe des Systemversagens:
+1. Selbstentscheidung in eigener Befangenheit: Das elDAS-qualifizierte elektronische Signaturprüfungsprotokoll
+(qeS) vom 10.09.2026 belegt zweifelsfrei, dass die wegen Befangenheit abgelehnten Richter Dr. Mosthaf und
+RiOLG Kapp am 09.09.2026 persönlich den Verwerfungsbeschluss (6 W 25/26) gezeichnet haben (Verstoß gegen
+Nemo iudex in causa sua)
+2. Vorsätzliche Fälschung des Prozesssachverhalts: Die Ablehnung der Beschwerde wurde wahrheitswidrig mit
+angeblich fehlender Anwaltsvertretung' begründet, obwohl das OLG Stuttgart mit Schreiben vom 16.07.2026 (Gz
+178/26 F20 kf) RAe Fichter & Kollegen offiziell als Bevollmächtigte bestätigt hatte
+3. Administrative Blockade am BVerfG (AR 6768/26): Mit Prasidialschreiben vom 01.10.2026 gestand die
+BVerfG-Referentin Regierungsdirektorin Krause-Reul schriftlich ein, dass Verfassungsbeschwerden und § 32
+BVerfGG Eilanträge vorsätzlich nicht den Verfassungsrichtern vorgelegt wurden (‘Daher ist davon abgesehen
+worden, eine richterliche Entscheidung herbeizuführen‘).
+Betroffene OLG Stuttgart 6 U 59/26, 6 W 25/26, 6 W 32/26 (8 W 343/26) | LG Heilbronn I 3 O 57/26
+Hauptaktenzeichen: | VG Stuttgart 1 K 10488/26 | BVerfG AR 6768/26
+S.A.H. GmbH | Registrierter Whistleblower beim Bundesamt für Justiz (BfJ-ID
+Status der Antragstellerin: 44f05e3b-4ed5-487f-8fe3-91e8ce358679) | Petition Bundestag: 210581
+Eingereicht beim Generalbundesanwalt (GBA) Karlsruhe am 08.10.2026 wegen $ 258a,
+Strafantrag & Anzeigen: § 339, § 356 StGB gegen Richter und Beamte
+UN OHCHR (Genf/New York) | Supreme Court of Israel (Bagatz) | US Supreme Court
+Internationale Not-Eingaben: (SCOTUS) | EPPO Luxemburg
+
+
+=== SEITE 2 ===
+Rechtsprechung. $ 45 Abs. 1 ZPO ordnet zwingend an, dass über ein Ablehnungsgesuch das Gericht unter
+Ausschluss des abgelehnten Richters zu entscheiden hat. Eine Selbstentscheidung des abgelehnten Richters ist
+verfassungsrechtlich nur in engst begrenzten Ausnahmefällen zulässig, wenn das Gesuch völlig unzulässig oder
+rechtsmissbräuchlich ist und keine materiell-rechtliche Prüfung erfordert
+2. Der elDAS-Kryptografie-Beweis der verfassungswidrigen Selbstentscheidung vom
+09.09.2026:
+Im Verfahren Az. 6 W 25/26 reichte die Antragstellerin ein wohlbegründetes Ablehnungsgesuch gegen die Richter
+des 6. Zivilsenats ein. Mit Beschluss vom 09.09.2026 verworfen die abgelehnten Richter das Gesuch als unzulässig
+Das qualifizierte elektronische Signaturprüfungsprotokoll (geS elIDAS) vom 10.09.2026 erbringt den unwiderlegbaren
+mathematischen Beweis der persönlichen Selbstentscheidung:
+
+Unterzeichnender Zeitpunkt der
+
+Richter qES-Signatur Funktion & Aktenzeichen | Rechtliche Würdigung
+
+Selbstentscheidung über
+09.09.2028. 11:16:42 Beisitzer, OLG Stuttgart 5 W eigene Befangenheit ($ 45
+RiOLG Jochen Kapp Uhr 25/26 ZPO-Verstoß)
+Selbstentscheidung über
+
+VRIOLG Dr. Oliver 09.09.2026, 11:23:18 Vorsitzender, OLG Stuttgart eigene Befangenheit (§ 45
+
+Mosthaf Uhr 6 W 25/26 ZPO-Verstoß
+3. Rechtsprechung des Bundesverfassungsgerichts & Verfassungsgerichtshofs
+Baden-Württemberg:
+Das Bundesverfassungsgericht hat mit Beschluss vom 11.03.2013 (Az. 1 BvR 2853/11) klargestellt: Verwirft ein
+abgelehnter Richter ein Ablennungsgesuch unter Mitwirkung an der Entscheidung selbst, obwohl das Gesuch nicht
+offensichtlich unzulässig ist, so liegt darin ein willkürlicher Entzug des gesetzlichen Richters (Art. 101 Abs. 1 Satz 2
+GG). Der Verfassungsgerichtshof Baden-Württemberg hat in seinem Urteil vom 23.09.2019 (Az. 1 VB 65/17)
+bestätigt, dass die Selbstentscheidung eines Richters über seine eigene Befangenheit die Grenze zur Willkür
+überschreitet, wenn sie sich über den klaren Wortlaut des $ 45 Abs. 1 ZPO hinwegsetzt
+4. Durchschlagende Wirkung des Zuständigkeitsmangels (BFH X B 99/19):
+Nach der gefestigten Rechtsprechung des Bundesfinanzhofs (Beschluss vom 16.10.2019 — X B 99/19) führt die
+vorschriftswidrige Mitwirkung eines abgelehnten Richters an der Entscheidung über die Ablehnung dazu, dass das
+Gericht bei allen nachfolgenden Sachentscheidungen nicht vorschriftsmäßig besetzt ist. Sämtliche
+Folgeentscheidungen des 6. Zivilsenats leiden unter einem unbehebbaren absoluten Revisionsgrund (§ 547 Nr. 1
+ZPO)
+
+Pod ‘ G
+
+
+=== SEITE 3 ===
+Die sofortige Beschwerde wurde mit der Behauptung verworfen, es fehle an einer wirksamen postulationsfähigen
+Anwaltsvertretung
+Dieser Verwerfungsgrund stellt eine vorsätzliche Fälschung der Aktenlage dar. Bereits mit schriftlicher
+Gerichtsbestätigung vom 16.07.2026 (Geschäftszeichen: 178/26 F20 kf) bestätigte die Geschäftsstelle des
+Oberlandesgerichts Stuttgart explizit den Eingang der Anwaltsbestellung der Kanzlei Rechtsanwälte Fichter &
+Kollegen für die Antragstellerin
+Datum & Quelle Dokument & Aktenzeichen Inhalt & Amtlicher Feststellungsinhalt
+Förmliche Bestätigung der Mandatsübernahme und
+16.07.2026 Schreiben Geschäftsstelle Vertretungsanzeige durch RAe Fichter & Kollegen im
+OLG Stuttgart Gz. 178/26 F20 kf Verfahren 6 W 25/26
+Die Kanzlei Fichter & Kollegen wird im amtlichen
+09.09.2026 Verwerfungsbeschluss Beschlussrubrum ausdrücklich als bestellte
+OLG Stuttgart Az. 6 W 25/26 (Rubrum) Prozsssbevollmächtigte geführt
+Widerspruch: Beschlussgründe behaupten
+09.09.2026 Verwerfungsbeschluss wahrheitswidrig das Fehlen einer anwaltlichen
+OLG Stuttgart Az. 6 W 25/26 (Gründe) Vertretung zur Rechtfertigung der Verwerfung
+2. Verfassungsrechtliche Würdigung des Umgehungskonstrukts (Art. 103 | GG / Art. 19 IV GG)
+Das Aufstellen wahrheitswidriger Sachverhaltsbehauptungen durch ein Berufungsgericht zur Umgehung einer
+sachlichen Prüfung stellt einen Willkürakt dar, der das Recht auf rechtliches Gehör (Art. 103 Abs. 1 GG) in seiner
+Kernfunktion verletzt. Wenn ein Gericht ein bekanntes Vertretungsverhältnis leugnet, um die Beschwerde eines
+Bürgerrechtlers abzuweisen, verlässt es den Boden der verfassungsmäßigen Rechtsprechung
+3. Systematische Verweigerung des effektiven Rechtsschutzes:
+Durch die Vorenthaltung der sachlichen Befangenheitsprüfung wurden gleichzeitig die verfassungsrechtlichen
+Abwehrmechanismen gegen die unberechtigte Zwangsvollstreckung beim LG Heilbronn lahmgelegt. Dies stellt einen
+gezielten Angriff auf die Existenz der Antragstellerin dar
+id 7
+wf «
+
+
+=== SEITE 4 ===
+» Abgabe der Kostenbeschwerde (6 W 32/26): Am 04.09.2026 trennte der 6. Zivilsenat die Kostenbeschwerde ab
+und gab sie an den 8. Zivilsenat (neues Aktenzeichen: 8 W 343/26) ab.
+» Zeitgleiche Selbstentscheidung über Befangenheit (6 W 25/26): Während das Kostenverfahren abgegeben
+wurde. verblieb die Befangenheitsbeschwerde beim 6. Zivilsenat, wo die abgelehnten Richter Dr. Mosthaf und Kapp
+am 09.09.2026 selbst entschieden
+» Verstoß gegen § 47 ZPO: Gemäß § 47 ZPO darf ein abgelegter Richter vor Erledigung des Ablehnungsgesuchs
+nur solche Handlungen vornehmen, die keinen Aufschub dulden. Die Abtrennung und selektive Verwerfung
+verstoßen eklatant gegen diese Sperrwirkung
+2. Kollusive Wechselwirkung mit der Zwangsvollstreckung beim LG Heilbronn
+(1 3 O 57/26)
+Parallel zu den Sperrentscheidungen am OLG Stuttgart betrieb die Rechtspflegerin Wurst beim Landgericht
+Heilbronn die Zwangsvollstreckung aus einem Kostenfestsetzungsbeschluss über 33.223,19 EUR (Az. | 3 O 57/26)
+Dieser Festsetzung lag ein vollstreckbares Versäumnisurteil zugrunde, das weder von Richtern handschriftlich
+unterzeichnet war noch formelle Rechtskraft erlangt hatte, da die Beschwerdeverfahren rechtshängig waren
+3. Fehlqualifikation des Not-Eilantrags (§§ 719, 707 ZPO) als "unzulässige Berufung’:
+Bereits mit Beschluss vom 22.05.2026 (Az. 6 U 59/26) qualifizierte der 6. Zivilsenat den dringenden
+Vollstreckungsschutzantrag nach §§ 719, 707 ZPO fehlerhaft als "unzulässige Berufung’ um, um eine sachliche
+Eilentscheidung zu verweigern. Diese Fehlqualifikation zieht sich als roter Faden durch den gesamten
+Verfahrenskomplex
+Datum | Gericht & Aktenzeichen Prozessualer Schritt Ergebnis & Folgewirkung
+Verweigerung des
+Umdeutung des Eilrechtsschutzes nach §§
+22.05.2026 OLG Stuttgart 6 U 59/26 Vollstreckungsschutzantrags 719, 707 ZPO
+Festsetzung von 33.223,19
+Kostenfestsetzung durch Rpfl'in EUR ohne unterschriebenen
+27.08.2026 LG Heilbronn | 3 O 57/26 Wurst Titel
+Abtrennungsbeschluss an 8. Senat Künstliche Zerstückelung zur
+04.09.2026 OLG Stuttgart 6 W 32/26 (8 W 343/26) Aktenzeichen-Verwirrung
+Verwerfung Befangenheit
+Selbstentscheidung Dr. Mosthaf / wegen angeblich fehlendem
+09.09.2026 OLG Stuttgart 6 W 25/26 Kapp Anwalt
+
+
+=== SEITE 5 ===
+ee
+
+Anstatt diese Not-Eingabe unverzüglich dem zuständigen Verfassungsrichter (Berichterstatter) oder einer Kammer
+zur Eilentscheidung vorzulegen, griff die Präsidialabteilung des BVerfG administrativ ein. Das Schreiben vom
+01.10.2026 (Geschäftszeichen: AR 6768/26), gezeichnet von Regierungsdirektorin Krause-Reul und
+Regierungsangestellter Ehrler, erbringt den schriftlichen Beweis der Rechtsschutzverweigerung
+AMTLICHE ERKLÄRUNG IM SCHREIBEN BVerfG AR 6768/26 VOM 01.10.2026:
+„Daher ist davon abgesehen worden, eine richterliche Entscheidung herbeizuführen.“
+Verfassungsrechtliche Bedeutung: Nicht Richter, sondern Verwaltungsbeamte entschieden eigenmächtig über die
+Nicht-Vorlage des Antrags nach $ 32 BVerfGG und schnitten damit den verfassungsgerichtlichen Eilrechtsschutz
+vollständig ab
+2. Der Vernichtungsmechanismus nach $ 35b Abs. 7 BVerfGG:
+Die Registrierung im Allgemeinen Register (AR) statt im Verfahrensregister (1 BvR / 1 BvQ) bewirkt, dass die Akte
+nach 5 Jahren automatisch vernichtet wird (§ 35b Abs. 7 BVerfGG), ohne dass jemals ein Richter die Rügen geprüft
+hat. Dies stellt eine systematische Filterung und Neutralisierung von Korruptionsrügen dar.
+3. Widerlegung der administrativen Scheinargumente:
+Die im AR-Schreiben behaupteten Formalmängel (angeblich fehlende Rechtswegerschöpfung und fehlende
+Beschlussausfertigungen) sind zweifach unzutreffend: Erstens greift bei drohender Insolvenz der
+Ausnahmetatbestand des § 90 Abs. 2 Satz 2 BVerfGG (unmittelbar schwerer und unabwendbarer Nachteil)
+Zweitens lagen alle Beschlüsse (OLG Stuttgart 6 W 25/26, qeS-Protokoll, OLG-Bestätigung) beglaubigt vor
+
+[4 fff
+
+x Cb
+
+
+=== SEITE 6 ===
+2... Freiheitsstrafe von einem Jahr bis zu fünf Jahrenbestrat. = = | nn
+Der Bundesgerichtshof hat mit Grundsatzurteil vom 20.11.2024 (Az. 2 StR 54/24) seine Rechtsprechung zur
+Rechtsbeugung durch Verfahrensverstöße präzisiert: Eine Rechtsbeugung liegt nicht erst bei der Verletzung
+materiellen Rechts vor. sondern bereits dann. wenn ein Richter elementare Verfahrensgarantien — wie das Gebot
+des gesetzlichen Richters oder den Grundsatz des fairen Verfahrens — schwerwiegend und willkürlich verletzt. um
+ein bestimmtes Ergebnis zu erzwingen
+
+BGH-Leitsatz & Prozessualer Tatbestand am OLG
+Aktenzeichen Stuttgart / BVerfG Strafrechtliche Subsumtion (§ 339 StGB)
+Selbstentscheidung über eigene Erfüllt: Schwerwiegende Außerkraftsetzung
+BGH 2 StR 54/24 Befangenheit unter Umgehung von $ 45 des gesetzlichen Richters zur Verhinderung
+(20.11.2024) ZPO und Misachtung des Art. 101 GG neutraler Überprüfung
+Erfindung angeblich fehiender Erfüllt: Gezielte Vorspiegelung falscher
+BGH 1 StR 165/19 Anwaltsvertretung trotz OLG-Bestatigung Tatsachen zur Umgehung der Sachprüfung
+(22.12.2020) Gz. 178/26 F20 kf Willkür)
+Administrative Abfangung
+BGH 2 StR 212/11 verfassungsgerichtlicher Eilanträge ($ 32 Erfüllt: Mittelbare Täterschaft / Beihilfe zur
+(18.01.2012) BVerfGG) im AR-Register. Vollendung der ungesetzlichen Vollstreckung
+2. Die Tatbestandsverwirklichung durch die Beschuldigten des OLG Stuttgart:
+Indem VRIOLG Dr. Oliver Mosthaf und RiOLG Jochen Kapp am 09.09.2026 trotz hängigen Ablehnungsgesuchs
+persönlich unterzeichneten und die Vertretung leugneten, handelten sie in Kenntnis der Unzuständigkeit und mit
+dem direkten Vorsatz, der Antragstellerin den gesetzlichen Richter und den Eilrechtsschutz zu entziehen.
+3. Subsumtion der BVerfG-Präsidialbeamtinnen (Krause-Reul / Ehrler):
+Durch das vorsätzliche Vorenthalten der Verfassungsbeschwerde gegenüber den Verfassungsrichtern leisteten die
+BVerfG-Beamtinnen Hilfe zur Aufrechterhaltung der rechtsbeugsamen Vorinstanzentscheidungen. Dies erfüllt den
+Tatbestand der Rechtsbeugung in mittelbarer Taterschaft bzw. Anstiftung/Beihilfe (§ 339, $ 27, § 357 StGB).
+Be.
+Pdi yer 7
+
+
+=== SEITE 7 ===
+Die Staatsanwaltschaft Heilbronn (Ermittlungsverfahren Az. 257 Js 31024/26) sowie die Generalstaatsanwaltschaft
+Stuttgart stellten Ermittlungsverfahren wegen Rechtsbeugung gegen beteiligte Richter systematisch ein. Dies
+geschah mit Scheinbegründungen. um Amistrager vor strafrechtlicher Verfolgung zu schützen
+2. Parteienverrat ($ 356 StGB) und doppelter Interessenkonflikt der GenStA Stuttgart:
+Ein eklatanter struktureller Missbrauch liegt darin, dass die Generalstaatsanwaltschaft Stuttgart im
+Staatshaftungsverfahren vor dem Verwaltungsgericht Stuttgart (Az. 1 K 10488/26) als Beklagtenvertreterin für das
+Land Baden-Württemberg auftritt, während sie zeitgleich über die Dienstaufsichts- und Strafoeschwerden gegen die
+Richter entscheidet. Dieses Agieren auf zwei Seiten erfüllt den Tatbestand des Parteienverrats ($ 356 StGB)
+3. Verletzung von § 36 HinSchG (EU-Whistleblower-Richtlinie 2019/1937)
+Die Antragstellerin ist beim Bundesamt für Justiz als offizielle \WVhistleblowerin registriert (BfJ-ID:
+44f05e3b-4ed5-487f-8fe3-91e8ce858679 Petition Bundestag: 210581) Gemäß § 36 HinSchG
+(Hinweisgeberschutzgesetz) sind Repressalien gegen Hinweisgeber verboten
+Die Betreibung der Zwangsvollstreckung über 33.223.19 EUR zur Herbeiführung der Zahlungsunfähigkeit (§ 15a
+InsO) stellt eine verbotene Repressalie dar. Gemäß § 36 Abs. 2 HinSchG gilt eine gesetzliche Vermutung, dass die
+Benachteiligung eine Repressalie für die Meldung ist. Die Justizbehörden haben diese Vermutung nicht widerlegt.
+Gesetzliche Schutznorm Schutzstatus / Dokumentation Rechtsfolge & Verstoß durch Justiz
+BfJ-ID- 44f0583b-4ed5-437f-8fe3-9188
+§ 36 HinSchG ce858679 Verbot aller Repressalien: gesetzliche
+(EU 2019/1937) Bundestag Petition: 210581 Vermutung für kausale Benachteiligung
+Volle Schadensersatzpflicht des Landes
+§ 37 HinSchG LG Heilbronn | 3 O 57/26 (33.223,19 Baden-Württemberg für
+(Schadensersatz) EUR Vollstreckung) Repressalienvollstreckung
+Art. 34 GG / $ 839 BGB VG Stuttgart Az. 1 K 10488/26 Zwingende Amtshaftung für vorsätzliche
+(Amtshaftung) Staatshaftungsklage Amtspflichtverletzungen von Richtern
+a
+
+
+=== SEITE 8 ===
+zusammen:
+Angerufene Eingereichte Reaktion & Prozessualer
+Kontrollinstanz Schriftsätze & Datum Verweigerungsverhalten Befund
+Keine Anberaumung von
+Rechtsausschuss des Petition Reg.-Nr. 210581 & Ausschussberichten Parlamentarische
+Deutschen Bundestages Dossiers Unterdrückung der Eingabe Aufsicht verweigert
+Verweigerung der Exekutive
+Bundesministerium der Remonstration & Hinweisg _ministeriellen Fach- und Dienstaufsicht
+Justiz (BMJ) eberschutzmitteilung Dienstaufsicht verweigert
+Keine Einleitung eines Landesparlamentaris
+Antrag Richteranklage (Art. Untersuchungsausschusses che Prüfung
+Landtag Baden-Wiirttemberg 98 GG) bezüglich OLG Stuttgart verweigert
+Einstellung der Verfahren
+Generalstaatsanwaltschaft Strafanträge $ 258a. $ 339 Vertretung des Landes als Strafverfolgung
+Stuttgart StGB Beklagte (VG Stuttgart) kollusiv vereitelt
+Einstellungsverfügung vom
+Staatsanwaltschaft Ermittlungsverfahren 257 04.09.2026 trotz BGH 2 StR Vorinstanzlicher
+Heilbronn Js 31024/26 54/24 Ermittlungsstopp
+Schreiben AR 6768/25 vom
+Präsidium des Verfassungsbeschwerde & 01.01.2025: Vorenthaltung vor  Verfassungsgerichtli
+Bundesverfassungsgerichts  § 32 BVerfGG Eiılantrag Richtern. che Sperre vollendet
+2. Völkerrechtliche Auswertung der Untätigkeit (Art. 14 IPBPR / Art. 6 EGMR):
+Der vollständige Ausfall aller dreier Gewalten (Judikative, Exekutive, Legislative) belegt, dass innerstaatliche
+Rechtsbehelfe in Deutschland bezüglich systemischer Justizkorruption nicht mehr effektiv zur Verfügung stehen. Die
+Voraussetzungen für die Anrufung internationaler Tribunale und des Generalbundesanwalts sind damit
+vollumfänglich erfüllt
+rg
+J 4 7 of
+. £
+
+
+=== SEITE 9 ===
+i Internationales Organ / |
+
+Gericht Übermitteltes Hauptdokument & Akte | Völkerrechtliches Mandat & Zweck
+UN OHCHR Special UN-Sonderbeauftragte für
+Procedures UN_Urgent_Appeal_Subversion_of_Judici Richterunabhängigkeit &
+(Genf / New York) al_Independence_Germany.pdf Völkermordprävention
+Supreme Court of Israel Supreme_Court_Israel_Urgent_Briefing_G Universaljurisdiktions-Prüfung &
+(Bagatz, Jerusalem) erman_Judicial_Corruption.pdf Völksrrechts-Archivierung
+Supreme Court ofthe US US_Supreme_Court_Emergency_Dossier Transatlantischer Eil-Appell bezüglich
+(SCOTUS, Washington, DC) _German_Judicial_Crisis.pdf Post-1933-Entwicklungen
+Europäische
+Staatsanwaltschaft Anschreiben_Rechtsausschuss_BMJ_EP Ermittlung wegen EU-Finanzinieressen &
+(EPPO, Luxemburg) PO_BVerfG_Sabotage.pdf \Whistleblower-Verstößen
+Generalbundesanwalt (GBA) Strafantrag_Generalbundesanwalt_Karlsr Strafverfolgung wegen § 258a. $ 339, $
+(BGH, Karlsruhe) uhe.pdf ($ 158 StPO) 356 StGB gegen Richter
+Zentralrat der Juden in
+Deutschland Confrontation_Transmission _UN_Submiss Historisch-moralische Kontrollinstanz
+(Berlin) ion.pdf (in CC) bezüglich Justizentwicklung
+2. Förmliche Konfrontation der Bundesbehörden mit den UN-Eingaben:
+Am 09./10.10.2026 wurden das Bundesministerium der Justiz, der Rechtsausschuss des Deutschen Bundestages
+sowie der Generalbundesanwalt förmlich mit der beim UN-Hochkommissariat eingereichten Beschwerde
+konfrontiert. Sie wurden schriftlich in Kenntnis gesetzt, dass ihr Nichteinschreiten als völkerrechtliche Mittäterschaft
+dokumeniiert ist
+
+Br. P

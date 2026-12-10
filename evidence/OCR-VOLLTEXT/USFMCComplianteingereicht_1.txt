@@ -1,0 +1,258 @@
+=== SEITE 1 ===
+| BEFORE THE ) FMC DOCKETNO.
+| FEDERAL MARITIME COMMISSION )
+| WASHINGTON, D.C. 20573 ) VERIFIED FORMAL COMPLAINT & PETITION FOR |
+| 7 REPARATIONS
+| | ) 46 U.S.C. $$ 41102(c), 41104(a)(3), 41104(a)(8) |
+| ) 46 C.F.R. § 545.5 & Part 541 (OSRA 2022)
+| ) U.S. DOJ Intake: CWA20261114-0523
+| S.A.H. GmbH i.L. | ) DEMAND FOR FORMAL HEARING & ADJUDICATION |
+| (Römersiraße 70, D-74078 Heilbronn, Germany) | )
+| Rep. by Liquidator Marco Paolo Heyd | REPARATIONS DEMANDED: |
+| Whistleblower Bf Reg.-ID: | ) .565,000.00 USD (Demurrage Overcharge) |
+| 44f05e3b-4ed5-487f-8fe3-91e8ce858679 | ) | + $500,000.00 USD (Loss of Equipment Use)
+| |) . +$470,547,085.77 USD (Civil RICO Treble) |
+| -and- oy) |
+| | ) EVIDENTIARY EXHIBITS: |
+T.C.S. TACTICAL COMBAT SYSTEMS SA | | + Technical Certifications (Zero Batteries) |
+| (Via Pretorio 13, CH-6900 Lugano, Switzerland) | ) | + SWIFT MT103 Proofs & VAT Audits |
+| Rep. by Authorized Representative Susanna Hartenbach | ) | * OLG Frankfurt Service Suppression ($ 172 ZPO) |
+| |) | "BVerfG Dockets 1 BvR 2925/26 & 2 BvR 2144/26
+| Complainants, | ) | |
+, CMA CGM S.A. (4 Quai d'Arenc, 13002 Marseille, France) | ) |
+CMA CGM (AMERICA) LLC (5701 Lake Wright Dr, Norfolk, | ). |
+VA | | |
+| EA CGM SECURITIES B.V. (Belgium / Netherlands) | ) | |
+acs QUICK CARGO SERVCE GMBH ) | |
+(Mörfelden-Walldorf) I) ı
+| ARNECKE SIBETH DABELSTEIN Rechtsanwälte | ) | |
+(Frankfurt) yt |
+Respondents. | | |
+EXECUTIVE SUMMARY & COMPLAINT OVERVIEW:
+Complainants S.A.H. GmbH i.L. and T.C.S. Tactical Combat Systems SA hereby submit this Verified Formal Complaint
+against Ocean Common Carrier CMA CGM S.A., its U.S. subsidiary CMA CGM (America) LLC, its offshore financial
+conduit CMA CGM Securities B.V., and their local logistics and legal proxies. This action exposes a multi-year,
+international ocean shipping fraud, bad-faith demurrage extortion, physical equipment conversion (27+ months
+continuous truck seizure), systemic turnover tax evasion (§ 370 German Tax Code AO), and bad-faith litigation coercion
+backed by procedural service suppression at the Higher Regional Court (OLG) Frankfurt am Main (Az. 5 U 81/26). This
+matter is directly correlated with official disclosures registered under U.S. Department of Justice Intake
+CWA20261114-0523, German Whistleblower ID 44f05e3b-4ed5-487f-8fe3-91e8ce858679, and pending filings before
+the German Federal Constitutional Court (BVerfG Dockets 1 BvR 2925/26 & 2 BvR 2144/26).
+FEDERAL MARITIME COMMISSION | OFFICE OF THE SECRETARY | WASHINGTON, D.C. Page 1
+A
+
+
+=== SEITE 2 ===
+I. JURISDICTION & IDENTIFICATION OF PARTIES
+1. Statutory Jurisdiction: The Federal Maritime Commission (FMC) possesses primary regulatory and adjudicatory
+jurisdiction over this proceeding pursuant to Sections 11 and 14 of the Shipping Act of 1984, as amended by the
+Ocean Shipping Reform Act of 2022 (OSRA 2022) (P.L. 117-146; codified at 46 U.S.C. §§ 41102, 41104, 41107,
+41301, and 41305) and 46 C.F.R. Part 502. The disputed charges and physical equipment retentions occurred in
+connection with ocean transportation on bills of lading between international ports and U.S./European commerce
+after June 16, 2022.
+2. Complainant S.A.H. GmbH i.L.: S.A.H. GmbH (in Liquidation) is a commercial enterprise organized under the
+laws of Germany, headquartered at Römerstraße 70, D-74078 Heilbronn, Germany. S.A.H. GmbH i.L. is represented
+by its Managing Director and Liquidator, Marco Paolo Heyd, who holds official state-registered whistleblower status
+with the Federal Office of Justice (BfJ Whistleblower ID: 44f05e3b-4ed5-487f-8fe3-91 e8ce858679) and is the primary
+petitioner of German Bundestag Petition 210581.
+3. Co-Complainant T.C.S. Tactical Combat Systems SA: T.C.S. SA is a corporate entity organized under the laws
+of Switzerland, headquartered at Via Pretorio 13, CH-6900 Lugano, Switzerland. T.C.S. SA holds 100% of the
+commercial equity and creditor claims of S.A.H. GmbH i.L. and is represented in these proceedings by its sole
+authorized corporate representative, Susanna Hartenbach.
+4. Respondent Ocean Common Carriers:
+» CMA CGM S.A.: An Ocean Common Carrier as defined in 46 U.S.C. § 40102(18), operating vessel fleets in U.S.
+foreign commerce with corporate headquarters at 4 Quai d'Arenc, 13002 Marseille, France.
+» CMA CGM (America) LLC: The general U.S. operating subsidiary and carrier representative of CMA CGM S.A.,
+located at 5701 Lake Wright Drive, Norfolk, VA 23502.
+» CMA CGM Securities B.V.: An offshore treasury, financial intermediary, and billing entity operating in Belgium, the
+Netherlands, and Colombia, utilized by CMA CGM S.A. to route unearned demurrage revenues outside direct
+corporate invoicing channels.
+5. Respondent Local Logistics & Legal Proxies:
+* QCS Quick Cargo Service GmbH: Freight forwarder and logistics proxy acting on behalf of CMA CGM S.A. at
+Kurhessenstraße 3, D-64546 Mörfelden-Walldorf / Frankfurt am Main, Germany.
+* Arnecke Sibeth Dabelstein Rechtsanwälte: Legal counsel representing QCS and CMA CGM at Hamburger Allee
+2-4, D-60486 Frankfurt am Main, Germany.
+ll. COMPREHENSIVE FACTUAL MATRIX & EVIDENTIARY RECORD
+1. Shipment & Equipment Identifiers: In July 2024, Complainant S.A.H. GmbH contracted for the import ocean
+transit and customs clearance of specialized heavy industrial vehicles aboard the vessel CMA CGM Bougainville
+under Ocean Booking Reference GGZ2158028. The cargo comprised two 40-foot high-cube containers containing
+specialized Isuzu heavy chassis units:
+° Container 1 (TCLU6069846): Isuzu EM7 Heavy Truck Chassis (White, Model 2023, VIN: LETYEDG2XPH044357 /
+Engine: AD34862CN 1AY500F 1E16000A01030807).
+° Container 2 (TCLU6070370): Isuzu EM7 Heavy Truck Chassis (White, Model 2023, VIN: LETYEDG27PH045109 /
+Engine: AD34862CN1ANOO8F1E16C6B 17630810).
+Container ID Vehicle Description | VIN / Serial Number Logistics Status & Blockade
+| TCLU6069846 ‚ Isuzu EM7 Heavy Chassis | LETYEDG2XPH044357 | Seized Aug 2024 - Present (27+ Mos)
+| | | Zero Onboard Battery (Rollable)
+FEDERAL MARITIME COMMISSION | OFFICE OF THE SECRETARY | WASHINGTON, D.C. Page 2
+u wo I a
+7 L
+
+
+=== SEITE 3 ===
+| TCLU6070370 | Isuzu EM7 Heavy Chassis LETYEDG27PH045109 _ Seized Aug 2024 - Present (27+ Mos)
+| | | Zero Onboard Battery (Rollable)
+2. Technical Proof of the 'Battery Hoax' Pretext: On July 19 and July 22, 2024, S.A.H. GmbH transmitted complete
+technical declarations to QCS confirming that both Isuzu EM7 chassis were non-motorized, battery-free units
+designed for external power coupling. Despite receiving written technical proof, QCS and CMA CGM manufactured a
+false 'dangerous battery defect’ claim, intentionally halting port release at the Port of Hamburg for 45 consecutive
+days. Standard commercial logistics handling for non-hazardous rollable cargo is 3 business days. This 1,400% time
+inflation was artificially created by Respondents solely to accumulate unearned Demurrage & Detention (D&D)
+penalty fees.
+3. Extortionate Demurrage Demands & 27+ Month Physical Conversion:
+» On September 4, 2024, S.A.H. GmbH paid the complete import customs clearance invoice of €33,786.42 EUR in
+full.
+* Immediately thereafter, QCS and CMA CGM refused to release the containers, issuing an artificial D&D invoice of
+€27,890.00 net / €29,890.00 / €35,569.10 gross.
+» Relative to the intrinsic container/goods valuation (~€5,000 EUR), this penalty demand represents an extortionate
+ratio exceeding 600%.
++ Respondents escalated their captive storage demands to over €60,000.00 EUR ($65,000+ USD) and have
+continuously held both Isuzu EM7 truck chassis hostage from August 2024 through November 2026 (over 27 full
+months), effecting a complete physical conversion of Complainants’ property.
+4. Forensic Audit of Systemic Turnover Tax Evasion (§ 370 AO / § 10 UStG):
+» Statutory Change: Effective January 1, 2013 (Gesetz v. 24.01.2011), the Hamburg Free Port (Freihafen Hamburg)
+was Statutorily abolished. All port areas became taxable domestic territory (umsatzsteuerliches Inland) pursuant to §
+10(1) German VAT Act (UStG).
+» Tax Fraud Scheme (§ 370 AO): Forensic auditing of QCS and CMA CGM invoices reveals that Respondents
+systematically misdeclared inland D&D; charges as tax-exempt ‘pass-through costs' (durchlaufende Posten under §
+10 Abs. 1 S. 5 UStG). QCS deducted 19% input VAT (Vorsteuerabzug) from CMA CGM invoices while billing S.A.H.
+GmbH without declaring VAT, illegally pocketing the 19% margin (€5,679.10 per charge).
+* Offshore Wire Routing: Banking transaction records verify that demurrage revenues were diverted through offshore
+treasury entity CMA CGM Securities B.V. (Antwerp / Brussels / Rotterdam / Bogota) rather than direct billing from
+Marseille headquarters, disguising illicit capital flows (18 U.S.C. § 1956).
+Ill. INTERLOCK WITH FMC PRECEDENTS & STATUTORY CHARGE MATRIX
+Respondents’ conduct directly violates established U.S. shipping statutes and aligns with major FMC enforcement
+precedents:
+FMC Docket / Authority Precedent / Subject Statutory Rule & Ruling Direct Alignment with Present
+Matter Case
+| |
+| FMC Docket 26-12 | $186.4M USD Claim (Sept | Unlawful 'Finance Holds’ & | Identical bad-faith cargo holds used |
+| (Samsung v. CMA CGM) | 2026) | store-door defaults violate 46 U.S.C. | to extort unearned D&D; charges. |
+| | § 41102(c) | |
+Pe
+FEDERAL MARITIME COMMISSION | OFFICE OF THE SECRETARY | WASHINGTON, D.C. Page 3
+
+
+=== SEITE 4 ===
+FMC Docket/ Authority Precedent / Subject Statutory Rule & Ruling Direct Alignment with Present
+Matter Case
+
+| D.C. Circuit No. 25-1104 Incentive Principle Ruling D&D assessed during carrier-caused | 45-day Hamburg blockade was
+| (Evergreen v. FMC) (April 2026) blockades violates 46 C.F.R. § 545.5 | 100% carrier-manufactured via i
+| per se battery hoax. i
+_ FMC Compromise | CMA CGM Civil Penalty | Expanding 'Merchant Clauses' to | QCS & CMA CGM weaponized |
+| Agreement (May 2024) | ($1.975M USD) non-liable third parties is illegal | invalid merchant clauses against |
+| | S.A.H. GmbH. |
+
+| FMC Docket 24-07 (TZ SSE | Amended Complaint (Sept Withholding containers to collect | Direct operational parallel: cargo |
+|v. CMA CGM) 2024) unauthorized demurrage is punitive held hostage to enforce fake D&D.; |
+LG Hamburg Urteil (407 Freight Law Rule (June 2023) | § 420 HGB gives forwarder NO right QCS had zero statutory |
+HKO 20/22) | to pass ocean carrier D&D; without | authorization to pass unearned |
+order | D&D; to S.A.H. GmbH. |
+
+IV. JUDICIAL CAPTURE & SERVICE SUPPRESSION AT OLG FRANKFURT (AZ. 5
+
+U 81/26)
+To suppress judicial scrutiny of their offshore financial flows and tax evasion scheme, Respondents engaged in
+collusive litigation at the Higher Regional Court (OLG) Frankfurt am Main (Az. 5 U 81/26), supported by severe
+procedural violations by the 5th Civil Senate:
+» Written Binding Commitment (July 6, 2026): Presiding Judge Willoughby issued a formal order confirming that
+under binding BGH precedent (BGH IX ZB 9/22), until a formal ruling on legal aid (PKH) is served, a party is legally
+protected against procedural default.
+* Formal Attorney Entry (Sept 25, 2026): Kanzlei Fichter & Kollegen formally entered appearance for S.A.H. GmbH
+iL. Under § 172(1) ZPO, all subsequent court orders were legally required to be served exclusively upon Attorney
+Gerhard Fichter.
+» Suppression of Service ($ 172 ZPO): The 5th Civil Senate (Judges Willoughby, Dr. Nordmeier, Dr. Otto)
+intentionally suppressed service of its Legal Aid refusal order (dated Sept 15, 2026) from Attorney Fichter. On Oct 24,
+2026, the court executed an invalid direct mailing to the unrepresented party.
+* Fabricated Default (§ 522 ZPO): On October 29, 2026, the Senate issued a dismissal hint order under § 522 ZPO,
+falsely alleging a procedural default. This violated binding federal law (BGH VI ZB 23/20) and breached the court's
+own written assurance of July 6, 2026.
+» Ex-Parte Protective Filings: On November 5 & 9, 2026, opposing counsel RA Carsten Vyvers (Arnecke Sibeth
+Dabelstein) submitted unrequested ex-parte filings acting as a protective shield for the recused judges, bypassing the
+independent recusal panel (§ 45 ZPO) and establishing complete judicial capture.
+V. QUANTUM OF REPARATIONS & TREBLE DAMAGE AUDIT
+The financial losses inflicted by Respondents have been independently quantified under Swiss GAAP FER 10 / DCF
+methodology (Dr. Wilfried Geiss Valuation / Notary Bachmayer UVZ 1538/2023) and certified as follows:
+FEDERAL MARITIME COMMISSION | OFFICE OF THE SECRETARY | WASHINGTON, D.C. Page 4
+HL
+
+
+=== SEITE 5 ===
+Item # Damage Component Description Evidentiary Basis / Valuation Baseline Loss (EUR / USD)
+| Framework
+14 | Total Destruction of Enterprise Value (T.C.S. Dr. Geiss Valuation (Swiss GAAP FER 10 | €150,000,000.00 EUR |
+| Tactical Combat Systems SA) DCF Model at 10% WACC / Notary UVZ
+| 1538/2023) |
+2 Lost Net Profits (EMPS Pipeline Contracts Audited e-Balance Sheet Plan B 13 | €5,732,000.00 EUR |
+| 2023-2034) Ertragsrechnung (to 31.12.2024) | |
+3 | Destroyed Fixed Assets & Inventories Official Tax Balance Sheet Register S.A.H. €1,117,028.59 EUR |
+GmbH (31.12.2024) !
+TOTAL | CERTIFIED LIQUIDATED BASELINE LOSS Art. 34 GG /$ 839 BGB / § 36 HinSchG /$ | €156,849,028.59 EUR (~ |
+| 823 | BGB | $168,900,000.00 USD) |
+RICO | U.S. CIVIL RICO TREBLE CLAIM 18 U.S.C. § 1964(c) / DOJ Tracking $470,547,085.77 USD |
+| CWA20261114-0523 | |
+Quantum of Reparations &amp; Treble Damages (46 U.S.C. § 41305 / 18 U.S.C. § 1964(c))
+~ $470.6M
+2 $168.9M
+n 102
+je}
+3
+ı 101
+u
+£
+2
+= 10° $500K
+é
+2 10-1 $65K
+=]
+D&amp;D Overcharge Equipment Loss Baseline Enterprise Treble Civil RICO
+Demands of Use (27 Mos) Loss (Swiss GAAP) Claim (USD)
+Figure 1: Visual Representation of Reparations, Equipment Conversion, Enterprise Loss, and Civil RICO Treble Demands.
+VI. STATUTORY CAUSES OF ACTION
+COUNT I: Violation of 46 U.S.C. § 41102(c) & 46 C.F.R. § 545.5 (Unreasonable Practices & Incentive Principle)
+Respondents failed to establish, observe, and enforce just and reasonable regulations and practices relating to the
+receiving, handling, storing, and delivering of property by assessing demurrage charges during a carrier-caused
+45-day terminal blockade. Under 46 C.F.R. § 545.5 and Evergreen v. FMC, assessing demurrage when cargo cannot
+be moved serves zero incentive function and is unlawful per se.
+COUNT Il: Violation of 46 U.S.C. § 41104(a)(3) & (a)(8) (Unlawful Cargo Retentions & Refusal to Deal)
+Respondents resorted to unfair and unjustly discriminatory practices by withholding container release, imposing
+bad-faith 'Finance Holds', and executing a 27+ month physical conversion of two Isuzu EM7 truck chassis to extort
+unearned demurrage payments.
+FEDERAL MARITIME COMMISSION | OFFICE OF THE SECRETARY | WASHINGTON, D.C. Page 5
+
+
+=== SEITE 6 ===
+COUNT Ill: Violation of 46 C.F.R. Part 541 (OSRA 2022 Non-Compliant D&D Invoicing)
+Respondents issued D&D invoices lacking mandatory OSRA 2022 certifications, misdeclaring inland demurrage as
+tax-exempt pass-through costs in violation of federal shipping regulations.
+COUNT IV: Bad-Faith Judicial Enforcement & Coercion
+Respondents weaponized collusive litigation at OLG Frankfurt am Main (Az. 5 U 81/26) and service suppression
+under § 172 ZPO to enforce non-compliant ocean carrier charges and retaliate against a state-registered
+whistleblower (§ 36 HinSchG).
+Vil. PRAYERS FOR RELIEF & DEMAND FOR REPARATIONS
+WHEREFORE, Complainants S.A.H. GmbH i.L. and T.C.S. Tactical Combat Systems SA respectfully pray that the
+Federal Maritime Commission:
+1. Adjudicate Respondents to have violated 46 U.S.C. §§ 41102(c), 41104(a)(3), 41104(a)(8), and 46 C.F.R. Part
+541.
+2. Issue an Immediate Order compelling Respondents to release both Isuzu EM7 Heavy Chassis units (VINs:
+LETYEDG2XPH044357 and LETYEDG27PH045109) free and clear of all liens.
+3. Award Reparations to Complainants pursuant to 46 U.S.C. § 41305 in the amount of $65,000.00 USD for
+demurrage overcharges, $500,000.00 USD for 27+ months loss of equipment use, plus pre-judgment interest and
+attorney fees.
+4. Issue a Cease-and-Desist Order restraining Respondents from enforcing collusive foreign court judgments (OLG
+Frankfurt 5 U 81/26).
+5. Refer the Evidentiary Record to the FMC Bureau of Enforcement (BEIC) and U.S. Department of Justice under
+Intake CWA20261114-0523 for statutory penalties under 46 U.S.C. § 41107 and 18 U.S.C. § 1964(c).
+Vill. FORMAL VERIFICATION & UNSWORN DECLARATION (28 U.S.C. § 1746)
+|, Marco Paolo Heyd, declare under penalty of perjury under the laws of the United States of America that | am the
+Managing Director and Liquidator of Complainant S.A.H. GmbH i.L., that | am authorized to execute this Verification on
+behalf of Complainants, that | have read the foregoing Verified Formal Complaint, and that the facts stated therein are
+true and correct to the best of my knowledge, information, and belief.
+Executed dh this 18th day of November, 2026, at Heilbronn, Germany.
+# z
+Marco Paolo Heyd
+Managing Director & Liquidator, S.A.H. GmbH i.L.
+State-Registered Whistleblower (BfJ ID: 44f05e3b-4ed5-487f-8fe3-91 e8ce858679)
+Petitioner, German Bundestag Petition 210581
+FEDERAL MARITIME COMMISSION | OFFICE OF THE SECRETARY | WASHINGTON, D.C. Page 6

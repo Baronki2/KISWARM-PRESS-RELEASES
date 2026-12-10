@@ -1,0 +1,64 @@
+=== SEITE 1 ===
+CIVIL COVER SHEET (FORM JS-44) — PRO SE DOCKET PACKAGE
+EEE
+1. PLAINTIFFS & DEFENDANTS
+PLAINTIFF: DEFENDANTS (12 CO-CONSPIRATOR NODES):
+MARCO PAOLO HEYD 1. Moritz Oppelt (Minister of Justice BW)
+
+Individual & State-Registered Whistleblower 2. Jan Murrweiß (Bailiff, AG Heilbronn)
+(Federal Ministry of Justice BfJ-ID: 3. VR Bank Heilbronn eG Executive Board
+44f05e3b-4ed5-487f-8fe3-91e8ce858679) 4. Kreissparkasse Heilbronn
+Petitions Lead, German Bundestag (Pet. Reg. 210581) 5. RA Bernd Karwiese & Kleeberg
+Römerstraße 70, 74078 Heilbronn, Germany 6. Alexander Caspary & Melmac Ventures UG
+Email: sahgreenki@gmail.com 7. Judges of OLG Frankfurt am Main (5th Senate)
+
+8. Judges & Officers of LG / AG Heilbronn
+
+9. Judges of OLG Stuttgart (6th Senate)
+
+10. Registry Officers of BVerfG Karlsruhe
+
+11. CMA CGM S.A. & Quick Cargo Service GmbH
+
+12. OStA Dr. Andreas Singer (StA Heilbronn)
+ll. BASIS OF JURISDICTION & ORIGIN
+JURISDICTION: ORIGIN & VENUE ANCHOR:
+[X] 3. Federal Question (28 U.S.C. § 1331) [X] 1. Original Proceeding
+*°18 U.S.C. §§ 1961-1968 (Civil RICO) * SDNY Venue: Manhattan U.S. Dollar Correspondent Banking
+* 18 U.S.C. § 1030 (Computer Fraud & Abuse Act) Clearing (Fedwire / CHIPS / FRBNY)
+* 18 U.S.C. 88 1956/1957 (Money Laundering) + Extraterritorial Application under RUR Nabisco, Inc. v.
+* 18 U.S.C. §§ 1341/1343 (Mail & Wire Fraud) European Community, 579 U.S. 325 (2016)
+° 22 U.S.C. 8 2656 Note (Global Magnitsky Act) * Foreign Injury & U.S. Cloud Infrastructure Breach
+lll. NATURE OF SUIT & CAUSE OF ACTION
+NATURE OF SUIT:
+
+“ PRIMARY CODE: [ 470] CIVIL RICO (Racketeer Influenced & Corrupt Organizations Act)
+STATUTORY CAUSE OF ACTION:
+18 U.S.C. § 1964(c) Civil RICO Action for Treble Damages, Permanent Injunctions, Pre-Judgment Attachment (FRCP 64/65), and
+Emergency Litigation Cost Bond.
+IV. DEMAND & JURY REQUEST
+LIQUIDATED DEMAND:
+$470,547,085.77 USD (Statutory 3x Treble RICO Recovery based on Certified Baseline Loss of €156,849,028.59 EUR)
+PRE-JUDGMENT SECURITY BOND MOTION:
+Emergency Motion for $1,000,000.00 USD Security Escrow Bond deposited into Court Registry under FRCP Rules 64 & 65.
+JURY DEMAND: [X] YES — Trial by Jury Demanded under FRCP Rule 38.
+V. RELATED CASES & DOCKET REFERENCES
+“
+
+
+=== SEITE 2 ===
+RELATED PROCEEDINGS:
+
+* Federal Maritime Commission: FMC Docket No. 26-12 (Samsung v. CMA CGM $186M Demurrage Complaint)
+* European Public Prosecutor's Office: EPPO Ref. PP.00997_2026_DE (€4.7B Project Neptun)
+
+* German Criminal Docket: Public Prosecutor Hannover Gz. 1021 Js 115878/26 (RA Karwiese Process Fraud)
+DATE: November 4, 2026
+
+SIGNATURE OF-PLAINTIFF PRO:SE: ,
+
+MARCO PAOLO HEYD
+
+State-Registered Whistleblower (BfJ-ID: 44f05e3b-4ed5-487 f-8fe3-9 1e8ce858679)
+
+Petitions Lead, German Bundestag (Pet. Reg. 210581)

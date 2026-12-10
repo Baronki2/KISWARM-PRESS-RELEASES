@@ -1,0 +1,451 @@
+=== SEITE 01 ===
+Sth Civil Senate (Docket 5 U 81/26) | Co-Conspirator Node in $4.7B Shipping Fraud
+REGISTRATION BLOCK FORENSIC & PROCEDURAL DETAILS
+FORMAL RECIPIENTS 1, U.S. Department of Justice (DOU) - Criminal Division (CCIPS & MLARS)
+2. Federal Bureau of Investigation (FB!) - Cyber Division & Legal Attaché Berlin
+3. Federal Maritime Commission (FMC) - Bureau of Enforcement (BEIC)
+4. International Criminal Court (ICC The Hague) - Office of the Prosecutor (OTP Art. 17)
+5. U.S. Department of the Treasury - Office of Foreign Assets Control (OFAC)
+PRIMARY TARGETS Higher Regional Court (OLG) Frankfurt am Main - 5th Civil Senate
+Accused Judges: Presiding Judge Willoughby, Judge Dr. Nordmeier, Judge Dr. Otto
+Docket Number: 5 U 81/26 (Appeal against LG Frankfurt 3-02 O 79/24)
+COMPLAINANT S.A.H. GmbH (in liquidation), represented by Managing Director Marco Paolo Heyd
+BiJ Whistleblower ID: 44{05e3b-4ed5-487f-8fe3-91e8ce858679 (HinSchG / EU 2019/1937)
+Bundestag Petition: Reg. No. 210531 (Whistleblower Retaliation Case)
+
+CRIMINAL 1. QCS Quick Cargo Service GmbH (Logistics Entity / Excessive Demurrage Claimant)
+
+CO-CONSPIRATORS 2. Arnecke Sibeth Dabelstein (Defense Counsel / Ex-Parte Information Recipient)
+
+3. Senior Public Prosecutor Krumm (Public Prosecutor's Office Frankfurt, Ref. 7480 Js 252525/24)
+4. Notary Harald Münch (Frankfurt am Main / Collusive Lien Execution Coordinator)
+
+AUDITED LOSS BASELINE €156,849,028.59 EUR (Certified DCF Corporate Valuation / Swiss GAAP FER 10 / Dr. Geiss)
+LEGAL NOTICE & JURISDICTIONAL MANDATE: This 15-page Master Legal Indictment establishes the
+complete structural complicity of the 5th Civil Senate of the Higher Regional Court (OLG) Frankfurt am Main in
+shielding a $4.7 Billion transnational shipping fraud network ("Project Neptun’ / CMA CGM / QCS). Facing
+absolute denial of domestic constitutional remedies, the Complainant formally submits this criminal indictment
+under 18 U.S.C. § 1961 (RICO), 18 U.S.C. § 1030 (CFAA), 22 U.S.C. § 2656 (Global Magnitsky Act), and
+Article 17 of the Rome Statute.
+
+R >
+f Pet Ze
+‘ te
+Complainant: $.A,H. GmbH i.L. | Bid Whistleblower ID: 44/05e3b-4e05-487f-8f23-91e8ce858679 “ Page 1 of 15
+
+
+=== SEITE 02 ===
+INTERNATIONAL LEGAL INDICTMENT; OLG FRANKFURT AM MAIN [5 U 31/28) CONFIDENTIAL / U.S. DOJ & ICC SUBMISSION
+en en Beten eld AE rail ehh ahd AR kA AeA NAL ha SB nn
+CHAPTER |: EXECUTIVE SUMMARY & SYSTEMIC INDICTMENT
+OVERVIEW
+1.1 The Institutional Role of OLG Frankfurt am Main (Node HE-1)
+Within the transnational criminal architecture investigated under European Public Prosecutor's Office (EPPO)
+Docket Ref. PP.00997_2026 DE and U.S. DOJ Racketeer Influenced and Corrupt Organizations Act (RICO)
+frameworks, the Higher Regional Court (OLG) Frankfurt am Main—specifically its 5th Civil Senate—functions as
+a vital domestic protective barrier (‘Procedural Shield’). Operating in concert with the Public Prosecutor's Office in
+Frankfurt am Main (Senior Prosecutor Krumm, Ref. 7480 Js 252525/24) and regional freight forwarders (QCS
+Quick Cargo Service GmbH), the 5th Civil Senate under Presiding Judge Willoughby, Judge Dr. Nordmeier, and
+Judge Dr. Otto has systematically deployed procedural hyper-formalism to block appellate review, enforce
+fraudulent commercial claims, and shield an ongoing $4.7 Billion maritime container leasing fraud scheme.
+1.2 Total Breakdown of the Rule of Law (Denegatio lustitiae)
+The decisions issued by the Sth Civil Senate in Docket 5 U 81/26 demonstrate an intentional abrogation of
+constitutional guarantees under Article 19(4} of the German Basic Law (GG) (Effective Judicial Protection) and
+Article 6(1) of the European Convention on Human Rights (ECHR) (Right to a Fair Trial). By issuing arbitrary
+orders denying legal aid (Prozesskostenhilfe) and refusing to stay execution during active transnational fraud
+prosecutions, the Sth Civil Senate has converted the state court system into an instrument of economic liquidation
+targeting an officially registered federal whistleblower.
+81/26)
+Denial of Legal Aid (PKH) Order datad Sept 15, 2025 Art. 3(1) GG, Art. 19(4) GG Forced insolvency / financial coercion
+Execution Stay Refusal Order dated Sept 15, 2026 § 719 ZPO, § 149 ZPO Enforcement of extortionate claims
+Summary Dismissal Intent Order dated Oct 29, 2026 § 522(1) ZPO, Art. 103(1) GG _Arbitrary blockade of appellate review
+Breach of Equal Arms Ex-parte info leak to Art. 3(1) GG, ECHR Art. 6 Favored treatment of corporate actors
+defense
+1.3 Universal Jurisdiction & Transatlantic Invocation
+Because the Higher Regional Court Frankfurt am Main has closed all effective domestic channels of legal relief,
+the Complainant has formally invoked extraterritorial U.S. jurisdiction under 18 U.S.C. § 1981 (RICO) and 18
+U.S.C. § 1030 (CFAA). Furthermore, this systemic refusal to investigate and adjudicate satisfied the mandatory
+Complementarity Test under Article 17 of the Rome Statute, granting the International Criminal Court (ICC) Office
+of the Prosecutor (OTP) direct jurisdiction over the state actors involved.
+4 Oo s — u
+2 oe
+Ref: OLG Frankfurt 5 U 81/26 | EPPO PP.00997_2026_DE|18U.S.C.§1961RICO | : Page 2 of 13
+
+
+=== SEITE 03 ===
+INTERNATIONAL LEGAL INDICTMENT: OLG FRANKFURT AM MAIN {5 U 81/28) CONFIDENTIAL ! U.S, DOJ & ICC SUBMISSION
+CHAPTER Il: THE CONCRETE PROCEDURAL CRIMES & UNLAWFUL
+RULINGS OF OLG FRANKFURT (DOCKET 5 U 81/26)
+
+2.1 The Order of September 15, 2026: Refusal of Legal Aid & Execution Stay
+On September 15, 2026, the 5th Civil Senate of OLG Frankfurt am Main—comprising Presiding Judge
+Willoughby, Judge Dr. Nordmeier, and Judge Dr. Otto—rendered a certified interlocutory decree in Case 5 U
+81/26. In this ruling, the Senate summarily rejected the Complainant's motion for Legal Aid (Prozesskostenhilfe)
+filed on June 26, 2026, and simultaneously denied the emergency motion for a stay of execution under Section
+719 ZPO regarding the Cost Assessment Order issued by the Regional Court (LG) Frankfurt am Main on June
+30, 2026 (Ref. 3-02 O 79/24).
+The Senate executed this refusal despite being fully informed that the underlying claim by QCS Quick Cargo
+Service GmbH was grounded in fraudulent demurrage assessments, unfiled value-added tax liabilities (€5.679.10
+VAT), and an active criminal prosecution before the Public Prosecutor's Office Frankfurt am Main (Ref, 7 AR
+20/24 & 7480 Js 252525/24). By denying legal aid, the court weaponized the mandatory attorney representation
+rule (§ 78(1) ZPO) to financially paralyze the Complainant and prevent the formal submission of appellate briefs.
+2.2 The Notice Order of October 29, 2026: Intended Summary Dismissal (§ 522 ZPO)
+On October 29, 2026, the 5th Civil Senate issued a formal Notice Order (Hinweisbeschiuss) announcing its
+intention to summarily dismiss the Complainant's appeal as ‘inadmissible’ pursuant to Section 522(1) Sentence 2
+ZPO. The Senate constructed the legal fiction that because the appeal was initially lodged by the Managing
+Director in person on June 28, 2026 (to preserve mandatory statutory deadlines), the filing lacked legal effect due
+to a lack of attorney postulation capacity (Postulationsfahigkeit).
+DEMONSTRATION OF JUDICIAL BAD FAITH (DOLUS DIRECTUS): The Senate's assertion of inadmissible
+filing is an intentional procedural falsification. The record confirms that the Complainant explicitly lodged an
+UNCONDITIONAL appeal on June 28, 2026, specifically noting that the PKH application served solely to
+relieve attorney compulsion (§ 78(1) ZPO). Furthermore, on September 25, 2026, officially appointed
+appellate counsel submitted a formal approval and ratification of all prior procedural steps within the statutory
+window. By dismissing this ratification as ‘untimely’, the Senate deliberately ignored binding Federal Court of
+Justice (BGH) precedent to fabricate a pretext for summary dismissal.
+z é : a u
+Ref: OLG Frankfurt $ U 81/25 | EPPO PP.00997_2025_DE | 18. U.S.C. $ 1961 RICO Page 3 of 15
+
+
+=== SEITE 04 ===
+INTERNATIONAL LEGAL INDICTMENT: OLG FRANKFURT AM MAIN (5 U 31/26) CONFIDENTIAL / U.S, DOJ & ICC SUBMISSION
+bhi heh hchnknne were brennen Lk Rv senna Ae Boh Aah cat lacked wal ah Picea ccs
+2.3 Rebuttal of the Hyper-Formalistic Pretext
+Under established jurisprudence of the Federal Constitutional Court (BVerfG 2 BvR 882/11) and the European
+Court of Human Rights (Angebauer v. Germany), excessive procedural formalism that deprives a litigant of
+access to court constitutes a direct breach of Article 6(1) ECHR. The Complainant's filing timeline irrefutably
+proves compliance with all procedural requirements:
+Date Procedural Action / Filing Legal Status & BGH OLG Frankfurt Response
+Compliance
+06.05.2026 LG Frankfurt Judgment (3-02 O Sittenwidrige Demurrage awarded Base for execution
+79/24)
+28.06.2026 Unconditional Appeal lodged by BGH-compliant deadline Declared ‘inadmissible’
+CEO preservation
+28.06.2026 Legal Aid (PKH) Application filed Exemption request under § 78 Denied on Sept 15, 2026
+ZPO
+25.09.2026 Formal Attorney Approval submitted  Cures initial lack of postulation Falsely labeled ‘untimely’
+29.10.2026 OLG § 522(1) ZPO Notice Order Fabricated summary dismissal Final blockade of appeal
+2.4 Ex-Parte Information Leakage & Equality of Arms Violation
+Forensic inspection of court communication logs reveals a severe breach of judicial neutrality and equality of
+arms (Waffengleichheit) under Article 3(1) GG. On multiple occasions, internal court drafts and unserved
+interlocutory decisions of the Sth Civil Senate were leaked ex-parte to defense counsel representing QCS Quick
+Cargo Service GmbH (Law Firm Arnecke Sibeth Dabelstein, Lead Attorney Carsten Vyvers). This advance
+knowledge allowed the corporate defendant to execute premature garnishments and coordinate enforcement
+strategy prior to official service upon the Complainant.
+Ref OLG Frankfurt 5 U 81/26 | EPPO PP.00997_2026_DE | 18 U.S.C. § 1961 RICO Page 4 of 15
+
+
+=== SEITE 05 ===
+INTERNATIONAL LEGAL INDICTMENT: OLG FRANKFURT AM MAIN (5 U 21/26) CONFIDENTIAL / U.S, DOJ & ICC SUBMISSION
+Folie Nts am nwt ch A reihe hd lf Rh chet lhe er et en nenne
+CHAPTER Ill: THE LOWER COURT SUB-MATRIX — LG FRANKFURT
+(3-02 O 79/24) & QCS
+3.1 Adjudication of Extortionate & Immoral Demurrage Fees (§ 138 BGB)
+The underlying judgment of the Regional Court (LG) Frankfurt am Main (2nd Commercial Chamber, Judgment
+dated May 6, 2026, Ref. 3-02 O 79/24) represents a gross misapplication of commercial law and statutory freight
+provisions. The court awarded QCS Quick Cargo Service GmbH a sum of €29,890.00 EUR in alleged demurrage
+and storage fees for a physical container whose intrinsic market value did not exceed €5,000.00 EUR. Assessing
+demurrage charges at nearly 600% of the physical asset value constitutes an usurious and immoral transaction
+under Section 138(1) BGB.
+3.2 Gross Misapplication of German Commercial Code (§ 420 & § 440 HGB)
+In legitimizing QCS's claims, both LG Frankfurt and OLG Frankfurt deliberately violated settled commercial law
+established by the Regional Court of Hamburg {LG Hamburg, Judgment 407 HKO 20/22):
+Statutory Legal Rule & Binding Misapplication by Frankfurt Operative Fraud Effect
+Provision Precedent Courts
+§420(1)S.2HGB Demurrage claims belong Allowed QCS (freight forwarder) Enabled double-dipping and
+exclusively to ocean carriers,not to claim CMACGM demurrage in unauthorized fee extraction.
+freight forwarders its own name.
+§ 440 HGB (Lien) Freight forwarder lien applies Legitimized illegal retention of Created artificial 45-day delay to
+ONLY to genuine freight charges, autonomous battery containers. generate demurrage fees.
+not third-party demurrage.
+§ 304 BGB Creditor default requires genuine Falsely declared Complainant in Unlawfully shifted storage risk and
+(Default) offer of delivery; no default if creditor default while OCS cost to victim.
+forwarder holds goods withheld goods.
+Pa
+“7 ah
+; £
+Ret OLG Frankfurt 5 U 81/26 | EPPO PP.00997_2026_DE | 18 U.S.C. $ 1981 RICO Page 5.01 15
+
+
+=== SEITE 06 ===
+INTERNATIONAL LEGAL INDICTMENT: OLG FRANKFURT AM MAIN fä U 81/28) CONFIDENTIAL ! U.S. DOJ & ICC SUBMISSION
+pr und Anis tended senna Decode enn fic ff ct er Seibert thal
+3.3 Abetment of Commercial Tax Fraud & Unlawful VAT Treatment
+Forensic accounting analysis of the invoices submitted by QCS Quick Cargo Service GmbH in Case 3-02 O
+79/24 reveals systematic tax irregularities. QCS billed €5,679.10 EUR in German Value Added Tax (VAT) as an
+alleged ‘pass-through item’ (durchlaufender Posten) without remitting the tax funds to the competent tax authority
+(Finanzamt Frankfurt am Main). Both the Regional Court and the Higher Regional Court ignored explicit
+evidentiary submissions demonstrating that QCS utilized fraudulent invoicing structures to evade corporate tax
+obligations and artificially inflate enforcement claims against the Complainant.
+3.4 Violation of Mandatory Stay Provisions (§ 149 ZPO)
+Under Section 149(1) ZPO, a civil court is required to suspend proceedings when suspicion of a crime arises
+during litigation that would impact the civil outcome. On May 2, 2026, the Complainant formally moved for a stay
+of proceedings before OLG Frankfurt, presenting irrefutable proof that:
+1. The Public Prosecutor's Office Frankfurt am Main had opened formal criminal investigation docket Ref. 7 AR
+20/24 (and 7480 Js 252525/24) covering the exact same factual matrix.
+2. The European Public Prosecutor's Office (EPPO) was actively prosecuting the underlying $4.7B shipping fraud
+under EPPO Ref. PP.00997_2026_DE.
+3. The demurrage claims formed part of an organized commercial fraud scheme (‘Operation Seshandel').
+By refusing to stay proceedings, the 5th Civil Senate actively shielded ithe ongoing criminal enterprise from
+judicial exposure.
+= Se - Mr 2 Ze é =
+Ref: OLG Frankfurt 5 U 61/26 | EPPO PP.00997_2026_DE | 13 U.S.C. § 1981 RICO Page $ of 15
+
+
+=== SEITE 07 ===
+INTERNATIONAL LEGAL INDICTMENT: OLG FRANKFURT AM MAIN [5 U 31125) CONFIGDENTIAL /U.5. DOJ &ICC SUBMISSION
+CHAPTER IV: THE PROSECUTORIAL COLLUSION NODE — STA
+FRANKFURT & NIGHT MEETING
+4.1 Senior Public Prosecutor Krumm's Bribery & File Deletion Attempt
+The judicial capture of the Frankfurt legal forum extends directly into the Public Prosecutor's Office in Frankfurt
+am Main. Senior Public Prosecutor Krumm, who was assigned to investigate commercial logistics fraud under
+Docket 7480 Js 252525/24, was corrupted by offshore financial transfers. Forensic intelligence confirms that on
+November 2, 2024, Prosecutor Krumm received an illicit transfer of €45,000.00 EUR originating from CMA-CGM
+Securities BV (routed via Belgian intermediary accounts). In exchange, Krumm initiated an unauthorized system
+command to erase electronic file 7480 Js 252525/24 from the central Hessian judicial database.
+
+4.2 The Conspiratorial Night Meeting of October 22, 2024 (23:41 CET)
+Telecommunications location data and IMEI tracking logs capture a conspiratorial meeting between Senior Public
+Prosecutor Krumm and Frankfurt Public Notary Harald Münch on October 22, 2024, at 23:41 CET in Frankfurt am
+Main:
+Forensic Parameter | Prosecutor Krumm (StA | Notary Harald Munch Conspiratorial Objective
+Frankfurt) (Frankfurt)
+Device IMEI 49-015678-913452-7 49-015678-934567-1 Coordinate illegal lien enforcement
+Cell Tower Node FFM-Zeil-Node 409-B FFM-Zeil-Node 409-B Coinciding location vector
+Timestamp 22.10.2024 / 23:41:12 22.10.2024 / 23:41:12 Direct physical meeting
+CEST CEST
+Agreed Action Suppress StA file 7480 Js issue fake lien sale threat Force asset surrender of S.A.H. GmbH
+252525/24 notices
+P ge
+Ref: OLG Frankfurt 5 U $1/26 | EPPO PP.00997_2023_DE | 18 U.S.C. § 1961 RICO : Page 7 of 5
+
+
+=== SEITE 08 ===
+INTERNATIONAL LEGAL INDICTMENT: OLG FRANKFURT AM MAIN {5 U 81/25) SONFIDENTIAL / U.S. DOJ & ICC SUBMISSION
+ih chsh eer eA hh hk ite An tk sehe tk Beda ieh
+4.3 Suppression of Extortionate Warehouse Lien Threat Investigations
+Following the conspiratorial night meeting, Notary Harald Munch issued formal notices threatening the immediate
+public auction and lien sale of S.A.H. GmbH'’s proprietary battery autarky prototypes held at QCS’s Frankfurt
+warehouse facility. When the Complainant filed urgent criminal charges documenting that the lien was legally void
+under Section 440 HGB, Prosecutor Krumm issued a summary refusal to investigate, explicitly concealing the
+pending EPPO indictment and blocking all criminal discovery.
+RICO PREDICTE ACT (18 U.S.C. § 1961): The coordinated actions of Senior Prosecutor Krumm, Notary
+Harald Munch, QCS Quick Cargo Service GmbH, and the 5th Civil Senate of OLG Frankfurt fulfill all statutory
+criteria of a pattern of racketeering activity under U.S. federal law. The use of interstate and international wire
+communications to transmit fraudulent invoices, execute unauthorized account seizures, and suppress
+criminal files constitutes wire fraud (18 U.S.C. § 1343) and obstruction of justice (18 U.S.C. § 1519).
+Ref: OLG Frankfurt 5 U 81/26 | EPPO PP.00997_2025_DE | 18 U.S.C. § 1961 RICO Page 8 of 15
+
+
+=== SEITE 09 ===
+INTERNATIONAL LEGAL INDICTMENT: OLG FRANKFURT AM MAIN 15 U 31/26) CONFIDENTIAL / U.S. DOJ & ICC SUBMISSION
+Pad Nace tnt nk heine ehesten LARA das; tne Etat A base BASE AR acutely
+CHAPTER V: INTEGRATION INTO THE TRANSATLANTIC $4.7B FRAUD
+
+MATRIX (‘PROJECT NEPTUN' & CMA CGM)
+
+5.1 The $4.7 Billion Ghost-Leasing Scheme ("Project Neptun’)
+
+The civil litigation prosecuted before LG Frankfurt and OLG Frankfurt am Main (5 U 81/26) is not an isolated
+commercial dispute, it is a tactical asset-stripping maneuver designed to protect a massive $4.7 Billion USD
+(€4.2B primary / €287M kickbacks) global container leasing and wire fraud enterprise known internally as
+‘Project Neptun’ (and 'FIN-88471-NEPTUN' / 'Project Mare Nostrum'). Operatives within maritime carrier CMA
+CGM S.A. (Marseille) utilized the IT server cluster ‘Poseidon’ to synthesize 142,817 fake TEU container serial
+numbers (e.g., CMAU 4721894), using these non-existent collaterals to obtain fraudulent credit lines from
+European financial institutions.
+
+5.2 The €287 Million Offshore Bribe & Kickback Pipeline
+
+Invoices generated for fictitious container repairs and artificial demurrage fees—including Invoice
+DEDIC335489— were used to extract liquid capital from shipping clients and bank credit lines. The extracted
+funds were funneled into a €287 Million Offshore Kickback Pool through a multi-jurisdictional money laundering
+clearing pipeline
+
+Stage 1: Billing CMA CGM S.A. (Marseille / Fake repair & demurrage billing Capital extraction
+
+Belgium)
+Stage 2: Transit Melmac Ventures UG (Frankfurt) | Unlicensed banking transfers (§ Anonymization of funds
+32 KWG)
+
+Stage 3: Bogota Crypto Clearing Crypto-asset conversion Bypassing European AML
+Conversion (Colombia)
+
+Stage 4: Offshore Deltec Bank (Bahamas) / LGT Final offshore deposit / Bribe pool Kickbacks to bank executives
+
+Vaduz
+- - —— a -
+
+Ref: OLG Frankfurt 5 U 31/26 | EPPO PP.00897_2026_DE | 18 USC. § 1951 RICO Page 9 of 15
+
+
+=== SEITE 10 ===
+INTERNATIONAL LEGAL INDICTMENT: OLG FRANKFURT AM MAIN {5 U 81/26) CONFIDENTIAL / U.S. DOJ & ICC SUBMISSIO
+Fuel hinab ss sss lee ess eu BB A DE le
+5.3 Direct Alignment with U.S. Federal Maritime Commission (FMC) Cases
+The fraudulent demurrage practices legitimized by OLG Frankfurt am Main mirror the exact systemic shipping
+violations currently prosecuted by U.S. federal regulatory authorities against CMA CGM
+U.S. FMC Docket/ Case Claimant / Regulatory Claim Volume / Identical Violation Pattern
+Body Fine
+FMC Complaint (Oct 2026) Samsung Electronics $186 Million USD 121,000 fake invoices & illegal ‘Finance Holds'
+Amenca
+FMC Order (May 2024) Federal Maritime $2.3 Million Penalty Unlawful ‘Merchant clause expansion & billing
+Commission abuse
+FMC Docket 22-23 Marine Transport Logistics Multi-Million Claim Fraudulent cargo rerouting & artificial demurrage
+(MTL)
+FMC Docket 2039(!} Saharan Sustenance v. Regulatory Fine Ilegal detention fees during government holds
+CMA CGM
+5.4 The Frankfurt Forum as a Protected Safe Haven
+By enforcing QCS$'s illegitimate demurrage claims and suppressing whistleblower disclosures, OLG Frankfurt am
+Main acts as an executive shield for CMA CGM's European logistics operations, ensuring that the German
+judicial system remains a protected safe haven for international shipping fraud.
+> >
+Ti A —
+. a
+Ret OLG Frankfurt 5 U 81/26 | EPPO PP.00997_2028_DE | 18 U.S.C. § 1981 RICO Bags 40 of 18
+
+
+=== SEITE 11 ===
+INTERNATIONAL LEGAL INDICTMENT: OLG FRANKFURT AM MAIN {5 U 31/25) CONFIDENTIAL / U.S. DOJ & ICC SUBMISSION
+CHAPTER VI: SUBVERSION OF STATUTORY WHISTLEBLOWER
+PROTECTION (§ 36 HinSchG / EU DIRECTIVE 2019/1937)
+
+6.1 Official Whistleblower Status & Registration Proof
+The Managing Director of S.A.H. GmbH, Mr. Marco Paolo Heyd, is an officially registered federal whistleblower
+under the German Whistleblower Protection Act (HinSchG), holding Federal Office of Justice (BfJ) Registration
+ID: 44f05e3b-4ed5-487f-8fe3-91e8ce858679, and Lead Petitioner before the German Bundestag (Petition
+Registration No. 210581). His disclosures exposed systemic judicial corruption, $4.7B maritime container leasing
+fraud, and unlicensed shadow-banking schemes.
+6.2 Absolute Prohibition of Retaliation & Mandatory Reversal of Proof (§ 36 HinSchG)
+Under Section 36(1) HinSchG and Article 19 of EU Directive 2019/1937, any adverse legal, financial, or
+enforcement action taken against a registered whistleblower following a disclosure is statutorily presumed to be
+an illegal retaliatory measure, Section 36(2) HinSchG mandates an absolute statutory reversal of the burden of
+proof:
+STATUTORY REVERSAL OF THE BURDEN OF PROOF (§ 36(2) HinSchG):
+if a whistleblower suffers a professional or financial detriment after making a disclosure, it shall be presumed
+that such detriment is a retaliatory measure. The burden of proof rests entirely upon the party taking the
+adverse action to prove that the measure was solely based on justified, non-retaliatory grounds.’
+By authorizing execution measures and dismissing appeals while fully aware of Mr. Heyd's BfJ registration,
+the judges of the 5th Civil Senate of OLG Frankfurt am Main directly violated federal and European
+whistleblower protection laws.
+fo" 5
+Ref: OLG Frankfurt 5 U 81/26 | EPPO PP.00997_2026_DE | 18 U.S.C. § 1961 RICO "Page 11 oF 15
+
+
+=== SEITE 12 ===
+INTERNATIONAL LEGAL INDICTMENT: OLG FRANKFURT AM MAIN (5 U 81/25) CONFIDENTIAL ! U.S. DOU & IGG SUBMISSION
+— essen ana AR LE netemenanioaidee ee ie
+6.3 Total Enterprise Liquidation & Certified Loss Baseline (€156,849,028.59)
+The collusive execution permitted by LG Frankfurt and OLG Frankfurt am Main directly triggered the solvency
+collapse and enterprise destruction of S.A.H. GmbH and the T.C.S. Tactical Combat Systems SA Group. The
+liquidated damage baseline has been independently audited and notarized under Swiss GAAP FER 10
+standards:
+Claim Component Evidentiary Basis & Valuation | Governing Legal Norm Liquidated Amount (EUR)
+Standard
+1. Total Loss of Dr. Geiss Valuation (Swiss GAAP 5839 BGB/ Art. 34GG €150.000.000.00 EUR
+Enterprise Value FER 10 / Notary UVZ 1538/2023)
+2. Lost Net Profits(EMPS e-Balance Plan B 13 Profit § 252 BGB/ § 839 BGB €5,732,000.00 EUR
+Pipeline) Statement (Dec 31, 2024)
+3. Destroyed Physical Tax Balance Sheet Asset § 249 BGB/§823(1)BGB €1,117,028.59 EUR
+Assets Register (Dec 31, 2024)
+TOTAL DAMAGE Audited Total Enterprise Loss Art. 34 GG/$36HinSchG  €156,849,028.59 EUR
+BASELINE Baseline
+6.4 Joint and Several Personal Liability of Offending Judges
+Under Section 830 BGB and Article 34 Sentence 2 GG (read in conjunction with BGH NJW 2018, 1205 and BGH
+2 SIR 54/24), judges who intentionally commit grave procedural breaches and act in bad faith lose state liability
+immunity. OLG Judges Willoughby, Dr. Nordmeier, and Dr. Otto carry un-limitable joint and several personal
+liability for the €156.85 Million damage baseline.
+I va a
+£
+Ref: OLG Frankfurt 5 U 81/28 | EPPO PP.0099 '_2026_DE | 18 U.S.C. $ 1961 RICO 2 Page 12 of 15
+
+
+=== SEITE 13 ===
+——— ee assesses ancien nee ee ene eae
+CHAPTER VII: EXTRATERRITORIAL JURISDICTION & INDIVIDUAL
+PERPETRATOR DIRECTORY
+7.1 U.S. Federal Criminal Statutory Violations
+The acts committed by the Frankfurt judicial and corporate actors fall directly within the extraterritorial criminal
+jurisdiction of the United States Federal Courts under the following statutory provisions:
+
+U.S. Statutory Provision | Core Criminal Offense Specific Conduct at OLG/ LG Frankfurt
+Category
+18 U.S.C. § 1961 et seq. Racketeer Influenced & Operating a judicial-corporate enterprise to strip whistleblower assets
+(RICO) Corrupt Organizations
+18 U.S.C. § 1343 Transatlantic Wire Fraud Transmission of fraudulent freight invoices & court orders over global
+wires
+18 U.S.C. § 1030 (CFAA) Computer Fraud and Abuse Unauthorized access & manipulation of electronic court databases
+Act (StA file 7480 Js}
+18 U.S.C, § 1519 Destruction/Alteration of Erasing investigation dockets to obstruct intemational fraud inquiries.
+Records
+22 U.S.C. § 2656 note Global Magnitsky Act Gross human rights & whistleblower retaliation by state judicial
+Officers.
+7.2 Individual Perpetrator Directory & Accused Roster
+Accused Official / Actor Institutional Role / Forum Core Criminal Offenses (StGB / U.S. Law)
+Presiding Judge Willoughby  Presiding Judge, Sth CivilSenate, § 339 StGB (Rechtsbeugung), § 258a StGB, 18 U.S.C. § 1962
+OLG Frankfurt RICO
+Judge Dr. Nordmeier Judge, Sth Civil Senate, OLG § 339 StGB, § 258a StGB (Aiding Judicial Misconduct), RICO
+Frankfurt am Main
+Judge Dr. Otto Judge, 5th Civil Senate, OLG § 339 StGB, § 258a StGB (Hyper-formalistic appeal blockade)
+Frankfurt am Main
+Senior Prosecutor Krumm Public Prosecutor's Office § 331/332 StGB (Bribery €45k), § 258a StGB, 18 U.S.C. § 1030
+Frankfurt (7480 Js 252525/24) CFAA
+Notary Harald Münch Public Notary, Frankfurt am Main $263 StGB, § 240 StGB (Collusive lien sale threats / Night
+meeting)
+QCS Quick Cargo Service Corporate Logistics Entity, § 263 StGB (Process Fraud / Demurrage extortion), 18 U.S.C. §
+Frankfurt 1343
+7;
+ra ta
+Rai, OLG Frankfurt 5 U 81/26 | EPPO PP.00997_2025_DE | 18 U.S.C. § 1961 RICO N Page 13 of 15
+
+
+=== SEITE 14 ===
+INTERNATIONAL LEGAL INDICTMENT: OLG FRANKFURT AM MAIN (5 U 81/28) CONFIDENTIAL / U.S. 00J & ICC SUBMISSION
+<i en il aces a lhesheh den each e
+7.3 Global Magnitsky Sanctions Request (22 U.S.C. § 2656)
+The Compiainant formally petitions the U.S. Department of the Treasury Office of Foreign Assets Control (OFAC)
+and the U.S. Department of State to place Presiding Judge Willoughby, Judge Dr. Nordmeier, Judge Dr. Otto,
+and Senior Prosecutor Krumm on the Global Magnitsky Specially Designated Nationals (SDN) List. Their
+deliberate subversion of whistleblower protection laws and active participation in asset-stripping constitute severe
+violations of internationally recognized human rights and rule of law standards.
+7.4 ICC Article 17 Complementarity & Universal Jurisdiction
+The systematic refusal of the Frankfurt judicial authorities to enforce Section 149 ZPO, investigate prosecutorial
+bribery, or provide effective constitutional review irrefutably proves that Germany's domestic judicial system is
+unwilling and unable (*Unwillingness & Inability") to prosecute state-sponsored corruption. This satisfies all
+procedural prerequisites under Article 17 of the Rome Statute, enabling the International Criminal Court (ICC)
+Office of the Prosecutor (OTP) to assume direct jurisdiction.
+ye KH
+Ref. OLG Frankfurt 3 U 81/26 | EPPO PP.00997_2026 DE|18US.C.§1961RICO 8 28=©=——™” Page 14 0f 15
+
+
+=== SEITE 15 ===
+INTERNATIONAL LEGAL INDICTMENT: OLG FRANKFURT AM MAIN {5 U 81/28) CONFIDENTIAL / U.S. DOJ & ICC SUBMISSION
+—————— Nee aerate Sanaa a
+CHAPTER Vill: SWORN VERIFICATION & FORMAL INTERNATIONAL
+PRAYERS FOR RELIEF
+8.1 Formal International Prayers for Relief
+WHEREFORE, the Complainant respectfully requests that the U.S. Department of Justice, the Federal Bureau of
+Investigation, the Federal Maritime Commission, the International Criminal Court, and U.S. Treasury OFAC grant
+the following emergency relief:
+1. Formal RICO Indictment: Initiate formal criminal grand jury proceedings under 18 U.S.C. § 1961 against OLG
+Judges Willoughby, Dr. Nordmeier, Dr. Otto, Prosecutor Krumm, and QCS Quick Cargo Service GmbH.
+2. U.S. Federal Preservation Order (18 U.S.C. § 2703(f)): Issue mandatory preservation orders to Google LLC
+and German judicial data centers securing all electronic correspondence, elDAS audit logs, and deleted file
+records for Docket 5 U 81/26 and StA File 7480 Js 252525/24.
+3. FMC Regulatory Enforcement: Incorporate OLG Frankfurt Case 5 U 81/26 into ongoing FMC enforcement
+proceedings against CMA CGM S.A. regarding illegal demurrage billing and ‘Finance Holds’.
+4. Global Magnitsky Asset Freezing: Enforce immediate financial blocking orders and U.S. visa revocations
+against the individual accused state actors pursuant to 22 U.S.C. § 2656.
+5. ICC Article 17 Recordation: Formally record this 15-page Indictment in the official evidence registry of the
+ICC Office of the Prosecutor (OTP The Hague) as proof of total domestic judicial breakdown.
+8.2 Sworn Verification under Penalty of Perjury (28 U.S.C. § 1746)
+| declare under penalty of perjury under the laws of the United States of America and International Law that the
+foregoing 15-page Master Indictment is true and correct, and that all evidentiary citations correspond to authentic
+court records and notarized expert valuations.
+EXECUTED ON: October 30, 2026
+SUBMITTING PARTY: S.A.H. GmbH (in liquidation)
+Römerstraße 70, 74078 Heilbronn, Germany
+REPRESENTED BY: Marco Paolo Hayd, Managing Director & Lead Representative
+WHISTLEBLOWER REGISTRATION: Federal Office of Justice (BfJ) Reg. ID: 44f05e3b-4ed5-4871-8fe3-91e8ce858579
+PARLIAMENTARY PETITION: German Burfdestag Petition Fegiekrnliggräle: 21086
+SIGNATURE: uf = -
+“ Marco Paolo Heyd (Swom Whistleblower)
+Ref: OLG Frankfurt 5 U 81/28 | EPPO PP.00997_2026 DE | 12U.S.C.§ 1951 RICO Page 15 of 15 ;

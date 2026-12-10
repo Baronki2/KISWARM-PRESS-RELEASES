@@ -1,0 +1,341 @@
+=== SEITE 01 ===
+CRIMINAL PROSECUTION OF SYSTEMIC JUDICIAL PERVERSION, CONSTITUTIONAL SABOTAGE, AND
+STATE-SPONSORED COERCION IN THE FEDERAL REPUBLIC OF GERMANY
+PROSECUTION DOCKET NO.: INT-PROS-2026-DE-009
+PRIMARY RELEVANT DOMESTIC DOCKETS: Federal Constitutional Court (BVerfG) AR 6768/26 | Higher Regional Court (OLG)
+Stuttgart 6 U 59/26, 6 W 25/26, 8 W 343/26 | District Court (LG) Heilbronn | 3 0 57/26 | Administrative Court (VG) Stuttgart 1 K
+10488/26 | Federal General Prosecutor (GBA) Karlsruhe Criminal Indietment dated Oct 8, 2026
+1. FORMAL ACCUSATION BY THE PROSECUTOR GENERAL
+The International Special Prosecutor General, acting under the mandate of Universal Jurisdiction, the International Covenant on
+Civil and Political Rights (ICCPR Article 14), the United Nations Convention Against Corruption (UNCAC Article 11), and
+customary international law, formally issues this Bill of Indictment against the named judicial officers, court officials, and state
+prosecutors of the Federal Republic of Germany.
+THE PROSECUTION CHARGES THAT: Beginning in May 2026 and continuing continuously through October 2026, the Accused,
+individually and in conscious criminal concert, established a coordinated system of judicial self-protection, procedural coercion,
+and administrative blockade. They weaponized formal procedural rules to deprive citizens of their statutory and constitutional
+judge, forged judicial decrees under false pretexts, suppressed emergency constitutional stay petitions (§ 32 BVerfGG), and
+executed financial retaliatory measures against an officially registered whistleblower, thereby subverting the Free Democratic
+Basic Order and violating binding international treaties.
+ROSTER OF INDICTED ACCUSED PARTIES:
+No. | Accused Party & Rank Official Position / Court Primary Statutory / Criminal Charges
+1 | Regierungsdirektorin Krause-Reul BVerfG Presidential Dept. / Registry Referentin | StGB § 258a (Obstruction), § 339/357 (Perversion), |
+| | ICCPR Art. 14
+2 Regierungsangestellte Ehrler BVerfG General Register Official StGB § 258a (Beihilfe), § 339 (Perversion), ECHR
+Art. 6
+3 VRIOLG Dr. Oliver Mosthaf | Presiding Judge, OLG Stuttgart 6th Civil Senate | StGB § 339 (Judicial Perversion), § 258a, GG Art.
+| 101(1)8.2 |
+| | |
+14 RiOLG Jochen Kapp Judge, OLG Stuttgart 6th Civil Senate StGB § 339 (Judicial Perversion), eIDAS Recusal
+Fraud
+5 Ri'inLG Dr. Caroline Rucireto Judge, OLG Stuttgart 6th Civil Senate | StGB § 339 (Judicial Perversion), Procedural
+| Coercion
+6 Rechtspflegerin Wurst Judicial Officer, LG Heilbronn | StGB § 339 (Perversion), § 263 (Fraud), Execution
+Fraud
+7 | Public Prosecutors StA Heilbronn | Public Prosecution Office Heilbronn (257 Js | StGB § 258a (Obstruction in Office), Cover-Up of
+| | 31024/26) Judicial Crime
+| 8 Public Prosecutors GenStA Stuttgart General Public Prosecution Office Stuttgart StGB § 356 (Betrayal of Client Interests), Dual-Role
+| Abuse
+ee Zu Page 1 of 10 —— oe 2
+we a.
+a
+
+
+=== SEITE 02 ===
+INTERNATIONAL BILL OF INDICTMENT — PROSECUTION OF GERMAN JUDICIAL CORRUPTION UNIVERSAL JURISDICTION SUBMISSION
+2. STATEMENT OF FACTS & PROCEDURAL CHRONOLOGY
+The charges set forth in this Indictment are grounded in unalterable primary court records, qualified electronic signature (qES)
+cryptographic audit logs, and official written correspondence issued by the German judiciary.
+2.1 The Underlying Legal Dispute & Unsigned Default Judgment (LG Heilbronn)
+On April 22, 2026, District Court (LG) Heilbronn issued an default judgment in docket | 3 O 57/26 against S.A.H. GmbH
+(represented by CEO Marco Paolo Heyd). The judgment lacked mandatory judicial signatures and statutory finality. Despite
+pending appeals and formal objections, Judicial Officer Wurst issued a Cost Execution Decree on August 27, 2026, demanding
+immediate payment of EUR 33,223.19 under threat of immediate corporate account seizure and forced bankruptcy (§ 15a InsO).
+2.2 The Appeal & Emergency Motions before OLG Stuttgart (Az. 6 U 59/26, 6 W 25/26)
+The applicant filed emergency petitions under Sections 719 and 707 ZPO for an immediate stay of execution. On May 22, 2026,
+the 6th Civil Senate of OLG Stuttgart (under Presiding Judge Dr. Oliver Mosthaf) summarily dismissed the emergency stay
+motion by dogmatically mischaracterizing it as an ‘inadmissible appeal’, deliberately ignoring the imminent threat of irreparable
+financial destruction.
+2.3 Formal Recusal Motion & Procedural Splitting (Az. 6 W 32/26 / 8 W 343/26)
+Following blatant judicial bias, the applicant filed formal recusal motions against Judges Dr. Mosthaf, Kapp, and Dr. Rucireto
+under Section 42 ZPO. To circumvent statutory disqualification bars (§ 47 ZPO), the 6th Civil Senate executed an artificial
+procedural split on September 4, 2026, transferring the cost appeal (6 W 32/26) to the 8th Civil Senate (renamed 8 W 343/26)
+while retaining the recusal appeal (6 W 25/26).
+CORE EVIDENTIARY ANCHOR | — REPRESENTATION FRAUD; On July 16, 2026, OLG Stuttgart issued written confirmation Gz.
+178/26 F20 kf formally certifying RAe Fichter & Kollegen as attorney of record. Nevertheless, on September 9, 2026, OLG
+Stuttgart dismissed the recusal appeal under the fabricated pretext of ‘missing legal counsel’ (Section 78(1) ZPO), directly
+contradicting its own records.
+2.4 Cryptographic Audit Proof of Recusal Fraud (elDAS Audit Log)
+Under Section 45(1) ZPO, challenged judges are strictly prohibited from deciding recusal motions directed against themselves
+(*Nemo iudex in causa sua*). Cryptographic elDAS qualified electronic signature (qES) audit logs dated September 10, 2026,
+provide unalterable proof that challenged Judges VRIOLG Dr. Mosthaf and RiOLG Kapp personally signed the dismissal order 6
+W 25/26 on September 9, 2026, at 11:23 and 11:16 AM, thereby executing unlawful judicial self-empowerment.
+Signatory Judge Challenged Status gES Timestamp Action Executed Legal Violation
+(UTC)
+| RIOLG Jochen Kapp | Personally Challenged | 2026-09-09 11:16:42 Signed Rejection Decree 6 W | ZPO § 45(1), GG Art. 101(1)
+| 25/26 | 8.2
+ES m De
+VRIOLG Dr. Oliver Mosthaf Personally Challenged | 2026-09-09 11:23:15 Signed Rejection Decree 6 W ZPO 8 45(1), StGB 8 339
+25/26
+ES Audit Log Certified j eIDAS Verified za 2026-09-1 0 08:14:02 Unlawful Self-Decision :
+Sealed
+CONFIDENTIAL & PRIVILEGED — INTERNATIONAL SPECIAL PROSECUTOR DOCKET _ j ee Page20f10 .
+a dl
+
+
+=== SEITE 03 ===
+INTERNATIONAL BILL OF INDICTMENT — PROSECUTION OF GERMAN JUDICIAL CORRUPTION UNIVERSAL JURISDICTION SUBMISSION
+sath har nine koi i SMI ce Bi iia ant al EEE a na
+2.5 Constitutional Emergency Sabotage at BVerfG (Docket AR 6768/26)
+On September 25/27, 2026, the applicant submitted an emergency constitutional complaint and Section 32 BVerfGG application
+for an interim stay of execution to the Federal Constitutional Court (BVerfG), accompanied by supplementary evidentiary filings
+on October 3, 5, and 6, 2026. The filing demonstrated that immediate execution of the LG Heilbronn order would force
+mandatory corporate insolvency (§ 15a InsO) against an officially registered whistleblower.
+CORE EVIDENTIARY ANCHOR II — BVERFG REGISTRY CONFESSION: On October 1, 2026, Registry Referentin
+Regierungsdirektorin Krause-Reul and Official Ehrler issued written decree AR 6768/26, explicitly confessing that emergency
+petitions under Section 32 BVerfGG were deliberately withheld from Constitutional Justices:
+‘Daher ist davon abgesehen worden, eine richterliche Entscheidung herbeizuführen.‘ (‘Therefore, bringing about a judicial decision
+has been refrained from.')
+2.6 The Administrative Destruction Trap (Section 35b(7) BVerfGG)
+By isolating the constitutional complaint in the 'General Register’ (AR) rather than transferring it to the Judicial Register (1 BvR /
+1 BvQ), administrative registry staff usurped judicial functions. Under Section 35b(7) BVerfGG, filings remaining in the General
+Register are automatically destroyed after 5 years without ever undergoing judicial review, effectively nullifying constitutional
+protection (Art. 19(4) GG) and the right to a lawful judge (Art. 101(1) S. 2 GG).
+2.7 Prosecutorial Complicity & Dual-Role Conflict (§ 356 StGB)
+Public Prosecutor Offices StA Heilbronn (Decree 257 Js 31024/26 dated Sept 4, 2026) and Generalstaatsanwaltschaft Stuttgart
+systematically suppressed criminal complaints against judges for Judicial Perversion (§ 339 StGB). Simultaneously, GenStA
+Stuttgart represented the State of Baden-Wiirttemberg as civil defense counsel in VG Stuttgart (Az. 1 K 10488/26), actively
+suppressing criminal investigations while defending state liability claims, constituting Betrayal of Client Interests (§ 356 StGB).
+2.8 Retaliation Against Registered Whistleblower (§ 36 HinSchG)
+The applicant is an _ officially registered whistleblower under Federal Office of Justice ID
+44f05e3b-4ed5-487f-8fe3-91e8ce858679 and Bundestag Petition Registration No. 210581. The relentless financial execution
+measures executed by LG Heilbronn constitute illegal retaliatory measures under Section 36 HinSchG and EU Whistleblower
+Directive 2019/1937, operating under a statutory presumption of unlawful retaliation.
+Date of Filing Filing Reference & Subject Registry Action Executed Constitutional Violation
+2026-09-27 zweitwerBvgAntrag.pdf / Bvg27.09.pdf (§ 32 | Assigned to AR 6768/26 Denial of Emergency Injunction
+| BVerfGG Stay)
+| 2026-10-01 BVerfG Decree AR 6768/26 (Krause-Reul / Refused Judicial Submission Art. 101(1) S. 2 GG, Art. 19(4) GG
+| Ehrler)
+1 —-
+| 2026-10-03 Bvg03.10.pdf & Bvg3.10_2.pdf (qES Audit | Suppressed in AR File Denial of Right to be Heard
+| Proof) |
+| 2026-10-05 Bvg5.10.pdf (Prosecutorial Complicity Ruge) | Suppressed in AR File
+|2026- 0-06 Bvg6.10.pdf (International Escalation Notice) | Suppressed in AR File EU Whistleblower Dir. Breach
+CONFIDENTIAL & PRIVILEGED — INTERNATIONAL SPECIAL PROSECUTOR DOCKET —_ Page 3 of 10 2
+A
+
+
+=== SEITE 04 ===
+INTERNATIONAL BILL OF INDICTMENT — PROSECUTION OF GERMAN JUDICIAL CORRUPTION UNIVERSAL JURISDICTION SUBMISSION
+3. CHARGES & COUNT SUBSUMPTION UNDER LAW
+COUNT |: JUDICIAL PERVERSION & BAD FAITH (GERMAN STGB § 339 / ICCPR ART. 14 / ECHR ART. 6)
+3.1 Statutory Definition & Benchmark Precedent:
+Under Section 339 of the German Criminal Code (StGB), any judge or arbitrator who intentionally perverts the law in favor of or to
+the detriment of a party commits Judicial Perversion, punishable by imprisonment from 1 to 5 years. Under landmark Federal
+Court of Justice precedent (BGH, Judgment of Nov 20, 2024 - 2 StR 54/24), a judge perverts the law when executing a grave,
+conscious violation of elementary procedural rules that deprives a party of basic constitutional guarantees.
+3.2 Specific Criminal Acts Committed by Accused Judges Mosthaf, Kapp, and Rucireto:
++ Unlawful Self-Decision on Disqualification: Accused Dr. Mosthaf and Kapp personally signed the decree dismissing recusal
+motions directed against themselves (6 W 25/26), violating Section 45(1) ZPO, Article 101(1) Sentence 2 GG, and BVerfG
+jurisprudence (1 BvR 2853/11).
+« Falsification of Legal Representation: Accused judges falsely asserted in their decree that the applicant lacked legal
+representation, despite possessing written court confirmation Gz. 178/26 F20 kf certifying RAe Fichter & Kollegen.
++ Procedural Splitting to Bypass Statutory Bars: Artificially splitting docket 6 W 32/26 on Sept 4, 2026, to bypass Section 47 ZPO
+prohibitions while maintaining jurisdiction over recusal.
+3.3 International Law Violation:
+These acts violate the fundamental right to an independent and impartial tribunal established by an unambiguous law under
+Article 14(1) ICCPR and Article 6(1) ECHR.
+Accused Party Criminal Act Executed Domestic Norm Violated International Norm Violated
+VRIOLG Dr. Oliver Mosthaf | Signed Recusal Rejection in Own Case StGB 8 339, ZPO § 45(1), GG ICCPR Art. 14(1), ECHR Art. 6(1)
+| Art. 101 |
+RIOLG Jochen Kapp | eIDAS qES Signature on 6 W 25/26 | StGB § 339, ZPO § 45(1), GG ICCPR Art. 14(1), ECHR Art. 6(1)
+| Art. 101
+|
+fo Te
+| RiinLG Dr. Caroline Rucireto | Conscious Concert in Recusal Rejection | StGB § 339, ZPO § 45(1), GG | ICCPR Art. 14(1), ECHR Art. 6(1)
+| Art. 103 | |
+CONFIDENTIAL & PRIVILEGED — INTERNATIONAL SPECIAL PROSECUTORDOCKET m age 4 of 10 le
+
+
+=== SEITE 05 ===
+INTERNATIONAL BILL OF INDICTMENT — PROSECUTION OF GERMAN JUDICIAL CORRUPTION UNIVERSAL JURISDICTION SUBMISSION
+COUNT II: OBSTRUCTION OF JUSTICE IN OFFICE (GERMAN STGB § 258a / UNCAC ART. 11)
+4.1 Statutory Definition & Benchmark Precedent:
+Under Section 258a StGB, any public official who intentionally prevents another person from being prosecuted or punished in
+accordance with the criminal law commits Obstruction of Justice in Office. Under Federal Court of Justice precedent (BGH,
+Judgment of Dec 22, 2020 - 1 StR 165/19), an official obstructs justice when actively preventing higher judicial or prosecutorial
+review of unlawful official acts.
+4.2 Specific Criminal Acts Committed by Accused Krause-Reul and Ehrler (BVerfG):
++ Administrative Interception of Stay Petitions: By issuing Decree AR 6768/26 on Oct 1, 2026, Krause-Reul and Ehrler
+intentionally prevented Section 32 BVerfGG emergency stay applications from reaching Constitutional Justices.
++ Concealment of Primary Evidentiary Proofs: They isolated filings containing elDAS cryptographic audit logs and OLG
+representation confirmations in the General Register, triggering automatic document destruction under Section 35b(7) BVerfGG.
+« Protective Shielding of Lower Court Ttyrants: They shielded lower court judges at OLG Stuttgart and LG Heilbronn from
+constitutional and criminal accountability.
+4.3 Specific Criminal Acts Committed by Accused Prosecutors (StA Heilbronn / GenStA Stuttgart):
++ Unlawful Dismissal of Criminal Investigations: StA Heilbronn dismissed criminal complaints against judges for perversion of
+justice under Decree 257 Js 31024/26 without investigating elDAS audit trail evidence.
+« Betrayal of Client Interests (§ 356 StGB): GenStA Stuttgart represented Baden-Württemberg in civil defense before VG
+Stuttgart (1 K 10488/26) while simultaneously blocking criminal complaints against the state judges involved.
+Accused Party Obstruction Act Executed Domestic Norm Violated International Norm Violated
+Regierungsdirektorin | Withheld 8 32 BVerfGG Petitions from | StGB § 258a, BVerfGG § 32, GG | UNCAC Art. 11, ICCPR Art. 14
+Krause-Reul | Judges | Art. 19(4) |
+Regierungsangestellte Ehrier Issued AR 6768/26 Administrative StGB § 258a, BVerfGG § 35b(7) | UNCAC Art. 11, ECHR Art. 6
+Blockade
+| Public Prosecutors StA | Dismissed Judicial Crime File 257 Js | StGB § 258a, StPO § 152(2) UNCAC Art. 11, Rule of Law |
+| Heilbronn | 31024/26
+| Prosecutors GenStA Stuttgart Dual-Role Civil Defense & Criminal StGB § 356, StGB § 258a UNCAC Art. 11, Conflict of Interest
+| Cover-Up
+CONFIDENTIAL & PRIVILEGED — INTERNATIONAL SPECIALPROSECUTORDOCKET nn Page5oflO ,-
+z Zul
+7 7 >
+Pa; VE
+
+
+=== SEITE 06 ===
+INTERNATIONAL BILL OF INDICTMENT — PROSECUTION OF GERMAN JUDICIAL CORRUPTION UNIVERSAL JURISDICTION SUBMISSION
+COUNT Ill: DEPRIVATION OF THE LAWFUL JUDGE & CONSTITUTIONAL SABOTAGE (GERMAN BASIC LAW
+ART. 101(1) S. 2/ ICCPR ART. 14 / ECHR ART. 6)
+
+5.1 Constitutional & Treaty Mandate:
+Article 101(1) Sentence 2 of the German Basic Law (GG) establishes that no one may be removed from the jurisdiction of their
+lawful judge. This constitutional mandate is mirrored in Article 14(1) ICCPR and Article 6(1) ECHR, guaranteeing an independent
+and impartial tribunal established by law. BVerfG jurisprudence (1 BvR 2853/11) prohibits judges who are challenged for bias
+from deciding their own disqualification.
+5.2 Mechanism of Deprivation at OLG Stuttgart:
+Accused Dr. Mosthaf, Kapp, and Dr. Rucireto removed the lawful judge by substituting themselves as the adjudicating body over
+recusal motions directed against them. By excluding the unchallengeable 8th Civil Senate from deciding recusal, they
+transformed OLG Stuttgart into an arbitrary, self-empowered court.
+5.3 Mechanism of Deprivation at BVerfG:
+Accused Krause-Reul and Ehrler intercepted constitutional emergency applications before they reached the Chamber or Senate
+of the Federal Constitutional Court. By replacing judicial review with an administrative letter (AR 6768/26), they completely
+eliminated constitutional jurisdiction for the applicant.
+Court / Organ Deprivation Mechanism Constitutional Violation Völkerrecht / Treaty Violations
+OLG Stuttgart (6th Senate) | Challenged Judges Decided Own Bias Basic Law Art. 101(1) S. 2, LV ICCPR Art. 14(1), ECHR Art. 6(1) |
+| Motion BW Art. 2(1) |
+| BVerfG Presidential Dept. | Registry Staff Blocked Judicial Entry ICCPR Art. 14(1), ECHR Art. 6(1)
+| 19(4)
+| LG Heilbronn Execution Unsigned Orders Executed Without Basic Law Art. 20(3) (Rule of Universal Due Process Standards
+| Judicial Stamp Law) |
+ne | ini aa |
+CONFIDENTIAL & PRIVILEGED — INTERNATIONAL SPECIAL PROSECUTORDOCKET 0 Page 6 of 10
+
+
+=== SEITE 07 ===
+INTERNATIONAL BILL OF INDICTMENT — PROSECUTION OF GERMAN JUDICIAL CORRUPTION UNIVERSAL JURISDICTION SUBMISSION
+COUNT IV: STATE-SPONSORED WHISTLEBLOWER RETALIATION & FINANCIAL COERCION (EU DIRECTIVE
+2019/1937 / GERMAN HINSCHG § 36 / BUNDESTAG PETITION 210581)
+
+6.1 Whistleblower Status & Statutory Protection:
+The applicant, S.A.H. GmbH (represented by CEO Marco Paolo Heyd), is an officially registered whistleblower under Federal
+Office of Justice (BfJ) Whistleblower Registration ID 44f05e3b-4ed5-487f-8fe3-91e8ce858679 and Bundestag Petition
+Registration No. 210581. Under Section 36 of the German Whistleblower Protection Act (HinSchG) and EU Directive 2019/1937,
+any adverse measure taken against a registered whistleblower is statutorily presumed to be illegal retaliation.
+6.2 Execution of Coercive Financial Measures (Rechtspflegerin Wurst):
+Accused Rechtspflegerin Wurst (LG Heilbronn) issued Cost Execution Decree | 3 O 57/26 for EUR 33,223.19 based on an
+unexecutable, unsigned default judgment. This execution order was knowingly weaponized to force corporate insolvency under
+Section 15a InsO, destroying the corporate whistleblower entity.
+6.3 Statutory Presumption of Illegal Retaliation:
+Under Section 36(2) HinSchG, the burden of proof rests entirely upon the state to prove that execution measures were unrelated
+to whistleblower disclosures. The state authorities have consistently refused to provide proof, rendering execution measures
+illegal retaliatory coercion under criminal law.
+Whistleblower ID Retaliation Action Executed Statutory Protection Violated | Legal Presumption
+BfJ-ID: 44f05e3b-4ed5-487f-8fe | Execution Order | 3 0 57/26 (33,223.19 HinSchG § 36, EU Dir. | Presumed Illegal Retaliation |
+3-91e8ce858679 EUR) 2019/1937 | |
+Bundestag Petition 210581 Administrative BVerfG Stay Blocking | Basic Law Art. 17 (Right of Unlawful Suppressive Measure
+| | Petition)
+| Whistleblower Entity S.A.H. | Forced Corporate Insolvency (§ 15a InsO) | HinSchG § 37 (Damage State Coercive Liability
+| GmbH | | Compensation)
+
+CONFIDENTIAL & PRIVILEGED — INTERNATIONAL SPECIAL PROSECUTOR DOCKET _ rs Page 7 of 10
+
+ffl
+
+
+=== SEITE 08 ===
+INTERNATIONAL BILL OF INDICTMENT — PROSECUTION OF GERMAN JUDICIAL CORRUPTION UNIVERSAL JURISDICTION SUBMISSION
+LLL————— nn | | ns
+4. EXHAUSTION OF DOMESTIC REMEDIES & SYSTEMIC COVER-UP MATRIX
+Under customary international law and Article 14 ICCPR, international tribunals assume jurisdiction when domestic remedies are
+exhausted, ineffective, or rendered illusory by systemic state cover-ups. The following matrix proves that every domestic
+oversight body in Germany refused to investigate.
+Domestic Oversight Authority | Filing / Notice Date | Official Function & Duty Cover-Up Action / Refusal to Investigate
+| Bundestag Legal Affairs 2026-09-28 / | Parliamentary Judicial Suppressed Petition 210581; Refused BMJ Investigation
+| Committee 2026-10-09 | Oversight Report
+| Federal Ministry of Justice 2026-10-08 / Supervisory & Remonstration | Refused Remonstration; Ignored HinSchG § 36
+(BMJ) 2026-10-09 Body Whistleblower Notices
+State Parliament | 2026-09-15 / Parliamentary Inquiry Refused Art. 98 GG Inquiry into OLG Stuttgart Judges
+Baden-Wiirttemberg | 2026-09-30 (Richteranklage) |
+General Public Prosecutor 2026-09-20 / Prosecutorial Supervisory | Dual-Role Abuse § 356 StGB; Blocked Criminal Files
+Stuttgart 2026-10-05 Organ | against Judges
+Public Prosecutor Office | 2026-09-04 (257 Js | Criminal Investigation | Dismissed Judicial Perversion Charges; Defied BGH 2 StR
+Heilbronn | 31024/26) | Authority | 54/24
+Federal Constitutional Court 2026-10-01 (AR Constitutional Administration | Issued Written Confession Withholding § 32 BVerfGG Stay
+| Registry 6768/26) Petitions
+CONCLUSION ON REMEDY EXHAUSTION: The total refusal of German parliamentary, ministerial, and prosecutorial authorities
+to act proves that domestic remedies in Germany are exhausted, ineffective, and illusory within the meaning of international
+law.
+CONFIDENTIAL & PRIVILEGED — INTERNATIONAL SPECIAL PROSELLTOR Dock nn - I 2
+
+
+=== SEITE 09 ===
+INTERNATIONAL BILL OF INDICTMENT — PROSECUTION OF GERMAN JUDICIAL CORRUPTION UNIVERSAL JURISDICTION SUBMISSION
+end eis EL ie aan Said nr EEE een et nen
+5. BINDING INTERNATIONAL TREATY VIOLATIONS MATRIX
+The systemic judicial acts and cover-ups documented in this Indictment constitute severe violations of international treaties
+ratified by the Federal Republic of Germany.
+International Treaty / Binding Article / Protected Guarantee Specific Violation Committed by German
+Convention Section Authorities
+ICCPR (UN Covenant | Article 14(1) Independent & Impartial | Recusal Fraud by OLG Stuttgart Judges (qES Audit Trail
+Civil/Political Rights) | Tribunal Proof)
+UNCAC (UN Convention Against | Article 11 Judicial Integrity & Systemic Cover-Up by Prosecutors; Dual-Role Conflict §
+Corruption) Anti-Corruption 356 StGB
+ECHR (European Convention Article 6(1) Fair Trial & Lawful Judge | Administrative Blockade of BVerfG Stay Petitions (AR
+Human Rights) | | 6768/26)
+EU Whistleblower Directive Article 19 & 21 Protection Against Retaliation | Execution Orders (LG Heilbronn | 3 O 57/26) Against
+2019/1937 | Whistleblower
+Universal Declaration Human | Article 10 | Equal Access to Independent | Concealment of Filings in BVerfG AR Destruction Trap
+Rights | | Court (8 35b(7))
+6. INTERNATIONAL JURISDICTIONAL BASIS
+The International Tribunal asserts jurisdiction under the principles of Universal Jurisdiction, ICCPR State Responsibility
+Frameworks, and customary international human rights law. Where a state's highest constitutional organs actively collapse their
+protective functions to shield state actors from criminal prosecution, international tribunals possess inherent authority to issue
+binding indictments, international arrest warrants, and protective asset freezes.
+en _—- — — — ——— 7 nn ern — — — — SS A
+CONFIDENTIAL & PRIVILEGED — INTERNATIONAL SPECIAL PROSECUTOR DOCKET As 9 of 10 Zr
+
+
+=== SEITE 10 ===
+INTERNATIONAL BILL OF INDICTMENT — PROSECUTION OF GERMAN JUDICIAL CORRUPTION UNIVERSAL JURISDICTION SUBMISSION
+Bea entered tn Bet ch A tec ct ht act Pn ih a ech tb Mec
+7. FORMAL PRAYERS FOR RELIEF & PROSECUTORIAL ORDERS
+WHEREFORE, THE INTERNATIONAL SPECIAL PROSECUTOR GENERAL RESPECTFULLY PETITIONS THE INTERNATIONAL
+TRIBUNAL TO ENTER THE FOLLOWING BINDING JUDGMENTS AND ORDERS:
+1. ADMISSION OF INDICTMENT: Formally confirm and admit this International Bill of Indictment against Accused Krause-Reul,
+Ehrler, Dr. Mosthaf, Kapp, Dr. Rucireto, Wurst, and involved Public Prosecutors.
+2. INTERNATIONAL ARREST WARRANTS: Issue International Red Notices and Arrest Warrants against the Accused parties for
+Obstruction of Justice (§ 258a StGB) and Judicial Perversion (§ 339 StGB).
+3. IMMEDIATE VOIDING OF FRAUDULENT DECREES: Declare LG Heilbronn Cost Decree | 3 O 57/26, OLG Stuttgart Dismissal 6
+W 25/26, and BVerfG Registry Letter AR 6768/26 null and void ab initio under international law.
+4. INTERNATIONAL ASSET & EXECUTION STOPS: Order the immediate stay of all financial execution and bankruptcy
+enforcement measures against S.A.H. GmbH under EU Whistleblower Directive 2019/1937 and Section 36 HinSchG.
+5. DIPLOMATIC & OBSERVER TRANSMISSION: Transmit this Indictment to the United Nations Security Council, the European
+Public Prosecutor's Office (EPPO), the Supreme Court of Israel (Bagatz), and the Supreme Court of the United States (SCOTUS).
+a
+8. SOLEMN AFFIDAVIT & PROSECUTORIAL CERTIFICATION
+I, Marco Paolo Heyd, Managing Director of S.AH. GmbH and officially registered Whistleblower (BfJ ID:
+44f05e3b-4ed5-487f-8fe3-91e8ce858679 / Bundestag Petition 210581), hereby certify under penalty of perjury under
+international law that the facts, court references, elDAS cryptographic audit records, and primary documents cited in this Bill of
+Indictment are true, correct, and unalterable.
+|
+| OFFICE OF ee ae SPECIAL PROSECUTOR | DIPLOMATIC SEAL OF TRANSMISSION
+| A >
+[ae aa mm .
+| ; ia St or Certified Copy Issued for International Service
+| == Date: October 10, 2026
+| Marco Paolo Heyd Location: International Submissions Desk
+| Managing Director, S.A.H. GmbH Status: Sealed & Dispatched
+| Registered Whistleblower (BfJ ID: |
+| 44f0Se3b-4ed5-487-8fe3-91 e8ce858679) |
+| Bundestag Petition Reg. No.: 210581 |
+CONFIDENTIAL & PRIVILEGED — INTERNATIONAL SPECIAL PROSECUTOR DOCKET _ —_ a ~~ Page 10 of 10
+2 KB
