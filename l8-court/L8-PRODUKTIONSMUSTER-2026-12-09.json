@@ -1,0 +1,89 @@
+{
+ "erstellt": "2026-12-10T22:38:28.550178+00:00",
+ "produziert": [
+  {
+   "dok": "Beschluss des Amtsgerichts Heilbronn",
+   "az": "6 M 9219/26",
+   "datum": "12.11.2026 (beglaubigte Abschrift 13.11.2026)",
+   "quelle": "ANLAGE_K_1_BESCHLUSS_AG_HEILBRONN_12_11_2026.pdf / OCR-AG-HEILBRONN-BESCHLUSS-12-11-2026-6M-9219-26.txt",
+   "traegt": "stellt § 750 ZPO als vorliegend fest; nennt seine Erkenntnisgrundlage: „auf Grundlage der Akten des Amtsgerichts Heilbronn und der Schreiben des Schuldners vom 24.10.2026 und 03.11.2026“ — die Akte des Landgerichts war nicht dabei",
+   "pruefbar_durch": [
+    "Urteilsausfertigung I 3 O 57/26",
+    "PfÜB vom 13.10.2026",
+    "Nichtabhilfeentscheidung vom 11.11.2026",
+    "Zustellnachweis",
+    "Vollstreckungsakte"
+   ]
+  },
+  {
+   "dok": "Abgabebeschluss des Oberlandesgerichts Stuttgart",
+   "az": "6 W 32/26 (neu 8 W 343/26)",
+   "datum": "04.09.2026",
+   "quelle": "OCR-OLG-STUTTGART-ABGABEBESCHLUSS-04-09-2026-6W-32-26-GETRENNT.txt",
+   "traegt": "Übergabe des Verfahrens an den 8. Zivilsenat",
+   "pruefbar_durch": [
+    "Landgerichtsakte I 3 O 57/26",
+    "Einstellungsverfügung 257 Js 31024/26"
+   ]
+  }
+ ],
+ "nicht_produziert": [
+  {
+   "dok": "Urteilsausfertigung des Landgerichts Heilbronn",
+   "az": "I 3 O 57/26 (3. Zivilkammer)",
+   "datum": "22.04.2026",
+   "beleg": "Der AG-Beschluss nimmt die Titelgrundlage an, ohne die Landgerichtsakte zu nennen; die Urteilsausfertigung ist in der Beweiskette nicht vorhanden.",
+   "folge": "Die zentrale Tatsache — ob das Urteil unterzeichnet war — bleibt unbelegt; der Angriff darauf ist nicht widerlegt."
+  },
+  {
+   "dok": "Pfändungs- und Überweisungsbeschluss",
+   "az": "6 M 9219/26",
+   "datum": "13.10.2026",
+   "beleg": "Nur der Beschluss vom 12.11.2026 liegt vor, der den PfÜB beschreibt; das Original ist nicht in der Kette.",
+   "folge": "Ob die zugestellte Fassung die Unterschrift trug, ist am Original zu klären — die Behauptung „leere Unterschriftszeile“ wurde bereits zurückgenommen."
+  },
+  {
+   "dok": "Nichtabhilfeentscheidung",
+   "az": "6 M 9219/26",
+   "datum": "11.11.2026",
+   "beleg": "**Der AG-Beschluss vom 12.11.2026 verweist in eigener Begründung ausdrücklich auf sie: „Im Übrigen wird auf die Gründe der Nichtabhilfeentscheidung vom 11.11.2026 Bezug genommen.“ Das zitierte Dokument liegt nicht vor.**",
+   "folge": "Die Begründung, auf die das Vollstreckungsgericht sich für die übrigen Gründe stützt, ist nicht überprüfbar. Das ist der einzige Fall in der Kette, in dem ein **produziertes** Dokument ein **nicht produziertes** zitiert."
+  },
+  {
+   "dok": "Einstellungsverfügung",
+   "az": "257 Js 31024/26",
+   "datum": "03.09.2026",
+   "beleg": "Wir kennen sie nur aus der Beschreibung im Schreiben der Generalstaatsanwaltschaft Stuttgart vom 30.10.2026 (24 Zs 1610/26); das Original liegt nicht vor.",
+   "folge": "Gründe und Rechtsbehelfsbelehrung sind nicht prüfbar; ohne Belehrung läuft eine Frist nicht (Korrektur K7: „Sept 4, 2026“ ist zurückgenommen)."
+  },
+  {
+   "dok": "Bescheid der Generalstaatsanwaltschaft Stuttgart",
+   "az": "24 Zs 1610/26",
+   "datum": "30.10.2026",
+   "beleg": "Nur unsere eigene fristwahrende Beschwerde liegt vor.",
+   "folge": "Die Ablehnung der Strafanzeige ist nur in unserer Wiedergabe belegt."
+  },
+  {
+   "dok": "Vollstreckungsakte des Gerichtsvollziehers",
+   "az": "6 M 9219/26",
+   "datum": "laufend",
+   "beleg": "Pfandprotokoll, Kontoauszüge und Zustellnachweise fehlen.",
+   "folge": "Zwei eigene Unterlagen nennen zwei Vollstreckungstage (19.10.2026 / 31.10.2026); ohne die Akte bleibt der Widerspruch unaufgelöst (Korrektur K2)."
+  },
+  {
+   "dok": "eIDAS-Audit-Trail der qES-Signaturen",
+   "az": "zu 6 M 9219/26",
+   "datum": "—",
+   "beleg": "Nur die Erklärung im AG-Beschluss („qualifiziert elektronisch signiert“); kein Protokoll mit Zeitstempel und Schlüsselinhaber.",
+   "folge": "Die Person und der Zeitpunkt der Signatur bleiben unabhängig vom Gerichtsbefund unbeleegt."
+  }
+ ],
+ "zitat_verifiziert": true,
+ "zahlen": {
+  "produziert": 2,
+  "nicht_produziert": 7,
+  "pruefdokumente_fehlend": 5
+ },
+ "keine_anwaltsforderung": true,
+ "sacred_hash": "f5af425c"
+}
