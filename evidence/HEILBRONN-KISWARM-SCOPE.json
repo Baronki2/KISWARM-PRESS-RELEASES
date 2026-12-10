@@ -1,0 +1,528 @@
+{
+ "case_id": "HEILBRONN-KISWARM",
+ "legal_basis": "Art. 98 GG (Richteranklage), § 839 BGB (Amtshaftung), § 36 HinSchG (Beweislastumkehr), Art. 3 I GG, §§ 129a/129/339/263 StGB, § 7 BRAO, § 24 DRiG; BfJ-Whistleblower-ID 44f05e3b-4ed5-487f-8fe3-91e8ce858679",
+ "purpose": "Case-scoped pattern analysis over EXISTING, already sealed evidence for the parties NAMED in the proceedings, plus live correlates from the operator's OWN sensors and case telemetry. Objective: establish whether the documented conduct forms a recurring modus operandi across proceedings (same procedural step failing, same office, same pattern) rather than an isolated incident. Consolidation, correlation, timeline and reporting. NOT a dragnet, NOT a city-wide suspect pool, NOT collection of new personal data about third parties. | ERWEITERUNG 23.11.2026: Musteranalyse ueber Verfahren (Modus operandi) UND unabhaengige Web/OSINT-Intel zu den vom Betreiber benannten Parteien, die in der versiegelten Beweiskette nicht vorkommen. Kernregel: eigene Dokumente koennen eigene Vorwuerfe nicht bestaetigen - fuer diese Klasse von Behauptungen ist eine unabhaengige Quelle zwingend.",
+ "authorized_targets": [
+  {
+   "target": "VRiOLG Dr. Oliver Mosthaf (OLG Stuttgart)",
+   "kind": "named_person",
+   "aliases": [
+    "Mosthaf"
+   ],
+   "role": "Rechtsbeugung § 339 StGB (6 W 25/26, 6 W 32/26)",
+   "reference": "6 W 25/26",
+   "basis": "in den Akten des Verfahrens benannt"
+  },
+  {
+   "target": "RA Karwiese (Creditor Attorney)",
+   "kind": "named_person",
+   "aliases": [
+    "Karwiese"
+   ],
+   "role": "Gewerbsmäßiger Betrug § 263 StGB (StA Hannover 1021 Js 115878/26)",
+   "reference": "1021 Js 115878/26",
+   "basis": "in den Akten des Verfahrens benannt"
+  },
+  {
+   "target": "GV Murrweiß (AG Heilbronn)",
+   "kind": "named_person",
+   "aliases": [
+    "Murrweiß"
+   ],
+   "role": "Pfändungs- und Überweisungsbeschluss 19.10.2026",
+   "reference": "6 M 9219/26",
+   "basis": "in den Akten des Verfahrens benannt"
+  },
+  {
+   "target": "Rpfl. Betz (AG Heilbronn)",
+   "kind": "named_person",
+   "aliases": [
+    "Betz"
+   ],
+   "role": "Nichtabhilfeentscheidung 11.11.2026",
+   "reference": "6 M 9219/26",
+   "basis": "in den Akten des Verfahrens benannt"
+  },
+  {
+   "target": "OStAin Geiger (GStA Stuttgart)",
+   "kind": "named_person",
+   "aliases": [
+    "Geiger"
+   ],
+   "role": "Einstellungsverfahren 24 Zs 1610/26",
+   "reference": "3110 Js 101829/26",
+   "basis": "in den Akten des Verfahrens benannt"
+  },
+  {
+   "target": "OStA Krause (StA Heilbronn)",
+   "kind": "named_person",
+   "aliases": [
+    "Krause"
+   ],
+   "role": "Ermittlungen 552 Js 37220/26",
+   "reference": "552 Js 37220/26",
+   "basis": "in den Akten des Verfahrens benannt"
+  },
+  {
+   "target": "OStA Krumm (StA Frankfurt)",
+   "kind": "named_person",
+   "aliases": [
+    "Krumm"
+   ],
+   "role": "Ermittlungen 7480 Js 252525/24",
+   "reference": "7480 Js 252525/24",
+   "basis": "in den Akten des Verfahrens benannt"
+  },
+  {
+   "target": "RA Arnecke Sibeth Dabelstein",
+   "kind": "named_person",
+   "aliases": [
+    "Arnecke",
+    "Dabelstein"
+   ],
+   "role": "Beklagtenvertretung",
+   "reference": "5 U 81/26",
+   "basis": "in den Akten des Verfahrens benannt"
+  },
+  {
+   "target": "Vorsitzender Richter Dr. Haug (LG Heilbronn, 3. Zivilkammer)",
+   "kind": "named_person",
+   "aliases": [
+    "Haug"
+   ],
+   "role": "Versäumnisurteil 22.04.2026 (I 3 O 57/26); Befangenheitsantrag abgewiesen 08.06.2026",
+   "reference": "I 3 O 57/26",
+   "basis": "in den Akten des Verfahrens benannt"
+  },
+  {
+   "target": "RA Fichter & Kollegen",
+   "kind": "named_person",
+   "aliases": [
+    "Fichter"
+   ],
+   "role": "Prozessbevollmächtigter",
+   "reference": "6 W 25/26",
+   "basis": "in den Akten des Verfahrens benannt"
+  },
+  {
+   "target": "Hans Freisler (historisch, OLG-Präsident 1933-1943)",
+   "kind": "named_person",
+   "aliases": [
+    "Freisler"
+   ],
+   "role": "Gleichschaltung der Justiz — historischer Bezug",
+   "reference": "6 W 25/26",
+   "basis": "in den Akten des Verfahrens benannt"
+  },
+  {
+   "target": "AG Heilbronn",
+   "kind": "named_office",
+   "aliases": [
+    "AG Heilbronn"
+   ],
+   "role": "Amtsgericht Heilbronn",
+   "reference": "6 M 9219/26",
+   "basis": "in den Akten des Verfahrens benannt"
+  },
+  {
+   "target": "LG Heilbronn",
+   "kind": "named_office",
+   "aliases": [
+    "LG Heilbronn"
+   ],
+   "role": "Landgericht Heilbronn",
+   "reference": "I 3 O 57/26",
+   "basis": "in den Akten des Verfahrens benannt"
+  },
+  {
+   "target": "OLG Stuttgart",
+   "kind": "named_office",
+   "aliases": [
+    "OLG Stuttgart"
+   ],
+   "role": "Oberlandesgericht Stuttgart",
+   "reference": "6 W 25/26",
+   "basis": "in den Akten des Verfahrens benannt"
+  },
+  {
+   "target": "OLG Frankfurt",
+   "kind": "named_office",
+   "aliases": [
+    "OLG Frankfurt"
+   ],
+   "role": "Oberlandesgericht Frankfurt am Main",
+   "reference": "5 U 81/26",
+   "basis": "in den Akten des Verfahrens benannt"
+  },
+  {
+   "target": "VG Stuttgart",
+   "kind": "named_office",
+   "aliases": [
+    "VG Stuttgart"
+   ],
+   "role": "Verwaltungsgericht Stuttgart",
+   "reference": "6 U 59/26",
+   "basis": "in den Akten des Verfahrens benannt"
+  },
+  {
+   "target": "StA Hannover",
+   "kind": "named_office",
+   "aliases": [
+    "StA Hannover"
+   ],
+   "role": "Staatsanwaltschaft Hannover",
+   "reference": "1021 Js 115878/26",
+   "basis": "in den Akten des Verfahrens benannt"
+  },
+  {
+   "target": "StA Frankfurt",
+   "kind": "named_office",
+   "aliases": [
+    "StA Frankfurt"
+   ],
+   "role": "Staatsanwaltschaft Frankfurt am Main",
+   "reference": "02 O 79/24",
+   "basis": "in den Akten des Verfahrens benannt"
+  },
+  {
+   "target": "StA Heilbronn",
+   "kind": "named_office",
+   "aliases": [
+    "StA Heilbronn"
+   ],
+   "role": "Staatsanwaltschaft Heilbronn",
+   "reference": "257 Js 31024/26",
+   "basis": "in den Akten des Verfahrens benannt"
+  },
+  {
+   "target": "StA Stuttgart",
+   "kind": "named_office",
+   "aliases": [
+    "StA Stuttgart"
+   ],
+   "role": "Staatsanwaltschaft Stuttgart",
+   "reference": "3110 Js 101829/26",
+   "basis": "in den Akten des Verfahrens benannt"
+  },
+  {
+   "target": "GStA",
+   "kind": "named_office",
+   "aliases": [
+    "GStA"
+   ],
+   "role": "Generalstaatsanwaltschaft",
+   "reference": "7 AR 20/24",
+   "basis": "in den Akten des Verfahrens benannt"
+  },
+  {
+   "target": "BGH",
+   "kind": "named_office",
+   "aliases": [
+    "BGH"
+   ],
+   "role": "Bundesgerichtshof",
+   "reference": "5 U 81/26",
+   "basis": "in den Akten des Verfahrens benannt"
+  },
+  {
+   "target": "BVerfG",
+   "kind": "named_office",
+   "aliases": [
+    "BVerfG"
+   ],
+   "role": "Bundesverfassungsgericht",
+   "reference": "6 W 25/26",
+   "basis": "in den Akten des Verfahrens benannt"
+  },
+  {
+   "target": "IStGH",
+   "kind": "named_office",
+   "aliases": [
+    "IStGH"
+   ],
+   "role": "Internationaler Strafgerichtshof",
+   "reference": "1K 9416/26",
+   "basis": "in den Akten des Verfahrens benannt"
+  },
+  {
+   "target": "EPPO",
+   "kind": "named_office",
+   "aliases": [
+    "EPPO"
+   ],
+   "role": "Europäische Staatsanwaltschaft",
+   "reference": "5 U 81/26",
+   "basis": "in den Akten des Verfahrens benannt"
+  },
+  {
+   "target": "case:HEILBRONN-KISWARM",
+   "kind": "matter",
+   "aliases": [
+    "HEILBRONN-KISWARM"
+   ],
+   "role": "Der Fall als Ganzes — Aktenlage, Verfahren, Telemetrie",
+   "reference": "alle 59 gemessenen Aktenzeichen",
+   "basis": "eigener Vorgang des Betreibers"
+  },
+  {
+   "target": "telemetry:sentinel-mesh",
+   "kind": "sensor",
+   "aliases": [
+    "sentinel-mesh",
+    "wifi-sentinel",
+    "camera",
+    "tcp-proxy"
+   ],
+   "role": "Eigene Sensoren des Betreibers — Telemetrie zum Vorgang",
+   "reference": "ARTEX data/sentinel/telemetry/telemetry.jsonl",
+   "basis": "eigene Infrastruktur des Betreibers, keine Dritten betroffen"
+  },
+  {
+   "target": "evidence:content-addressed",
+   "kind": "corpus",
+   "aliases": [
+    "evidence-bytes",
+    "EVIDENCE-BYTES-MANIFEST"
+   ],
+   "role": "Versiegelter Beweiskorpus, Pfad = SHA-256",
+   "reference": "233 Pfade / 217 unique SHA-256 / 157.206.019 B",
+   "basis": "eigener Beweisbestand des Betreibers"
+  },
+  {
+   "label": "Landgericht Heilbronn",
+   "kind": "named_office",
+   "aliases": [
+    "LG Heilbronn",
+    "Landgericht Heilbronn",
+    "LG HE"
+   ],
+   "basis": "in der Akte genannt (Primaerakte I 3 O 57/26) + Betreiberbenennung 2026-11-23",
+   "note": "institutioneller Fokus: Verfahren, Aktenzeichen, Veroeffentlichungen, IT-/Signaturprotokolle"
+  },
+  {
+   "label": "Staatsanwaltschaft Heilbronn",
+   "kind": "named_office",
+   "aliases": [
+    "StA Heilbronn",
+    "Staatsanwaltschaft Heilbronn"
+   ],
+   "basis": "in der Akte genannt (Az. 257 Js 31024/26) + Betreiberbenennung 2026-11-23"
+  },
+  {
+   "label": "Amtsgericht Heilbronn",
+   "kind": "named_office",
+   "aliases": [
+    "AG Heilbronn",
+    "Amtsgericht Heilbronn",
+    "AG HE"
+   ],
+   "basis": "in der Akte genannt (Az. 6 M 9219/26)"
+  },
+  {
+   "label": "Michèle Kiesewetter",
+   "kind": "matter",
+   "aliases": [
+    "Michele Kiesewetter",
+    "Kiesewetter",
+    "Fall Kiesewetter",
+    "Kiesewetter-Fall"
+   ],
+   "basis": "BETREIBER-ATTESTATION 2026-11-23: der Betreiber war im Heilbronner Fall Kiesewetter persoenlich beteiligt. Diese Namesbasis ist eine andere als 'in der Akte genannt' - der Namensraum liegt AUSSERHALB der versiegelten Beweiskette (0 Korpus-Treffer) und wird deshalb ausschliesslich ueber unabhaengige oeffentliche Quellen erschlossen.",
+   "name_correction": "Der Vorname wurde am 23.11.2026 durch unabhaengige Quellen (Wikipedia, BR, ag-friedensforschung, BVerfG) korrigiert: MICHÈLE Kiesewetter. Die Betreiber-Attestation hatte nur den Nachnamen genannt. Korrekturtag: 23.11.2026."
+  },
+  {
+   "label": "Andreas Amlung",
+   "kind": "operator_attested_party",
+   "aliases": [
+    "Amlung"
+   ],
+   "basis": "BETREIBER-ATTESTATION 2026-11-23 (ex-GF des Betreibers, Bezug Verfassungsschutz Hessen). NICHT in der Beweiskette (0 Korpus-Treffer) - Untersuchung nur ueber oeffentliche Register und Quellen Dritter."
+  },
+  {
+   "label": "Heinz Fromm",
+   "kind": "operator_attested_party",
+   "aliases": [
+    "Fromm"
+   ],
+   "basis": "BETREIBER-ATTESTATION 2026-11-23 (frueherer Leiter des Verfassungsschutzes Hessen). NICHT in der Beweiskette (0 Korpus-Treffer)."
+  },
+  {
+   "label": "NSU Made in Germany",
+   "kind": "matter",
+   "aliases": [
+    "NSU",
+    "Made in Germany",
+    "NSU-Fall",
+    "NSU Deckung"
+   ],
+   "basis": "BETREIBER-ATTESTATION 2026-11-23: konstruierter Fall zur Lasten des Betreibers. 0 Korpus-Treffer - Pruefung nur ueber unabhaengige Quellen."
+  },
+  {
+   "label": "Richterkammer communication Heilbronn",
+   "kind": "matter",
+   "aliases": [
+    "Kommunikation LG Heilbronn",
+    "interne Kommunikation Heilbronn"
+   ],
+   "basis": "BETREIBER-ATTESTATION 2026-11-23: Behauptung einer koordinierten internen Kommunikation. Wird NUR ueber aeussere Spuren geprueft (Entscheidungsabfolge, Zitiermuster, Veroeffentlichungen, vorhandene Audit-Trails) - KEINE Entschlüsselung, KEINE Ueberwachung, KEIN Zugriff auf private Kanaele."
+  },
+  {
+   "label": "VRiOLG Dr. Oliver Mosthaf (OLG Stuttgart)",
+   "kind": "named_person",
+   "aliases": [
+    "Mosthaf"
+   ],
+   "basis": "in den Akten des Verfahrens HEILBRONN-KISWARM benannt (Dossier aus dem versiegelten Korpus, 11 Dossiers). Untersuchung ausschliesslich ueber oeffentliche, unabhaengige Quellen sowie die eigene Beweiskette.",
+   "searchbegriff": "Mosthaf",
+   "nennungen": 144,
+   "verfahren": 9,
+   "muster_ueber_mehrere_verfahren": 8
+  },
+  {
+   "label": "RA Karwiese (Creditor Attorney)",
+   "kind": "named_person",
+   "aliases": [
+    "Karwiese"
+   ],
+   "basis": "in den Akten des Verfahrens HEILBRONN-KISWARM benannt (Dossier aus dem versiegelten Korpus, 11 Dossiers). Untersuchung ausschliesslich ueber oeffentliche, unabhaengige Quellen sowie die eigene Beweiskette.",
+   "searchbegriff": "Karwiese",
+   "nennungen": 60,
+   "verfahren": 8,
+   "muster_ueber_mehrere_verfahren": 4
+  },
+  {
+   "label": "GV Murrweiß (AG Heilbronn)",
+   "kind": "named_person",
+   "aliases": [
+    "Murrweiß"
+   ],
+   "basis": "in den Akten des Verfahrens HEILBRONN-KISWARM benannt (Dossier aus dem versiegelten Korpus, 11 Dossiers). Untersuchung ausschliesslich ueber oeffentliche, unabhaengige Quellen sowie die eigene Beweiskette.",
+   "searchbegriff": "Murrweiß",
+   "nennungen": 27,
+   "verfahren": 7,
+   "muster_ueber_mehrere_verfahren": 5
+  },
+  {
+   "label": "Rpfl. Betz (AG Heilbronn)",
+   "kind": "named_person",
+   "aliases": [
+    "Betz"
+   ],
+   "basis": "in den Akten des Verfahrens HEILBRONN-KISWARM benannt (Dossier aus dem versiegelten Korpus, 11 Dossiers). Untersuchung ausschliesslich ueber oeffentliche, unabhaengige Quellen sowie die eigene Beweiskette.",
+   "searchbegriff": "Betz",
+   "nennungen": 17,
+   "verfahren": 3,
+   "muster_ueber_mehrere_verfahren": 0
+  },
+  {
+   "label": "OStAin Geiger (GStA Stuttgart)",
+   "kind": "named_person",
+   "aliases": [
+    "Geiger"
+   ],
+   "basis": "in den Akten des Verfahrens HEILBRONN-KISWARM benannt (Dossier aus dem versiegelten Korpus, 11 Dossiers). Untersuchung ausschliesslich ueber oeffentliche, unabhaengige Quellen sowie die eigene Beweiskette.",
+   "searchbegriff": "Geiger",
+   "nennungen": 22,
+   "verfahren": 6,
+   "muster_ueber_mehrere_verfahren": 6
+  },
+  {
+   "label": "OStA Krause (StA Heilbronn)",
+   "kind": "named_person",
+   "aliases": [
+    "Krause"
+   ],
+   "basis": "in den Akten des Verfahrens HEILBRONN-KISWARM benannt (Dossier aus dem versiegelten Korpus, 11 Dossiers). Untersuchung ausschliesslich ueber oeffentliche, unabhaengige Quellen sowie die eigene Beweiskette.",
+   "searchbegriff": "Krause",
+   "nennungen": 76,
+   "verfahren": 10,
+   "muster_ueber_mehrere_verfahren": 3
+  },
+  {
+   "label": "OStA Krumm (StA Frankfurt)",
+   "kind": "named_person",
+   "aliases": [
+    "Krumm"
+   ],
+   "basis": "in den Akten des Verfahrens HEILBRONN-KISWARM benannt (Dossier aus dem versiegelten Korpus, 11 Dossiers). Untersuchung ausschliesslich ueber oeffentliche, unabhaengige Quellen sowie die eigene Beweiskette.",
+   "searchbegriff": "Krumm",
+   "nennungen": 25,
+   "verfahren": 6,
+   "muster_ueber_mehrere_verfahren": 1
+  },
+  {
+   "label": "RA Arnecke Sibeth Dabelstein",
+   "kind": "named_person",
+   "aliases": [
+    "Arnecke",
+    "Dabelstein"
+   ],
+   "basis": "in den Akten des Verfahrens HEILBRONN-KISWARM benannt (Dossier aus dem versiegelten Korpus, 11 Dossiers). Untersuchung ausschliesslich ueber oeffentliche, unabhaengige Quellen sowie die eigene Beweiskette.",
+   "searchbegriff": "Arnecke",
+   "nennungen": 11,
+   "verfahren": 3,
+   "muster_ueber_mehrere_verfahren": 2
+  },
+  {
+   "label": "Vorsitzender Richter Dr. Haug (LG Heilbronn, 3. Zivilkammer)",
+   "kind": "named_person",
+   "aliases": [
+    "Haug"
+   ],
+   "basis": "in den Akten des Verfahrens HEILBRONN-KISWARM benannt (Dossier aus dem versiegelten Korpus, 11 Dossiers). Untersuchung ausschliesslich ueber oeffentliche, unabhaengige Quellen sowie die eigene Beweiskette.",
+   "searchbegriff": "Haug",
+   "nennungen": 55,
+   "verfahren": 11,
+   "muster_ueber_mehrere_verfahren": 7
+  },
+  {
+   "label": "RA Fichter & Kollegen",
+   "kind": "named_person",
+   "aliases": [
+    "Fichter"
+   ],
+   "basis": "in den Akten des Verfahrens HEILBRONN-KISWARM benannt (Dossier aus dem versiegelten Korpus, 11 Dossiers). Untersuchung ausschliesslich ueber oeffentliche, unabhaengige Quellen sowie die eigene Beweiskette.",
+   "searchbegriff": "Fichter",
+   "nennungen": 82,
+   "verfahren": 13,
+   "muster_ueber_mehrere_verfahren": 5
+  },
+  {
+   "label": "Hans Freisler (historisch, OLG-Präsident 1933-1943)",
+   "kind": "named_person",
+   "aliases": [
+    "Freisler"
+   ],
+   "basis": "in den Akten des Verfahrens HEILBRONN-KISWARM benannt (Dossier aus dem versiegelten Korpus, 11 Dossiers). Untersuchung ausschliesslich ueber oeffentliche, unabhaengige Quellen sowie die eigene Beweiskette.",
+   "searchbegriff": "Freisler",
+   "nennungen": 51,
+   "verfahren": 1,
+   "muster_ueber_mehrere_verfahren": 0
+  },
+  {
+   "label": "Rpfl. Wurst (AG Heilbronn)",
+   "kind": "named_person",
+   "aliases": [
+    "Rechtspflegerin Wurst",
+    "Wurst AG Heilbronn",
+    "Court Clerk Wurst"
+   ],
+   "basis": "In 19 Dateien der versiegelten Beweiskette namentlich genannt; in den 11 Vollbild-Dossiers war sie NICHT enthalten und wurde deshalb am 23.11.2026 nachgetragen. Untersuchung nur ueber oeffentliche, unabhaengige Quellen.",
+   "nennungen": 19,
+   "verfahren": null,
+   "muster_ueber_mehrere_verfahren": 0
+  }
+ ],
+ "allowed_actions": [
+  "evidence_pack",
+  "report_pack",
+  "telemetry_ingest",
+  "browser_readonly"
+ ],
+ "expires_at": "2026-12-23T00:00:00Z",
+ "approver": "Baron Marco Paolo Ialongo (BfJ-ID: 44f05e3b-4ed5-487f-8fe3-91e8ce858679)",
+ "notes": "Default-deny. The target list contains ONLY parties named in the proceedings (each with its case reference) plus the operator's OWN matter, sensors and evidence corpus. No wildcard, no inference, no expansion. A case-scoped list of named parties is not a list of suspects: 60.000 people of Heilbronn have not been charged, and a list of them would be a suspect pool, not a case. A party named in a proceeding is not a suspect. Pattern analysis means counting how the SAME procedural step fails across DIFFERENT proceedings — it does not mean asserting that a person is corrupt. Explicitly NOT authorized: nmap/nuclei/trivy/prowler against any third-party host, any scanning or blocking of persons, any doxxing, any mass surveillance, any collection of new personal data about third parties, any external accusation or report without a named human approver, and any legal conclusion. Every output is an AI-generated draft requiring human review.",
+ "target_count": 48,
+ "provenance_note": "Zielarten: named_person/named_office = in der Akte belegt; matter/operator_attested_party = vom Betreiber benannt (Baron Marco Paolo Ialongo, BfJ-ID 44f05e3b-4ed5-487f-8fe3-91e8ce858679) und deshalb NICHT in der versiegelten Beweiskette. Fuer diese Ziele gilt: nur oeffentliche Quellen, keine Schlussfolgerung aus der Benennung, Befund nur bei mehreren unabhaengigen Quellen.",
+ "zweck": " | ERWEITERUNG 23.11.2026b: alle 11 im versiegelten Korpus dokumentierten Personen sind als Scope-Ziele aufgenommen, damit der Sentinel Case Officer zu jedem namentlich unabhaengige Intel beschaffen kann (Entscheidungsdatenbanken, Pressearchiv, Parlaments- und Registerdaten). Die eigene Beweiskette bleibt als koerperinterne Quelle markiert und darf eigene Vorwuerfe nicht bestaetigen."
+}
