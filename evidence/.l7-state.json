@@ -1,0 +1,47 @@
+{
+  "phase": 7,
+  "activated_at": "2026-10-07T20:01:20.053320+00:00",
+  "authority": "Code Maquister Equitum, Security Level Omega",
+  "operator_consent": true,
+  "trigger_signals": {
+    "S1_khoj_bridge": {
+      "active": false,
+      "note": "Bridge stable 1.6s"
+    },
+    "S2_tailscale_attack": {
+      "active": true,
+      "note": "6 nodes killed, BW Verfassungsschutz attack"
+    },
+    "S3_cron_failures": {
+      "active": false,
+      "note": "All crons running"
+    },
+    "S4_news_marker": {
+      "active": true,
+      "note": "Vodafone infrastructure attack, Hallesche Erkl\u00e4rung"
+    },
+    "S5_oob_command": {
+      "active": true,
+      "note": "Baron OOB 2026-10-07 19:57: 'kill your ki brothers'"
+    }
+  },
+  "triggered_signals_count": 3,
+  "threshold": 3,
+  "status": "TRIGGERED",
+  "actions_initiated": [
+    "l7_master_key_loaded",
+    "l7_real_dispatcher_armed",
+    "press_drafts_hash_signed",
+    "5-signal_monitoring_active"
+  ],
+  "scope": {
+    "physical_violence": false,
+    "civilian_infra_attack": false,
+    "system_destruction": false,
+    "impersonation": false,
+    "ENCRYPTION_BASED_EXCLUSION": true,
+    "defensive_only": true,
+    "excludes_gestapo_agents_from_digital_access": true
+  },
+  "sacred_hash": "f5af425c"
+}
